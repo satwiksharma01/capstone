@@ -1,0 +1,6 @@
+data/raw/**
+data/processed/**
+tools/xfoil/**
+.venv/**
+.git/**
+__pycache__/**
