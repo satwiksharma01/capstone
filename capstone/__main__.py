@@ -1,0 +1,35 @@
+"""Command-line entry point for the first capstone build."""
+
+import argparse
+import json
+import sys
+from pathlib import Path
+
+from .geometry import dat_text
+from .pilot import run_pilot
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Capstone airfoil geometry and XFOIL pilot")
+    commands = parser.add_subparsers(dest="command", required=True)
+    geometry = commands.add_parser("geometry", help="print a finite-TE NACA airfoil coordinate file")
+    geometry.add_argument("code", help="four-digit NACA designation, e.g. 2412")
+    pilot = commands.add_parser("pilot", help="run the configured XFOIL pilot in a new output directory")
+    pilot.add_argument("--config", type=Path, default=Path("configs/pilot.json"))
+    pilot.add_argument("--xfoil", type=Path, default=Path("tools/xfoil/xfoil.exe"))
+    pilot.add_argument("--output", type=Path, required=True)
+    args = parser.parse_args()
+    try:
+        if args.command == "geometry":
+            print(dat_text(args.code), end="")
+        else:
+            config = json.loads(args.config.read_text(encoding="utf-8"))
+            print(json.dumps(run_pilot(config, args.xfoil, args.output), indent=2))
+    except (ValueError, OSError) as error:
+        print(f"Error: {error}", file=sys.stderr)
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

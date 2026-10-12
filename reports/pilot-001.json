@@ -1,0 +1,178 @@
+{
+  "date_local": "2026-10-12",
+  "unit_tests_passed": 17,
+  "pilot": {
+    "attempted": 30,
+    "accepted": 30,
+    "failed": 0,
+    "run_states": {
+      "success": 30
+    },
+    "median_case_elapsed_s": 0.08299574999909964,
+    "output_dir": "E:\\my projects\\capstone\\data\\raw\\pilot-001",
+    "completed_utc": "2026-10-12T17:39:03.233162+00:00"
+  },
+  "CL_range": [
+    -0.4798,
+    1.4341
+  ],
+  "CD_range": [
+    0.0054,
+    0.01956
+  ],
+  "comparisons": [
+    {
+      "run": "pilot-repeat",
+      "cases": [
+        {
+          "designation": "0012",
+          "reynolds": 1000000.0,
+          "alpha_deg": 4.0,
+          "delta_CL": 0.0,
+          "delta_CD": 0.0
+        },
+        {
+          "designation": "0012",
+          "reynolds": 1000000.0,
+          "alpha_deg": 10.0,
+          "delta_CL": 0.0,
+          "delta_CD": 0.0
+        },
+        {
+          "designation": "2412",
+          "reynolds": 1000000.0,
+          "alpha_deg": 4.0,
+          "delta_CL": 0.0,
+          "delta_CD": 0.0
+        },
+        {
+          "designation": "2412",
+          "reynolds": 1000000.0,
+          "alpha_deg": 10.0,
+          "delta_CL": 0.0,
+          "delta_CD": 0.0
+        },
+        {
+          "designation": "4415",
+          "reynolds": 1000000.0,
+          "alpha_deg": 4.0,
+          "delta_CL": 0.0,
+          "delta_CD": 0.0
+        },
+        {
+          "designation": "4415",
+          "reynolds": 1000000.0,
+          "alpha_deg": 10.0,
+          "delta_CL": 0.0,
+          "delta_CD": 0.0
+        }
+      ],
+      "max_abs_delta_CL": 0.0,
+      "max_abs_delta_CD": 0.0
+    },
+    {
+      "run": "pilot-panels-240",
+      "cases": [
+        {
+          "designation": "0012",
+          "reynolds": 1000000.0,
+          "alpha_deg": 4.0,
+          "delta_CL": 0.00040000000000001146,
+          "delta_CD": 2.0000000000000052e-05
+        },
+        {
+          "designation": "0012",
+          "reynolds": 1000000.0,
+          "alpha_deg": 10.0,
+          "delta_CL": -0.0007999999999999119,
+          "delta_CD": 4.99999999999997e-05
+        },
+        {
+          "designation": "2412",
+          "reynolds": 1000000.0,
+          "alpha_deg": 4.0,
+          "delta_CL": 9.999999999998899e-05,
+          "delta_CD": 2.0000000000000052e-05
+        },
+        {
+          "designation": "2412",
+          "reynolds": 1000000.0,
+          "alpha_deg": 10.0,
+          "delta_CL": -0.0014000000000000679,
+          "delta_CD": 8.99999999999998e-05
+        },
+        {
+          "designation": "4415",
+          "reynolds": 1000000.0,
+          "alpha_deg": 4.0,
+          "delta_CL": -0.00019999999999997797,
+          "delta_CD": 9.999999999999593e-06
+        },
+        {
+          "designation": "4415",
+          "reynolds": 1000000.0,
+          "alpha_deg": 10.0,
+          "delta_CL": -0.0006999999999999229,
+          "delta_CD": 4.999999999999796e-05
+        }
+      ],
+      "max_abs_delta_CL": 0.0014000000000000679,
+      "max_abs_delta_CD": 8.99999999999998e-05
+    },
+    {
+      "run": "pilot-iterations-400",
+      "cases": [
+        {
+          "designation": "0012",
+          "reynolds": 1000000.0,
+          "alpha_deg": 4.0,
+          "delta_CL": 0.0,
+          "delta_CD": 0.0
+        },
+        {
+          "designation": "0012",
+          "reynolds": 1000000.0,
+          "alpha_deg": 10.0,
+          "delta_CL": 0.0,
+          "delta_CD": 0.0
+        },
+        {
+          "designation": "2412",
+          "reynolds": 1000000.0,
+          "alpha_deg": 4.0,
+          "delta_CL": 0.0,
+          "delta_CD": 0.0
+        },
+        {
+          "designation": "2412",
+          "reynolds": 1000000.0,
+          "alpha_deg": 10.0,
+          "delta_CL": 0.0,
+          "delta_CD": 0.0
+        },
+        {
+          "designation": "4415",
+          "reynolds": 1000000.0,
+          "alpha_deg": 4.0,
+          "delta_CL": 0.0,
+          "delta_CD": 0.0
+        },
+        {
+          "designation": "4415",
+          "reynolds": 1000000.0,
+          "alpha_deg": 10.0,
+          "delta_CL": 0.0,
+          "delta_CD": 0.0
+        }
+      ],
+      "max_abs_delta_CL": 0.0,
+      "max_abs_delta_CD": 0.0
+    }
+  ],
+  "artifact_sha256": {
+    "data\\raw\\pilot-001\\labels.csv": "182bb2731c40b8f9ae75530947245ea993b102965abbce534178217c1ea46b91",
+    "data\\raw\\pilot-iterations-400\\labels.csv": "4df94e490041395ae0121a78568ae24235468bd860285ace3b475698e4673e7a",
+    "data\\raw\\pilot-panels-240\\labels.csv": "fa2be2cfb0b877a855a6711b5845bfd0e85de99c7b4f249d040a05618a8c2a60",
+    "data\\raw\\pilot-repeat\\labels.csv": "eb93f16a372070b0de640407746c932c4fecfd13950e2c73bee14ff28b271b9b"
+  }
+}

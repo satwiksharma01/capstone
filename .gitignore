@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+graphify-out/
+.graphify_cache/
+tools/xfoil/
+data/raw/
+data/processed/

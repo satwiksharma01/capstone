@@ -1,0 +1,117 @@
+import json
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+from capstone.solver import parse_polar, run_case
+
+
+POLAR = """XFOIL Version 6.99
+ Calculated polar for: NACA 2412
+ 1 1 Reynolds number fixed          Mach number fixed
+ xtrf =   1.000 (top)        1.000 (bottom)
+ Mach =   0.000     Re =     1.000 e 6     Ncrit =   9.000
+ alpha CL CD CDp CM Top_Xtr Bot_Xtr
+ ----- ------ ------- ------- ------ ------ ------
+ 4.000 0.7168 0.00700 0.00234 -0.0566 0.3858 0.9999
+"""
+
+
+class PolarTests(unittest.TestCase):
+    def test_returns_only_the_requested_converged_polar_point(self):
+        result = parse_polar(POLAR, 4.0)
+        self.assertEqual(result, {"returned_alpha_deg": 4.0, "CL": 0.7168, "CD": 0.007})
+        self.assertIsNone(parse_polar(POLAR, 3.0))
+
+    def test_empty_polar_means_no_converged_point(self):
+        self.assertIsNone(parse_polar(POLAR.rsplit("\n", 2)[0] + "\n", 4.0))
+
+    def test_iteration_output_is_not_a_polar(self):
+        with self.assertRaises(ValueError):
+            parse_polar("a = 4.000 CL = 0.7168 CD = 0.00700", 4.0)
+
+    def test_invalid_or_ambiguous_rows_are_rejected(self):
+        for text in [POLAR.replace("0.00700", "nan"),
+                     POLAR.replace("0.00700", "-0.001"),
+                     POLAR + POLAR.splitlines()[-1] + "\n",
+                     POLAR.replace("0.7168", "********")]:
+            with self.subTest(text=text), self.assertRaises(ValueError):
+                parse_polar(text, 4.0)
+
+
+class RunnerTests(unittest.TestCase):
+    def test_mismatched_polar_conditions_are_rejected(self):
+        for before, after in [("NACA 2412", "NACA 0012"), ("1.000 e 6", "0.500 e 6"),
+                              ("Mach =   0.000", "Mach =   0.100"), ("Ncrit =   9.000", "Ncrit =   5.000"),
+                              ("1.000 (top)", "0.100 (top)"), ("1 1 Reynolds", "2 1 Reynolds")]:
+            def solver(*args, **kwargs):
+                (kwargs["cwd"] / "polar.txt").write_text(POLAR.replace(before, after))
+                return subprocess.CompletedProcess(args[0], 0)
+            with self.subTest(after=after), tempfile.TemporaryDirectory() as folder:
+                with patch("capstone.solver.subprocess.run", solver):
+                    result = run_case(Path(sys.executable), "2412", 1e6, 4, Path(folder) / "case")
+                self.assertFalse(result["accepted"])
+                self.assertEqual(result["run_state"], "parse_error")
+
+    def test_success_preserves_inputs_and_accepts_only_the_saved_polar(self):
+        def solver(*args, **kwargs):
+            (kwargs["cwd"] / "polar.txt").write_text(POLAR)
+            return subprocess.CompletedProcess(args[0], 0)
+
+        with tempfile.TemporaryDirectory() as folder, patch("capstone.solver.subprocess.run", solver):
+            path = Path(folder) / "attempt"
+            result = run_case(Path(sys.executable), "2412", 1_000_000, 4.0, path)
+            self.assertTrue(result["accepted"])
+            self.assertEqual(result["CL"], 0.7168)
+            self.assertEqual(json.loads((path / "result.json").read_text()), result)
+            self.assertTrue((path / "airfoil.dat").is_file())
+            self.assertTrue((path / "input.in").is_file())
+            with self.assertRaises(FileExistsError):
+                run_case(Path(sys.executable), "2412", 1_000_000, 4.0, path)
+
+    def test_no_polar_is_nonconverged_and_never_a_zero_label(self):
+        with tempfile.TemporaryDirectory() as folder, patch("capstone.solver.subprocess.run") as solver:
+            solver.return_value.returncode = 0
+            result = run_case(Path(sys.executable), "0012", 1_000_000, 4, Path(folder) / "run")
+            self.assertEqual(result["run_state"], "nonconverged")
+            self.assertFalse(result["accepted"])
+            self.assertIsNone(result["CL"])
+
+    def test_timeout_and_execution_errors_are_preserved(self):
+        for error, state in [(subprocess.TimeoutExpired("xfoil", 1), "timeout"),
+                             (OSError("cannot start"), "process_error")]:
+            with self.subTest(state=state), tempfile.TemporaryDirectory() as folder:
+                with patch("capstone.solver.subprocess.run", side_effect=error):
+                    path = Path(folder) / "run"
+                    result = run_case(Path(sys.executable), "0012", 1_000_000, 4, path)
+                self.assertEqual(result["run_state"], state)
+                self.assertFalse(result["accepted"])
+                self.assertTrue((path / "solver.log").is_file())
+
+    def test_nonzero_exit_and_bad_polar_are_not_accepted(self):
+        def solver(*args, **kwargs):
+            (kwargs["cwd"] / "polar.txt").write_text(POLAR.replace("0.00700", "nan"))
+            return subprocess.CompletedProcess(args[0], 0)
+
+        with tempfile.TemporaryDirectory() as folder, patch("capstone.solver.subprocess.run", solver):
+            result = run_case(Path(sys.executable), "0012", 1_000_000, 4, Path(folder) / "bad")
+            self.assertEqual(result["run_state"], "parse_error")
+        with tempfile.TemporaryDirectory() as folder, patch("capstone.solver.subprocess.run") as failed:
+            failed.return_value.returncode = 1
+            result = run_case(Path(sys.executable), "0012", 1_000_000, 4, Path(folder) / "failed")
+            self.assertEqual(result["run_state"], "process_error")
+
+    def test_invalid_operating_conditions_fail_before_writing(self):
+        with tempfile.TemporaryDirectory() as folder:
+            for reynolds, alpha in [(float("nan"), 0), (1e6, float("inf")), (1e6, 15), (0, 4)]:
+                path = Path(folder) / "not_created"
+                with self.assertRaises(ValueError):
+                    run_case(Path(sys.executable), "0012", reynolds, alpha, path)
+                self.assertFalse(path.exists())
+
+
+if __name__ == "__main__":
+    unittest.main()

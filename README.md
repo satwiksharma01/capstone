@@ -1,0 +1,39 @@
+# Capstone airfoil surrogate project
+
+**AI-Based Real-Time Aerodynamic Prediction and Optimization of Airfoils Using Surrogate Modeling**
+
+First working slice: finite-trailing-edge NACA four-digit geometry, isolated XFOIL runs, and a reproducible pilot dataset with rejected cases preserved. The surrogate, optimizer and interactive application are the next milestones; they have not been implemented or evaluated yet.
+
+## Run on this computer
+
+Open PowerShell in `E:\my projects\capstone`. Python 3.11 or newer is sufficient; this slice uses only the standard library. Verified with Python 3.13.2 and the official Windows XFOIL 6.99 binary.
+
+```powershell
+C:\Python313\python.exe -m unittest discover -s tests -v
+C:\Python313\python.exe -m capstone geometry 2412
+C:\Python313\python.exe -m capstone pilot --output data/raw/pilot-001
+```
+
+Use a **new output directory** for each run. Existing runs are never overwritten. `tools/xfoil/xfoil.exe` is the default solver location; `--xfoil` accepts another executable. Download provenance and source availability are recorded in [tools/SOURCES.md](tools/SOURCES.md).
+
+## Pilot and evidence
+
+[configs/pilot.json](configs/pilot.json) defines 30 cases: NACA 0012, 2412 and 4415; Reynolds 500,000 and 1,000,000; angles −4°, 0°, 4°, 8° and 10°. Mach is fixed at zero, Ncrit at 9, natural transition with forced-transition limits at the trailing edge, 160 solver panels, and 200 iterations. Coordinates use 81 points per side and a finite trailing edge.
+
+Each run contains:
+
+- `manifest.json`: configuration, Python/platform, solver and source hashes, timing boundary.
+- `geometry.csv` and `geometry/`: canonical geometry identities and coordinate files.
+- `case_XXXX/`: input commands, geometry, settings, solver output, saved polar and result.
+- `attempts.csv`: every attempted case, including failures with blank coefficients.
+- `labels.csv`: only accepted saved polar rows; `summary.json`: outcome counts.
+
+Acceptance verifies the saved polar's geometry, operating mode, Reynolds number, Mach, Ncrit and transition limits, then requires a unique finite row at the requested angle with positive viscous drag. Iteration output is never used as a label. Run states are `success`, `nonconverged`, `timeout`, `process_error`, and `parse_error`. Invalid requests fail before creating output.
+
+Study bounds currently enforced: camber 0–6%, camber position 20–60% for cambered sections, thickness 8–18%, Reynolds 500,000–2,000,000, and alpha −4° to 10°. Symmetric designations are canonicalized so equivalent sections share one geometry group for later dataset splitting.
+
+## Working notes and next gate
+
+Obsidian documentation lives at `D:\obsidian\capstone`; start with `README.md` and `4 progress/capstone status.md`. Results and next steps are in [reports/pilot-001.md](reports/pilot-001.md). Graphify's generated project map is in `graphify-out/GRAPH_REPORT.md` and `graphify-out/graph.html` after extraction.
+
+This pilot establishes that the data pipeline runs. It does not establish experimental aerodynamic accuracy, validate the full design envelope, or demonstrate surrogate accuracy/speed. Before bulk generation, review convergence and panel sensitivity, freeze the evaluation protocol, and hold out entire geometry groups. Raw solver data, downloaded tools and generated graphs stay local and are ignored by Git.

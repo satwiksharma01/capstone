@@ -1,0 +1,8 @@
+{
+  "naca_codes": ["0012", "2412", "4415"],
+  "reynolds": [500000, 1000000],
+  "alpha_deg": [-4, 0, 4, 8, 10],
+  "panels": 160,
+  "iterations": 200,
+  "timeout_s": 30
+}
