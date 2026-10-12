@@ -1,0 +1,198 @@
+{
+  "summary": {
+    "batches": {
+      "panels-080": {
+        "attempted": 135,
+        "accepted": 132,
+        "failed": 3,
+        "run_states": {
+          "success": 132,
+          "nonconverged": 3
+        },
+        "median_case_elapsed_s": 0.05346000000281492,
+        "output_dir": "E:\\my projects\\capstone\\data\\raw\\verification-001\\panels-080",
+        "completed_utc": "2026-10-12T18:18:24.977855+00:00"
+      },
+      "panels-160": {
+        "attempted": 135,
+        "accepted": 132,
+        "failed": 3,
+        "run_states": {
+          "success": 132,
+          "nonconverged": 3
+        },
+        "median_case_elapsed_s": 0.08248570000432665,
+        "output_dir": "E:\\my projects\\capstone\\data\\raw\\verification-001\\panels-160",
+        "completed_utc": "2026-10-12T18:18:40.194228+00:00"
+      },
+      "panels-240": {
+        "attempted": 135,
+        "accepted": 126,
+        "failed": 9,
+        "run_states": {
+          "nonconverged": 9,
+          "success": 126
+        },
+        "median_case_elapsed_s": 0.1487727999992785,
+        "output_dir": "E:\\my projects\\capstone\\data\\raw\\verification-001\\panels-240",
+        "completed_utc": "2026-10-12T18:19:16.851663+00:00"
+      },
+      "coordinates-161": {
+        "attempted": 36,
+        "accepted": 33,
+        "failed": 3,
+        "run_states": {
+          "success": 33,
+          "nonconverged": 3
+        },
+        "median_case_elapsed_s": 0.17108455000197864,
+        "output_dir": "E:\\my projects\\capstone\\data\\raw\\verification-001\\coordinates-161",
+        "completed_utc": "2026-10-12T18:19:29.067106+00:00"
+      },
+      "iterations-400": {
+        "attempted": 36,
+        "accepted": 33,
+        "failed": 3,
+        "run_states": {
+          "nonconverged": 3,
+          "success": 33
+        },
+        "median_case_elapsed_s": 0.1513176000007661,
+        "output_dir": "E:\\my projects\\capstone\\data\\raw\\verification-001\\iterations-400",
+        "completed_utc": "2026-10-12T18:19:48.232510+00:00"
+      }
+    },
+    "comparisons": {
+      "panels-80-to-160": {
+        "compared": 135,
+        "both_accepted": 130,
+        "max_abs_delta_CL": 0.060699999999999976,
+        "max_abs_delta_CD": 0.01002
+      },
+      "panels-160-to-240": {
+        "compared": 135,
+        "both_accepted": 126,
+        "max_abs_delta_CL": 0.020100000000000007,
+        "max_abs_delta_CD": 0.0014700000000000026
+      },
+      "coordinates-81-to-161": {
+        "compared": 36,
+        "both_accepted": 31,
+        "max_abs_delta_CL": 0.0020999999999999908,
+        "max_abs_delta_CD": 0.00033000000000000043
+      },
+      "iterations-200-to-400": {
+        "compared": 36,
+        "both_accepted": 32,
+        "max_abs_delta_CL": 0.0,
+        "max_abs_delta_CD": 0.0
+      }
+    },
+    "attempted": 477,
+    "accepted": 456,
+    "failed": 21
+  },
+  "worst_pairs": {
+    "panels-80-to-160": {
+      "delta_CL": {
+        "comparison": "panels-80-to-160",
+        "designation": "6618",
+        "reynolds": "500000.0",
+        "alpha_deg": "-4.0",
+        "baseline_state": "success",
+        "variant_state": "success",
+        "both_accepted": "True",
+        "delta_CL": "0.060699999999999976",
+        "delta_CD": "-0.0009499999999999995"
+      },
+      "delta_CD": {
+        "comparison": "panels-80-to-160",
+        "designation": "0008",
+        "reynolds": "2000000.0",
+        "alpha_deg": "10.0",
+        "baseline_state": "success",
+        "variant_state": "success",
+        "both_accepted": "True",
+        "delta_CL": "0.048799999999999955",
+        "delta_CD": "-0.01002"
+      }
+    },
+    "panels-160-to-240": {
+      "delta_CL": {
+        "comparison": "panels-160-to-240",
+        "designation": "6618",
+        "reynolds": "500000.0",
+        "alpha_deg": "-4.0",
+        "baseline_state": "success",
+        "variant_state": "success",
+        "both_accepted": "True",
+        "delta_CL": "0.020100000000000007",
+        "delta_CD": "-0.00037000000000000054"
+      },
+      "delta_CD": {
+        "comparison": "panels-160-to-240",
+        "designation": "0008",
+        "reynolds": "1000000.0",
+        "alpha_deg": "10.0",
+        "baseline_state": "success",
+        "variant_state": "success",
+        "both_accepted": "True",
+        "delta_CL": "0.005700000000000038",
+        "delta_CD": "-0.0014700000000000026"
+      }
+    },
+    "coordinates-81-to-161": {
+      "delta_CL": {
+        "comparison": "coordinates-81-to-161",
+        "designation": "2208",
+        "reynolds": "500000.0",
+        "alpha_deg": "10.0",
+        "baseline_state": "success",
+        "variant_state": "success",
+        "both_accepted": "True",
+        "delta_CL": "0.0020999999999999908",
+        "delta_CD": "-0.00033000000000000043"
+      },
+      "delta_CD": {
+        "comparison": "coordinates-81-to-161",
+        "designation": "2208",
+        "reynolds": "500000.0",
+        "alpha_deg": "10.0",
+        "baseline_state": "success",
+        "variant_state": "success",
+        "both_accepted": "True",
+        "delta_CL": "0.0020999999999999908",
+        "delta_CD": "-0.00033000000000000043"
+      }
+    },
+    "iterations-200-to-400": {
+      "delta_CL": {
+        "comparison": "iterations-200-to-400",
+        "designation": "0012",
+        "reynolds": "500000.0",
+        "alpha_deg": "10.0",
+        "baseline_state": "success",
+        "variant_state": "success",
+        "both_accepted": "True",
+        "delta_CL": "0.0",
+        "delta_CD": "0.0"
+      },
+      "delta_CD": {
+        "comparison": "iterations-200-to-400",
+        "designation": "0012",
+        "reynolds": "500000.0",
+        "alpha_deg": "10.0",
+        "baseline_state": "success",
+        "variant_state": "success",
+        "both_accepted": "True",
+        "delta_CL": "0.0",
+        "delta_CD": "0.0"
+      }
+    }
+  },
+  "artifact_sha256": {
+    "study_plan.json": "f2f497520bb87c63fc8c74c4b8be10031a12be272f3530a9eef3fe79e10d24fa",
+    "study_summary.json": "75f68914a2c948e169c9afbd54df9cb6c2dc5c663962cf5adf441f5b817e2ae6",
+    "comparisons.csv": "b19350a1427e0c3d91222008372622282e642253c2467d8c536c1887d617e55e"
+  }
+}

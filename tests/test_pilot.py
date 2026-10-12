@@ -1,5 +1,6 @@
 import csv
 import json
+import hashlib
 import subprocess
 import sys
 import tempfile
@@ -15,6 +16,13 @@ CONFIG = {"naca_codes": ["0012", "2412"], "reynolds": [1_000_000],
 
 
 class PilotTests(unittest.TestCase):
+    def test_optional_coordinate_resolution_and_invalid_counts(self):
+        self.assertEqual(validate_config(CONFIG)["points_per_side"], 81)
+        self.assertEqual(validate_config(CONFIG | {"points_per_side": 161})["points_per_side"], 161)
+        for count in [2, 202, 81.5, True]:
+            with self.subTest(count=count), self.assertRaises(ValueError):
+                validate_config(CONFIG | {"points_per_side": count})
+
     def test_rejects_bad_configuration_before_any_solver_work(self):
         for change in [{"naca_codes": ["0012", "0312"]}, {"alpha_deg": [float("nan")]},
                        {"reynolds": []}, {"iterations": True}, {"extra": 1}]:
@@ -51,6 +59,10 @@ class PilotTests(unittest.TestCase):
             self.assertEqual(attempts[1]["CL"], "")
             self.assertEqual(len({row["geometry_group_id"] for row in attempts}), 2)
             self.assertTrue(json.loads((path / "manifest.json").read_text())["code_sha256"])
+            with (path / "geometry.csv").open(newline="") as stream:
+                for row in csv.DictReader(stream):
+                    geometry_file = path / "geometry" / (row["designation"] + ".dat")
+                    self.assertEqual(row["geometry_id"], hashlib.sha256(geometry_file.read_bytes()).hexdigest())
             with self.assertRaises(FileExistsError):
                 run_pilot(CONFIG, Path(sys.executable), path)
 

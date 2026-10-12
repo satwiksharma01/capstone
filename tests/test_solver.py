@@ -1,4 +1,5 @@
 import json
+import hashlib
 import subprocess
 import sys
 import tempfile
@@ -43,6 +44,21 @@ class PolarTests(unittest.TestCase):
 
 
 class RunnerTests(unittest.TestCase):
+    def test_coordinate_resolution_is_recorded_and_changes_geometry_identity(self):
+        def solver(*args, **kwargs):
+            (kwargs["cwd"] / "polar.txt").write_text(POLAR)
+            return subprocess.CompletedProcess(args[0], 0)
+        with tempfile.TemporaryDirectory() as folder, patch("capstone.solver.subprocess.run", solver):
+            root = Path(folder)
+            coarse = run_case(Path(sys.executable), "2412", 1e6, 4, root / "coarse")
+            fine = run_case(Path(sys.executable), "2412", 1e6, 4, root / "fine", points_per_side=161)
+            self.assertNotEqual(coarse["geometry_id"], fine["geometry_id"])
+            self.assertEqual(len((root / "fine" / "airfoil.dat").read_text().splitlines()), 322)
+            self.assertEqual(json.loads((root / "fine" / "settings.json").read_text())["points_per_side"], 161)
+            with self.assertRaises(ValueError):
+                run_case(Path(sys.executable), "2412", 1e6, 4, root / "invalid", points_per_side=True)
+            self.assertFalse((root / "invalid").exists())
+
     def test_mismatched_polar_conditions_are_rejected(self):
         for before, after in [("NACA 2412", "NACA 0012"), ("1.000 e 6", "0.500 e 6"),
                               ("Mach =   0.000", "Mach =   0.100"), ("Ncrit =   9.000", "Ncrit =   5.000"),
@@ -68,6 +84,7 @@ class RunnerTests(unittest.TestCase):
             self.assertEqual(result["CL"], 0.7168)
             self.assertEqual(json.loads((path / "result.json").read_text()), result)
             self.assertTrue((path / "airfoil.dat").is_file())
+            self.assertEqual(result["geometry_id"], hashlib.sha256((path / "airfoil.dat").read_bytes()).hexdigest())
             self.assertTrue((path / "input.in").is_file())
             with self.assertRaises(FileExistsError):
                 run_case(Path(sys.executable), "2412", 1_000_000, 4.0, path)

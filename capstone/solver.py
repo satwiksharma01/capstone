@@ -50,7 +50,7 @@ def parse_polar(text: str, alpha_deg: float) -> dict | None:
 
 
 def validate_case(code: str, reynolds: float, alpha_deg: float, *, panels: int = 160,
-                  iterations: int = 200, timeout_s: float = 30) -> str:
+                  iterations: int = 200, timeout_s: float = 30, points_per_side: int = 81) -> str:
     code = canonical_code(code)
     for value, low, high, name in [(reynolds, 500_000, 2_000_000, "Reynolds number"),
                                     (alpha_deg, -4, 10, "angle of attack"),
@@ -61,24 +61,27 @@ def validate_case(code: str, reynolds: float, alpha_deg: float, *, panels: int =
         raise ValueError("panels must be an integer between 80 and 240.")
     if type(iterations) is not int or not 1 <= iterations <= 1000:
         raise ValueError("iterations must be an integer between 1 and 1000.")
+    if type(points_per_side) is not int or not 3 <= points_per_side <= 201:
+        raise ValueError("points_per_side must be an integer between 3 and 201.")
     return code
 
 
 def run_case(executable: Path, code: str, reynolds: float, alpha_deg: float,
              output_dir: Path, *, panels: int = 160, iterations: int = 200,
-             timeout_s: float = 30) -> dict:
+             timeout_s: float = 30, points_per_side: int = 81) -> dict:
     code = validate_case(code, reynolds, alpha_deg, panels=panels,
-                         iterations=iterations, timeout_s=timeout_s)
+                         iterations=iterations, timeout_s=timeout_s, points_per_side=points_per_side)
     executable = Path(executable).resolve(strict=True)
     if not executable.is_file():
         raise ValueError("XFOIL executable must be a file.")
     output_dir = Path(output_dir).resolve()
     output_dir.mkdir(parents=True, exist_ok=False)
-    geometry = dat_text(code)
+    geometry = dat_text(code, points_per_side)
     settings = {"solver_sha256": hashlib.sha256(executable.read_bytes()).hexdigest(),
                 "panels": panels, "iterations": iterations, "timeout_s": timeout_s,
                 "mach": 0.0, "ncrit": 9.0, "xtr_top": 1.0, "xtr_bottom": 1.0,
-                "points_per_side": 81, "trailing_edge": "finite", "protocol_version": 1}
+                "points_per_side": points_per_side, "trailing_edge": "finite", "protocol_version": 2,
+                "coordinate_newline": "LF", "coordinate_decimal_places": 10}
     config_id = hashlib.sha256(json.dumps(settings, sort_keys=True).encode()).hexdigest()
     geometry_hash = hashlib.sha256(geometry.encode("ascii")).hexdigest()
     inputs = {"geometry_hash": geometry_hash, "reynolds": float(reynolds),
@@ -89,8 +92,8 @@ def run_case(executable: Path, code: str, reynolds: float, alpha_deg: float,
                         "OPER", "TYPE 1", f"VISC {reynolds}", "MACH 0", f"ITER {iterations}",
                         "VPAR", "N 9", "XTR 1 1", "", "PACC", "polar.txt", "",
                         f"ALFA {alpha_deg}", "PACC", "", "QUIT", ""])
-    (output_dir / "airfoil.dat").write_text(geometry, encoding="ascii")
-    (output_dir / "input.in").write_text(script, encoding="ascii")
+    (output_dir / "airfoil.dat").write_text(geometry, encoding="ascii", newline="\n")
+    (output_dir / "input.in").write_text(script, encoding="ascii", newline="\n")
     (output_dir / "settings.json").write_text(json.dumps(settings, indent=2), encoding="utf-8")
     result = {"attempt_id": uuid.uuid4().hex, "case_id": case_id, "designation": code,
               "geometry_id": geometry_hash, "geometry_group_id": geometry_hash,

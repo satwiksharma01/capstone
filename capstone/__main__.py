@@ -7,6 +7,7 @@ from pathlib import Path
 
 from .geometry import dat_text
 from .pilot import run_pilot
+from .study import run_study
 
 
 def main() -> int:
@@ -18,13 +19,18 @@ def main() -> int:
     pilot.add_argument("--config", type=Path, default=Path("configs/pilot.json"))
     pilot.add_argument("--xfoil", type=Path, default=Path("tools/xfoil/xfoil.exe"))
     pilot.add_argument("--output", type=Path, required=True)
+    study = commands.add_parser("study", help="run three panel levels and separate coordinate/iteration checks")
+    study.add_argument("--config", type=Path, default=Path("configs/verification-grid.json"))
+    study.add_argument("--xfoil", type=Path, default=Path("tools/xfoil/xfoil.exe"))
+    study.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     try:
         if args.command == "geometry":
             print(dat_text(args.code), end="")
         else:
             config = json.loads(args.config.read_text(encoding="utf-8"))
-            print(json.dumps(run_pilot(config, args.xfoil, args.output), indent=2))
+            runner = run_study if args.command == "study" else run_pilot
+            print(json.dumps(runner(config, args.xfoil, args.output), indent=2))
     except (ValueError, OSError) as error:
         print(f"Error: {error}", file=sys.stderr)
         return 1

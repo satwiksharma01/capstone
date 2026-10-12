@@ -18,16 +18,17 @@ from .solver import run_case, validate_case
 
 def validate_config(config: dict) -> dict:
     keys = {"naca_codes", "reynolds", "alpha_deg", "panels", "iterations", "timeout_s"}
-    if not isinstance(config, dict) or set(config) != keys:
-        raise ValueError(f"Configuration must contain exactly: {', '.join(sorted(keys))}.")
+    if not isinstance(config, dict) or not keys <= set(config) <= keys | {"points_per_side"}:
+        raise ValueError(f"Configuration requires {', '.join(sorted(keys))}; optional: points_per_side.")
     for key in ("naca_codes", "reynolds", "alpha_deg"):
         if not isinstance(config[key], list) or not config[key]:
             raise ValueError(f"{key} must be a nonempty list.")
     codes = [canonical_code(code) for code in config["naca_codes"]]
     options = {key: config[key] for key in ("panels", "iterations", "timeout_s")}
+    options["points_per_side"] = config.get("points_per_side", 81)
     for code, reynolds, alpha in itertools.product(codes, config["reynolds"], config["alpha_deg"]):
         validate_case(code, reynolds, alpha, **options)
-    normalized = config | {"naca_codes": codes}
+    normalized = config | {"naca_codes": codes, "points_per_side": options["points_per_side"]}
     for key in ("naca_codes", "reynolds", "alpha_deg"):
         if len(set(normalized[key])) != len(normalized[key]):
             raise ValueError(f"{key} contains duplicate cases or equivalent geometries.")
@@ -61,16 +62,16 @@ def run_pilot(config: dict, executable: Path, output_dir: Path) -> dict:
     geometry_dir.mkdir()
     catalog = []
     for code in config["naca_codes"]:
-        geometry = dat_text(code)
+        geometry = dat_text(code, config["points_per_side"])
         geometry_id = hashlib.sha256(geometry.encode("ascii")).hexdigest()
         m, p, t = parameters(code)
-        (geometry_dir / f"{code}.dat").write_text(geometry, encoding="ascii")
+        (geometry_dir / f"{code}.dat").write_text(geometry, encoding="ascii", newline="\n")
         catalog.append({"designation": code, "geometry_id": geometry_id, "geometry_group_id": geometry_id,
-                        "m": m, "p": p, "t": t, "points_per_side": 81, "trailing_edge": "finite",
+                        "m": m, "p": p, "t": t, "points_per_side": config["points_per_side"], "trailing_edge": "finite",
                         "generator_sha256": manifest["code_sha256"]["geometry.py"]})
     write_csv(output_dir / "geometry.csv", catalog, list(catalog[0]))
     results = []
-    options = {key: config[key] for key in ("panels", "iterations", "timeout_s")}
+    options = {key: config[key] for key in ("panels", "iterations", "timeout_s", "points_per_side")}
     with (output_dir / "attempts.csv").open("w", newline="", encoding="utf-8") as stream:
         writer = None
         for index, (code, reynolds, alpha) in enumerate(itertools.product(

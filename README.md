@@ -37,3 +37,9 @@ Study bounds currently enforced: camber 0–6%, camber position 20–60% for cam
 Obsidian documentation lives at `D:\obsidian\capstone`; start with `README.md` and `4 progress/capstone status.md`. Results and next steps are in [reports/pilot-001.md](reports/pilot-001.md). Graphify's generated project map is in `graphify-out/GRAPH_REPORT.md` and `graphify-out/graph.html` after extraction.
 
 This pilot establishes that the data pipeline runs. It does not establish experimental aerodynamic accuracy, validate the full design envelope, or demonstrate surrogate accuracy/speed. Before bulk generation, review convergence and panel sensitivity, freeze the evaluation protocol, and hold out entire geometry groups. Raw solver data, downloaded tools and generated graphs stay local and are ignored by Git.
+
+## Independent verification and wider study
+
+Run `python -m capstone study --output data/raw/verification-new` for the fixed 477-attempt study. Configuration is in `configs/verification-grid.json`; `points_per_side` is optional for pilot configurations (default 81). Protocol 2 writes LF coordinate files so their byte hashes match geometry identities. Historical runs remain unchanged.
+
+[Verification report and error ledger](reports/verification-001.md): 456/477 accepted, with failures preserved and unresolved panel sensitivity. The reference-data gate remains partial; bulk training is not yet justified. Graphify was queried to trace geometry, polar parsing and validation dependencies; the generated map predates this increment and is marked for refresh.

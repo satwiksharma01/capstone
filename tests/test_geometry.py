@@ -1,10 +1,29 @@
 import math
+import csv
 import unittest
+from pathlib import Path
 
 from capstone.geometry import canonical_code, coordinates, parameters
 
 
 class GeometryTests(unittest.TestCase):
+    def test_matches_independent_published_coordinate_table(self):
+        self.check_reference("pdas_naca4_reference.csv", 0.00000051)
+
+    def test_matches_separate_high_precision_arithmetic(self):
+        self.check_reference("naca4_decimal_reference.csv", 2e-14)
+
+    def check_reference(self, name, tolerance):
+        with (Path(__file__).parent / "fixtures" / name).open(newline="") as stream:
+            for row in csv.DictReader(stream):
+                points = coordinates(row["designation"], 7)
+                i = {0.0: 0, 0.25: 2, 0.5: 3, 0.75: 4, 1.0: 6}[float(row["x_station"])]
+                actual = (*points[6 - i], *points[6 + i])
+                expected = tuple(float(row[key]) for key in ("xu", "yu", "xl", "yl"))
+                with self.subTest(code=row["designation"], station=row["x_station"]):
+                    for measured, reference in zip(actual, expected):
+                        self.assertAlmostEqual(measured, reference, delta=tolerance)
+
     def test_symmetric_shapes_share_a_canonical_identity(self):
         self.assertEqual(canonical_code("0312"), "0012")
         self.assertEqual(coordinates("0312"), coordinates("0012"))
