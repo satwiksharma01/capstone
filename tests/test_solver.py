@@ -44,6 +44,63 @@ class PolarTests(unittest.TestCase):
 
 
 class RunnerTests(unittest.TestCase):
+    def test_continuation_records_seed_coverage_and_only_accepts_the_target(self):
+        def solver(*args, **kwargs):
+            header = "\n".join(POLAR.splitlines()[:-1]) + "\n"
+            row = POLAR.splitlines()[-1]
+            (kwargs["cwd"] / "polar.txt").write_text(header + row.replace("4.000", "0.000") + "\n" + row + "\n")
+            return subprocess.CompletedProcess(args[0], 0)
+        with tempfile.TemporaryDirectory() as folder, patch("capstone.solver.subprocess.run", solver):
+            root = Path(folder)
+            warm = run_case(Path(sys.executable), "2412", 1e6, 4, root / "warm", continuation=True)
+            cold = run_case(Path(sys.executable), "2412", 1e6, 4, root / "cold")
+            missing = run_case(Path(sys.executable), "2412", 1e6, 6, root / "missing", continuation=True)
+            self.assertTrue(warm["accepted"])
+            self.assertEqual(warm["returned_alpha_deg"], 4)
+            self.assertEqual(warm["initialization_angles_deg"], [0, 1, 2, 3])
+            self.assertEqual(warm["initialization_converged_angles_deg"], [0])
+            self.assertFalse(warm["initialization_complete"])
+            self.assertIsNone(cold["initialization_complete"])
+            self.assertNotEqual(warm["case_id"], cold["case_id"])
+            self.assertFalse(missing["accepted"])
+            self.assertIsNone(missing["CL"])
+
+    def test_fractional_negative_continuation_and_zero_angle_control(self):
+        def solver(*args, **kwargs):
+            angles = [float(line.split()[1]) for line in kwargs["input"].splitlines() if line.startswith("ALFA ")]
+            expected = [0, -2.5 / 3, -5 / 3, -2.5] if angles[-1] == -2.5 else [0]
+            self.assertEqual(angles, expected)
+            header = "\n".join(POLAR.splitlines()[:-1]) + "\n"
+            row = POLAR.splitlines()[-1]
+            (kwargs["cwd"] / "polar.txt").write_text(header + "\n".join(row.replace("4.000", f"{angle:.3f}") for angle in angles) + "\n")
+            return subprocess.CompletedProcess(args[0], 0)
+        with tempfile.TemporaryDirectory() as folder, patch("capstone.solver.subprocess.run", solver):
+            root = Path(folder)
+            negative = run_case(Path(sys.executable), "2412", 1e6, -2.5, root / "negative", continuation=True)
+            zero = run_case(Path(sys.executable), "2412", 1e6, 0, root / "zero", continuation=True)
+            self.assertTrue(negative["initialization_complete"])
+            self.assertTrue(negative["accepted"])
+            self.assertEqual(zero["initialization_angles_deg"], [])
+            self.assertIsNone(zero["initialization_complete"])
+            for invalid in [1, "yes", None]:
+                with self.assertRaises(ValueError):
+                    run_case(Path(sys.executable), "2412", 1e6, 4, root / "invalid", continuation=invalid)
+            self.assertFalse((root / "invalid").exists())
+
+    def test_continuation_avoids_seed_aliasing_at_saved_angle_precision(self):
+        def solver(*args, **kwargs):
+            angles = [float(line.split()[1]) for line in kwargs["input"].splitlines() if line.startswith("ALFA ")]
+            header = "\n".join(POLAR.splitlines()[:-1]) + "\n"
+            row = POLAR.splitlines()[-1]
+            (kwargs["cwd"] / "polar.txt").write_text(header + "\n".join(row.replace("4.000", f"{angle:.3f}") for angle in angles) + "\n")
+            return subprocess.CompletedProcess(args[0], 0)
+        with tempfile.TemporaryDirectory() as folder, patch("capstone.solver.subprocess.run", solver):
+            for alpha in [1.0001, -1.0001, .0001]:
+                result = run_case(Path(sys.executable), "2412", 1e6, alpha, Path(folder) / str(alpha), continuation=True)
+                self.assertTrue(result["accepted"])
+                path = result["initialization_angles_deg"] + [alpha]
+                self.assertTrue(all(abs(b-a) <= 1 for a, b in zip(path, path[1:])))
+
     def test_coordinate_resolution_is_recorded_and_changes_geometry_identity(self):
         def solver(*args, **kwargs):
             (kwargs["cwd"] / "polar.txt").write_text(POLAR)

@@ -1,0 +1,70 @@
+{
+  "summary": {
+    "batches": {
+      "cold-160": {
+        "attempted": 13,
+        "accepted": 10,
+        "complete_paths": 0
+      },
+      "continuation-160": {
+        "attempted": 13,
+        "accepted": 8,
+        "complete_paths": 8
+      },
+      "cold-240": {
+        "attempted": 13,
+        "accepted": 4,
+        "complete_paths": 0
+      },
+      "continuation-240": {
+        "attempted": 13,
+        "accepted": 5,
+        "complete_paths": 7
+      }
+    },
+    "comparisons": {
+      "cold-to-continuation-160": {
+        "compared": 13,
+        "both_accepted": 8,
+        "max_abs_delta_CL": 0.0,
+        "max_abs_delta_CD": 0.0,
+        "recovered": 0,
+        "recovered_with_complete_path": 0,
+        "lost": 2
+      },
+      "cold-to-continuation-240": {
+        "compared": 13,
+        "both_accepted": 4,
+        "max_abs_delta_CL": 0.0,
+        "max_abs_delta_CD": 0.0,
+        "recovered": 1,
+        "recovered_with_complete_path": 1,
+        "lost": 0
+      },
+      "cold-panels-160-to-240": {
+        "compared": 13,
+        "both_accepted": 4,
+        "max_abs_delta_CL": 0.020100000000000007,
+        "max_abs_delta_CD": 0.0014700000000000026
+      },
+      "continuation-panels-160-to-240": {
+        "compared": 13,
+        "both_accepted": 5,
+        "max_abs_delta_CL": 0.020100000000000007,
+        "max_abs_delta_CD": 0.0014700000000000026
+      }
+    },
+    "target_attempts": 52,
+    "accepted": 27,
+    "seed_commands": 112,
+    "saved_seed_points": 95,
+    "failed": 25
+  },
+  "artifact_sha256": {
+    "manifest.json": "74480e75c49d1487f69443f758c985a7cc32f256c6a2fcdfed1d1f2b13862e2d",
+    "study_plan.json": "c07a51b3f2e05fc44d3400029c5f6c541e6493ccd94b9d1a95c9adb181710063",
+    "study_summary.json": "7bf20598e649b857f4c75d13b13b561586bb6ae53581d37c5ec21124408dccc6",
+    "comparisons.csv": "8afed214765839c2d3be0958aa2a67a4431dd2aec42f2423e4457f99dcda02ec"
+  },
+  "recorded_local_date": "2026-10-13"
+}

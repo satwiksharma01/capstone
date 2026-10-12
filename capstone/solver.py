@@ -50,7 +50,8 @@ def parse_polar(text: str, alpha_deg: float) -> dict | None:
 
 
 def validate_case(code: str, reynolds: float, alpha_deg: float, *, panels: int = 160,
-                  iterations: int = 200, timeout_s: float = 30, points_per_side: int = 81) -> str:
+                  iterations: int = 200, timeout_s: float = 30, points_per_side: int = 81,
+                  continuation: bool = False) -> str:
     code = canonical_code(code)
     for value, low, high, name in [(reynolds, 500_000, 2_000_000, "Reynolds number"),
                                     (alpha_deg, -4, 10, "angle of attack"),
@@ -63,14 +64,17 @@ def validate_case(code: str, reynolds: float, alpha_deg: float, *, panels: int =
         raise ValueError("iterations must be an integer between 1 and 1000.")
     if type(points_per_side) is not int or not 3 <= points_per_side <= 201:
         raise ValueError("points_per_side must be an integer between 3 and 201.")
+    if type(continuation) is not bool:
+        raise ValueError("continuation must be a boolean.")
     return code
 
 
 def run_case(executable: Path, code: str, reynolds: float, alpha_deg: float,
              output_dir: Path, *, panels: int = 160, iterations: int = 200,
-             timeout_s: float = 30, points_per_side: int = 81) -> dict:
+             timeout_s: float = 30, points_per_side: int = 81, continuation: bool = False) -> dict:
     code = validate_case(code, reynolds, alpha_deg, panels=panels,
-                         iterations=iterations, timeout_s=timeout_s, points_per_side=points_per_side)
+                         iterations=iterations, timeout_s=timeout_s, points_per_side=points_per_side,
+                         continuation=continuation)
     executable = Path(executable).resolve(strict=True)
     if not executable.is_file():
         raise ValueError("XFOIL executable must be a file.")
@@ -80,17 +84,23 @@ def run_case(executable: Path, code: str, reynolds: float, alpha_deg: float,
     settings = {"solver_sha256": hashlib.sha256(executable.read_bytes()).hexdigest(),
                 "panels": panels, "iterations": iterations, "timeout_s": timeout_s,
                 "mach": 0.0, "ncrit": 9.0, "xtr_top": 1.0, "xtr_bottom": 1.0,
-                "points_per_side": points_per_side, "trailing_edge": "finite", "protocol_version": 2,
+                "points_per_side": points_per_side, "trailing_edge": "finite", "protocol_version": 4,
+                "initialization": "alpha-continuation" if continuation else "cold",
+                "continuation_max_step_deg": 1.0 if continuation else None,
                 "coordinate_newline": "LF", "coordinate_decimal_places": 10}
     config_id = hashlib.sha256(json.dumps(settings, sort_keys=True).encode()).hexdigest()
     geometry_hash = hashlib.sha256(geometry.encode("ascii")).hexdigest()
     inputs = {"geometry_hash": geometry_hash, "reynolds": float(reynolds),
               "alpha_deg": float(alpha_deg), "solver_config_id": config_id}
     case_id = hashlib.sha256(json.dumps(inputs, sort_keys=True).encode()).hexdigest()
+    # Keep seeds distinguishable from the target at saved-alpha precision (0.001 deg).
+    steps = math.ceil(abs(alpha_deg))
+    seed_angles = [float(alpha_deg) * i / steps for i in range(steps)] if continuation and abs(alpha_deg) > .00102 else []
     # PPAR needs two blank lines: apply changed paneling, then leave its menu.
     script = "\n".join(["PLOP", "G", "", "LOAD airfoil.dat", "PPAR", f"N {panels}", "", "",
                         "OPER", "TYPE 1", f"VISC {reynolds}", "MACH 0", f"ITER {iterations}",
                         "VPAR", "N 9", "XTR 1 1", "", "PACC", "polar.txt", "",
+                        *[f"ALFA {angle}" for angle in seed_angles],
                         f"ALFA {alpha_deg}", "PACC", "", "QUIT", ""])
     (output_dir / "airfoil.dat").write_text(geometry, encoding="ascii", newline="\n")
     (output_dir / "input.in").write_text(script, encoding="ascii", newline="\n")
@@ -101,7 +111,9 @@ def run_case(executable: Path, code: str, reynolds: float, alpha_deg: float,
               "solver_config_id": config_id, "attempt_number": 1, "return_code": None,
               "run_state": "nonconverged", "failure_reason": "No saved converged point at requested alpha.",
               "raw_output_path": str(output_dir / "solver.log"), "accepted": False,
-              "acceptance_reason": "", "returned_alpha_deg": None, "CL": None, "CD": None}
+              "acceptance_reason": "", "returned_alpha_deg": None, "CL": None, "CD": None,
+              "initialization_angles_deg": seed_angles, "initialization_converged_angles_deg": [],
+              "initialization_complete": None}
     started = time.perf_counter()
     with (output_dir / "solver.log").open("w", encoding="utf-8") as log:
         try:
@@ -115,6 +127,9 @@ def run_case(executable: Path, code: str, reynolds: float, alpha_deg: float,
                 polar_text = (output_dir / "polar.txt").read_text(encoding="utf-8")
                 validate_polar_settings(polar_text, code, reynolds)
                 point = parse_polar(polar_text, alpha_deg)
+                saved_seeds = [angle for angle in seed_angles if parse_polar(polar_text, angle) is not None]
+                result["initialization_converged_angles_deg"] = saved_seeds
+                result["initialization_complete"] = len(saved_seeds) == len(seed_angles) if seed_angles else None
                 if point:
                     result.update(point, run_state="success", accepted=True, failure_reason="",
                                   acceptance_reason="Saved polar matches requested geometry/settings; unique finite point with positive viscous drag.")

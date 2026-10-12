@@ -42,4 +42,10 @@ This pilot establishes that the data pipeline runs. It does not establish experi
 
 Run `python -m capstone study --output data/raw/verification-new` for the fixed 477-attempt study. Configuration is in `configs/verification-grid.json`; `points_per_side` is optional for pilot configurations (default 81). Protocol 2 writes LF coordinate files so their byte hashes match geometry identities. Historical runs remain unchanged.
 
-[Verification report and error ledger](reports/verification-001.md): 456/477 accepted, with failures preserved and unresolved panel sensitivity. The reference-data gate remains partial; bulk training is not yet justified. Graphify was queried to trace geometry, polar parsing and validation dependencies; the generated map predates this increment and is marked for refresh.
+[Verification report and error ledger](reports/verification-001.md): 456/477 accepted, with failures preserved and unresolved panel sensitivity. The reference-data gate remains partial; bulk training is not yet justified. Graphify was queried to trace geometry, polar parsing and validation dependencies; the generated map is refreshed after each completed increment; see its report for corpus and extraction limitations.
+
+## Initialization diagnostic
+
+`python -m capstone diagnose --output data/raw/initialization-new` runs the fixed 52-target cold/continuation comparison in a fresh directory. See [results and error ledger](reports/initialization-001.md): 27 accepted targets, 25 nonconvergences; continuation recovered one case and lost two, while the largest panel differences persisted.
+
+The default pilot remains cold. Direct `run_case(..., continuation=True)` uses equal angle steps from zero, no larger than one degree; very small spans (at most 0.00102 degrees) run directly to avoid saved-angle ambiguity. Protocol 4 records method-specific identities, requested/saved seed angles and nonempty-path completeness. Saved polars include seeds; accepted label exports contain only the requested target. A converged target does not imply all seeds converged. No key or new dependency is required.
