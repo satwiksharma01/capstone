@@ -44,6 +44,30 @@ class PolarTests(unittest.TestCase):
 
 
 class RunnerTests(unittest.TestCase):
+    def test_local_density_ratio_changes_commands_and_identity_and_is_validated(self):
+        def solver(*args, **kwargs):
+            (kwargs["cwd"] / "polar.txt").write_text(POLAR)
+            return subprocess.CompletedProcess(args[0], 0)
+        with tempfile.TemporaryDirectory() as folder, patch("capstone.solver.subprocess.run", solver):
+            root = Path(folder)
+            base = run_case(Path(sys.executable), "2412", 1e6, 4, root / "base", panel_refinement=(.005, .02))
+            dense = run_case(Path(sys.executable), "2412", 1e6, 4, root / "dense", panel_refinement=(.005, .02), refined_area_density_ratio=1.0)
+            stronger = run_case(Path(sys.executable), "2412", 1e6, 4, root / "stronger", panel_refinement=(.005, .02), refined_area_density_ratio=4.0)
+            self.assertTrue(dense["accepted"])
+            self.assertIn("R 1.0\nXT 0.005 0.02\nXB 0.005 0.02", (root / "dense" / "input.in").read_text())
+            self.assertEqual(json.loads((root / "dense" / "settings.json").read_text())["refined_area_density_ratio"], 1.0)
+            self.assertEqual(base["geometry_id"], dense["geometry_id"])
+            self.assertNotEqual(base["solver_config_id"], dense["solver_config_id"])
+            self.assertIn("R 4.0\n", (root / "stronger" / "input.in").read_text())
+            self.assertTrue(stronger["accepted"])
+            self.assertNotEqual(stronger["solver_config_id"], dense["solver_config_id"])
+            for ratio in [0, -1, 4.1, True, "1", float('nan'), float('inf')]:
+                with self.assertRaises(ValueError):
+                    run_case(Path(sys.executable), "2412", 1e6, 4, root / "invalid", panel_refinement=(.005, .02), refined_area_density_ratio=ratio)
+            with self.assertRaises(ValueError):
+                run_case(Path(sys.executable), "2412", 1e6, 4, root / "invalid", refined_area_density_ratio=1.0)
+            self.assertFalse((root / "invalid").exists())
+
     def test_local_panel_refinement_and_flow_exports_are_explicit(self):
         def solver(*args, **kwargs):
             script = kwargs["input"]

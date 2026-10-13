@@ -21,3 +21,7 @@ The user confirmed on 2026-10-12 that mathematical accuracy must not be compromi
 - Freeze application-specific acceptance criteria before model selection and final optimization. Mean error alone is insufficient: inspect tails, worst cases, domain boundaries and failures. Do not loosen criteria to make results pass.
 - Verify baseline and candidate under matching reference settings. A claimed drag gain and lift feasibility must survive justified error intervals for the actual cases. Global surrogate MAE and the small pilot's panel differences are not local error bounds. If uncertainty prevents a conclusion, report it as unresolved.
 - Keep numerical verification, agreement with the reference solver, and physical validation distinct. Follow `D:\obsidian\capstone\3 technical\capstone validation plan.md` and the recorded accuracy-policy decision.
+
+## Numerical accuracy gate before training
+
+On 2026-10-13 the user explicitly set numerical accuracy as the next target and prohibited starting training until it is demonstrated. Do not train a surrogate or mark the reference-data gate passed based on convergence counts alone. Require independently checked equations/conventions, measured local mesh resolution, stable refinement/iteration behavior over the declared supported domain, and frozen justified numerical acceptance/error criteria. Preserve failures and distinguish numerical verification from experimental/physical validation. Until this evidence is complete, training is blocked.
