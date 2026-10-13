@@ -44,6 +44,27 @@ class PolarTests(unittest.TestCase):
 
 
 class RunnerTests(unittest.TestCase):
+    def test_local_panel_refinement_and_flow_exports_are_explicit(self):
+        def solver(*args, **kwargs):
+            script = kwargs["input"]
+            self.assertIn("R 0.2\nXT 0.0 0.05\nXB 0.0 0.05\n\n\nOPER", script)
+            self.assertIn("ALFA 4\nDUMP boundary_layer.txt\nCPWR pressure.txt", script)
+            (kwargs["cwd"] / "polar.txt").write_text(POLAR)
+            return subprocess.CompletedProcess(args[0], 0)
+        with tempfile.TemporaryDirectory() as folder, patch("capstone.solver.subprocess.run", solver):
+            root = Path(folder)
+            result = run_case(Path(sys.executable), "2412", 1e6, 4, root / "refined", panel_refinement=(0.0, .05), dump_flow=True)
+            self.assertTrue(result["accepted"])
+            settings = json.loads((root / "refined" / "settings.json").read_text())
+            self.assertEqual(settings["panel_refinement"], [0, .05])
+            self.assertTrue(settings["dump_flow"])
+            for invalid in [(0, 0), (-.1, .2), (0, 2), (0, float('nan')), (True, .5), (0,), "0 .1"]:
+                with self.assertRaises(ValueError):
+                    run_case(Path(sys.executable), "2412", 1e6, 4, root / "invalid", panel_refinement=invalid)
+            with self.assertRaises(ValueError):
+                run_case(Path(sys.executable), "2412", 1e6, 4, root / "invalid", dump_flow=1)
+            self.assertFalse((root / "invalid").exists())
+
     def test_continuation_records_seed_coverage_and_only_accepts_the_target(self):
         def solver(*args, **kwargs):
             header = "\n".join(POLAR.splitlines()[:-1]) + "\n"

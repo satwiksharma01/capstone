@@ -9,6 +9,7 @@ from .geometry import dat_text
 from .pilot import run_pilot
 from .study import run_study
 from .diagnostics import run_initialization_study
+from .panelstudy import run_panel_study
 
 
 def main() -> int:
@@ -27,12 +28,17 @@ def main() -> int:
     diagnostic = commands.add_parser("diagnose", help="compare cold and gradual angle initialization on 13 diagnostic cases")
     diagnostic.add_argument("--xfoil", type=Path, default=Path("tools/xfoil/xfoil.exe"))
     diagnostic.add_argument("--output", type=Path, required=True)
+    panel_study = commands.add_parser("panel-study", help="compare fixed front-panel density redistributions on 13 diagnostic cases")
+    panel_study.add_argument("--xfoil", type=Path, default=Path("tools/xfoil/xfoil.exe"))
+    panel_study.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     try:
         if args.command == "geometry":
             print(dat_text(args.code), end="")
         elif args.command == "diagnose":
             print(json.dumps(run_initialization_study(args.xfoil, args.output), indent=2))
+        elif args.command == "panel-study":
+            print(json.dumps(run_panel_study(args.xfoil, args.output), indent=2))
         else:
             config = json.loads(args.config.read_text(encoding="utf-8"))
             runner = run_study if args.command == "study" else run_pilot

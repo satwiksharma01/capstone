@@ -51,7 +51,8 @@ def parse_polar(text: str, alpha_deg: float) -> dict | None:
 
 def validate_case(code: str, reynolds: float, alpha_deg: float, *, panels: int = 160,
                   iterations: int = 200, timeout_s: float = 30, points_per_side: int = 81,
-                  continuation: bool = False) -> str:
+                  continuation: bool = False, panel_refinement: tuple | None = None,
+                  dump_flow: bool = False) -> str:
     code = canonical_code(code)
     for value, low, high, name in [(reynolds, 500_000, 2_000_000, "Reynolds number"),
                                     (alpha_deg, -4, 10, "angle of attack"),
@@ -66,15 +67,23 @@ def validate_case(code: str, reynolds: float, alpha_deg: float, *, panels: int =
         raise ValueError("points_per_side must be an integer between 3 and 201.")
     if type(continuation) is not bool:
         raise ValueError("continuation must be a boolean.")
+    if type(dump_flow) is not bool:
+        raise ValueError("dump_flow must be a boolean.")
+    if panel_refinement is not None:
+        if (not isinstance(panel_refinement, tuple) or len(panel_refinement) != 2
+                or any(type(v) not in (int, float) or not math.isfinite(v) for v in panel_refinement)
+                or not 0 <= panel_refinement[0] < panel_refinement[1] <= 1):
+            raise ValueError("panel_refinement must be a finite (start, end) tuple with 0 <= start < end <= 1.")
     return code
 
 
 def run_case(executable: Path, code: str, reynolds: float, alpha_deg: float,
              output_dir: Path, *, panels: int = 160, iterations: int = 200,
-             timeout_s: float = 30, points_per_side: int = 81, continuation: bool = False) -> dict:
+             timeout_s: float = 30, points_per_side: int = 81, continuation: bool = False,
+             panel_refinement: tuple | None = None, dump_flow: bool = False) -> dict:
     code = validate_case(code, reynolds, alpha_deg, panels=panels,
                          iterations=iterations, timeout_s=timeout_s, points_per_side=points_per_side,
-                         continuation=continuation)
+                         continuation=continuation, panel_refinement=panel_refinement, dump_flow=dump_flow)
     executable = Path(executable).resolve(strict=True)
     if not executable.is_file():
         raise ValueError("XFOIL executable must be a file.")
@@ -84,7 +93,9 @@ def run_case(executable: Path, code: str, reynolds: float, alpha_deg: float,
     settings = {"solver_sha256": hashlib.sha256(executable.read_bytes()).hexdigest(),
                 "panels": panels, "iterations": iterations, "timeout_s": timeout_s,
                 "mach": 0.0, "ncrit": 9.0, "xtr_top": 1.0, "xtr_bottom": 1.0,
-                "points_per_side": points_per_side, "trailing_edge": "finite", "protocol_version": 4,
+                "points_per_side": points_per_side, "trailing_edge": "finite", "protocol_version": 5,
+                "panel_refinement": panel_refinement, "refined_area_density_ratio": .2 if panel_refinement else None,
+                "dump_flow": dump_flow,
                 "initialization": "alpha-continuation" if continuation else "cold",
                 "continuation_max_step_deg": 1.0 if continuation else None,
                 "coordinate_newline": "LF", "coordinate_decimal_places": 10}
@@ -97,11 +108,14 @@ def run_case(executable: Path, code: str, reynolds: float, alpha_deg: float,
     steps = math.ceil(abs(alpha_deg))
     seed_angles = [float(alpha_deg) * i / steps for i in range(steps)] if continuation and abs(alpha_deg) > .00102 else []
     # PPAR needs two blank lines: apply changed paneling, then leave its menu.
-    script = "\n".join(["PLOP", "G", "", "LOAD airfoil.dat", "PPAR", f"N {panels}", "", "",
+    refinement_commands = (["R 0.2", f"XT {panel_refinement[0]} {panel_refinement[1]}",
+                            f"XB {panel_refinement[0]} {panel_refinement[1]}"] if panel_refinement else [])
+    flow_commands = ["DUMP boundary_layer.txt", "CPWR pressure.txt"] if dump_flow else []
+    script = "\n".join(["PLOP", "G", "", "LOAD airfoil.dat", "PPAR", f"N {panels}", *refinement_commands, "", "",
                         "OPER", "TYPE 1", f"VISC {reynolds}", "MACH 0", f"ITER {iterations}",
                         "VPAR", "N 9", "XTR 1 1", "", "PACC", "polar.txt", "",
                         *[f"ALFA {angle}" for angle in seed_angles],
-                        f"ALFA {alpha_deg}", "PACC", "", "QUIT", ""])
+                        f"ALFA {alpha_deg}", *flow_commands, "PACC", "", "QUIT", ""])
     (output_dir / "airfoil.dat").write_text(geometry, encoding="ascii", newline="\n")
     (output_dir / "input.in").write_text(script, encoding="ascii", newline="\n")
     (output_dir / "settings.json").write_text(json.dumps(settings, indent=2), encoding="utf-8")
