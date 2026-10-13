@@ -1,0 +1,32 @@
+{
+  "recorded_local_date": "2026-10-13",
+  "screen": {
+    "target_attempts": 24,
+    "accepted": 24,
+    "run_states": {
+      "success": 24
+    },
+    "training_gate": "blocked",
+    "failed": 0
+  },
+  "followup": {
+    "target_attempts": 13,
+    "accepted": 13,
+    "run_states": {
+      "success": 13
+    },
+    "training_gate": "blocked",
+    "failed": 0
+  },
+  "training_gate": "blocked",
+  "audit_script_sha256": "0785fc692f0a61544b6457701df089a69dedf4a3c5b31c2aa6099a50bb66764f",
+  "artifact_sha256": {
+    "dense-mesh-001/manifest.json": "1343fc8f1067709d0d3661fc203cc098aea8bc1d24d3e613477648ce9f10aa54",
+    "dense-mesh-001/study_plan.json": "10435ec7f362cb5045d105f5f195a7455c8f1b4d455d7af70e4e240622c4117e",
+    "dense-mesh-001/study_summary.json": "e865030126634ac869b8eab1c5d6841d1b80a8174a935ccbe6bcdd7315630431",
+    "dense-mesh-followup-001/manifest.json": "4796433aada6729e63d49896fb4074b17898a04defc95ba883453fd5ac7fcdc6",
+    "dense-mesh-followup-001/study_plan.json": "b4caa1df5a1008b0a78a95930b5178eb1503ac14e7f7a393dc780184cc7a0f89",
+    "dense-mesh-followup-001/study_summary.json": "59192ce898aeaf55e62750ccd3def43b9ecfead42434affa8d06db7465c3e103"
+  },
+  "plotting_version": "3.10.6"
+}
