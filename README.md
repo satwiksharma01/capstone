@@ -49,3 +49,9 @@ Run `python -m capstone study --output data/raw/verification-new` for the fixed 
 `python -m capstone diagnose --output data/raw/initialization-new` runs the fixed 52-target cold/continuation comparison in a fresh directory. See [results and error ledger](reports/initialization-001.md): 27 accepted targets, 25 nonconvergences; continuation recovered one case and lost two, while the largest panel differences persisted.
 
 The default pilot remains cold. Direct `run_case(..., continuation=True)` uses equal angle steps from zero, no larger than one degree; very small spans (at most 0.00102 degrees) run directly to avoid saved-angle ambiguity. Protocol 4 records method-specific identities, requested/saved seed angles and nonempty-path completeness. Saved polars include seeds; accepted label exports contain only the requested target. A converged target does not imply all seeds converged. No key or new dependency is required.
+
+## Local panel-placement investigation
+
+`python -m capstone panel-study --output data/raw/panel-placement-new` compares default and two front-region panel distributions on 78 diagnostic targets. `python -m tools.run_panel_followup --output data/raw/panel-followup-new` checks 24 additional settings on two disagreements and a control. Use fresh directories. [Results, figures and error ledger](reports/panel-placement-001.md): convergence improved in some cases, but local resolution and drag sensitivity remain unresolved.
+
+`run_case` accepts an optional `panel_refinement=(start, end)` applied to both sides with R=0.2 and `dump_flow=True` to preserve pressure/boundary-layer exports. These options are diagnostic. Protocol 5 records them in settings and case identities. Export diagnostics verify actual surface node count and matching coordinates; wake points are excluded. Raw failed-point exports never become physical validation or regression labels. The default pilot remains unchanged.

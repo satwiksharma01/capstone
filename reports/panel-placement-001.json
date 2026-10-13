@@ -1,0 +1,133 @@
+{
+  "recorded_local_date": "2026-10-13",
+  "study_summary": {
+    "batches": {
+      "default-160": {
+        "attempted": 13,
+        "accepted": 10,
+        "flow_diagnostic_states": {
+          "valid": 10,
+          "unconverged": 3
+        }
+      },
+      "default-240": {
+        "attempted": 13,
+        "accepted": 4,
+        "flow_diagnostic_states": {
+          "unconverged": 9,
+          "valid": 4
+        }
+      },
+      "front005-160": {
+        "attempted": 13,
+        "accepted": 11,
+        "flow_diagnostic_states": {
+          "valid": 11,
+          "unconverged": 2
+        }
+      },
+      "front005-240": {
+        "attempted": 13,
+        "accepted": 12,
+        "flow_diagnostic_states": {
+          "valid": 12,
+          "unconverged": 1
+        }
+      },
+      "front015-160": {
+        "attempted": 13,
+        "accepted": 10,
+        "flow_diagnostic_states": {
+          "valid": 10,
+          "unconverged": 3
+        }
+      },
+      "front015-240": {
+        "attempted": 13,
+        "accepted": 12,
+        "flow_diagnostic_states": {
+          "valid": 12,
+          "unconverged": 1
+        }
+      }
+    },
+    "comparisons": {
+      "default-to-front005-160": {
+        "compared": 13,
+        "both_accepted": 9,
+        "max_abs_delta_CL": 0.0050000000000000044,
+        "max_abs_delta_CD": 0.02667,
+        "recovered": 2,
+        "lost": 1
+      },
+      "default-to-front005-240": {
+        "compared": 13,
+        "both_accepted": 4,
+        "max_abs_delta_CL": 0.0040999999999999925,
+        "max_abs_delta_CD": 0.0007000000000000027,
+        "recovered": 8,
+        "lost": 0
+      },
+      "default-to-front015-160": {
+        "compared": 13,
+        "both_accepted": 9,
+        "max_abs_delta_CL": 0.041100000000000025,
+        "max_abs_delta_CD": 0.008819999999999998,
+        "recovered": 1,
+        "lost": 1
+      },
+      "default-to-front015-240": {
+        "compared": 13,
+        "both_accepted": 4,
+        "max_abs_delta_CL": 0.01330000000000009,
+        "max_abs_delta_CD": 0.00272,
+        "recovered": 8,
+        "lost": 0
+      },
+      "default-panels-160-to-240": {
+        "compared": 13,
+        "both_accepted": 4,
+        "max_abs_delta_CL": 0.020100000000000007,
+        "max_abs_delta_CD": 0.0014700000000000026
+      },
+      "front005-panels-160-to-240": {
+        "compared": 13,
+        "both_accepted": 10,
+        "max_abs_delta_CL": 0.01100000000000001,
+        "max_abs_delta_CD": 0.02663
+      },
+      "front015-panels-160-to-240": {
+        "compared": 13,
+        "both_accepted": 10,
+        "max_abs_delta_CL": 0.033499999999999974,
+        "max_abs_delta_CD": 0.00757
+      }
+    },
+    "target_attempts": 78,
+    "accepted": 59,
+    "flow_diagnostic_states": {
+      "valid": 59,
+      "unconverged": 19
+    },
+    "failed": 19
+  },
+  "followup_summary": {
+    "target_attempts": 24,
+    "accepted": 22,
+    "run_states": {
+      "success": 22,
+      "nonconverged": 2
+    },
+    "failed": 2
+  },
+  "artifacts_sha256": {
+    "panel-placement-001/manifest.json": "c6b7770fa481c251defaad1c169286fb2331cea20d102b3460fe2feb178729ae",
+    "panel-placement-001/study_plan.json": "6b953350e10a9c27c43c0b64c88f163efab144ad7a2d1b2c41f97e34cf39e3ac",
+    "panel-placement-001/study_summary.json": "01d8877a2030a2c16ead05cbb08bfa54110acd45d5df06a0d84171c4e0fb3605",
+    "panel-followup-001/manifest.json": "e5de6160ed056ca8627a8cdd9f01f33d931c3a5a53d30966bd3a056ebfd2ccc5",
+    "panel-followup-001/study_plan.json": "fcdbe28d7f1ddf6089dd1e4ddcf10173705ad49bd43d27831328166b12ac717e",
+    "panel-followup-001/study_summary.json": "4644eb16a04571195f59fd5ba407a7789e72c33b120031bb5691d5c0a752464d"
+  },
+  "matplotlib_version": "3.10.6",
+  "independent_audit_script_sha256": "ff560d78acee356bcdef479377218092e4eb0e6f460da422432dbdbad219b0f5"
+}
