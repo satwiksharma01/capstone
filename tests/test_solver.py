@@ -44,6 +44,26 @@ class PolarTests(unittest.TestCase):
 
 
 class RunnerTests(unittest.TestCase):
+    def test_high_panel_counts_are_explicit_and_bounded_by_verified_capacity(self):
+        def solver(*args, **kwargs):
+            (kwargs["cwd"] / "polar.txt").write_text(POLAR)
+            return subprocess.CompletedProcess(args[0], 0)
+        with tempfile.TemporaryDirectory() as folder, patch("capstone.solver.subprocess.run", solver):
+            root = Path(folder)
+            low = run_case(Path(sys.executable), "2412", 1e6, 4, root / "low", panels=240)
+            for count in (272, 320, 400, 480, 494):
+                path = root / str(count)
+                result = run_case(Path(sys.executable), "2412", 1e6, 4, path, panels=count)
+                self.assertTrue(result["accepted"])
+                self.assertIn(f"N {count}\n\n\nOPER", (path / "input.in").read_text())
+                self.assertEqual(json.loads((path / "settings.json").read_text())["panels"], count)
+                self.assertEqual(result["geometry_id"], low["geometry_id"])
+                self.assertNotEqual(result["solver_config_id"], low["solver_config_id"])
+            for count in (79, 495, 500, True, 320.0):
+                with self.assertRaises(ValueError):
+                    run_case(Path(sys.executable), "2412", 1e6, 4, root / "invalid", panels=count)
+            self.assertFalse((root / "invalid").exists())
+
     def test_local_density_ratio_changes_commands_and_identity_and_is_validated(self):
         def solver(*args, **kwargs):
             (kwargs["cwd"] / "polar.txt").write_text(POLAR)

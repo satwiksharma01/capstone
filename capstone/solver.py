@@ -59,8 +59,9 @@ def validate_case(code: str, reynolds: float, alpha_deg: float, *, panels: int =
                                     (timeout_s, 1, 120, "timeout")]:
         if type(value) not in (int, float) or not math.isfinite(value) or not low <= value <= high:
             raise ValueError(f"{name} must be finite and between {low} and {high}.")
-    if type(panels) is not int or not 80 <= panels <= 240:
-        raise ValueError("panels must be an integer between 80 and 240.")
+    # Official 6.99 binary verified at 494; viscous wake/BL limits still need separate checks.
+    if type(panels) is not int or not 80 <= panels <= 494:
+        raise ValueError("panels must be an integer between 80 and 494.")
     if type(iterations) is not int or not 1 <= iterations <= 1000:
         raise ValueError("iterations must be an integer between 1 and 1000.")
     if type(points_per_side) is not int or not 3 <= points_per_side <= 201:
@@ -101,7 +102,7 @@ def run_case(executable: Path, code: str, reynolds: float, alpha_deg: float,
     settings = {"solver_sha256": hashlib.sha256(executable.read_bytes()).hexdigest(),
                 "panels": panels, "iterations": iterations, "timeout_s": timeout_s,
                 "mach": 0.0, "ncrit": 9.0, "xtr_top": 1.0, "xtr_bottom": 1.0,
-                "points_per_side": points_per_side, "trailing_edge": "finite", "protocol_version": 7,
+                "points_per_side": points_per_side, "trailing_edge": "finite", "protocol_version": 8,
                 "panel_refinement": panel_refinement, "refined_area_density_ratio": refined_area_density_ratio if panel_refinement else None,
                 "dump_flow": dump_flow,
                 "initialization": "alpha-continuation" if continuation else "cold",
