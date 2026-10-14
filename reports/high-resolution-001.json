@@ -1,0 +1,74 @@
+{
+  "reviewed_date": "2026-10-15",
+  "target_attempts": 36,
+  "accepted": 29,
+  "run_states": {
+    "success": 29,
+    "nonconverged": 4,
+    "timeout": 3
+  },
+  "studies": {
+    "high-resolution-001": {
+      "target_attempts": 20,
+      "accepted": 15,
+      "run_states": {
+        "success": 15,
+        "nonconverged": 3,
+        "timeout": 2
+      },
+      "training_gate": "blocked",
+      "failed": 5
+    },
+    "high-resolution-followup-001": {
+      "target_attempts": 10,
+      "accepted": 8,
+      "run_states": {
+        "success": 8,
+        "nonconverged": 1,
+        "timeout": 1
+      },
+      "training_gate": "blocked",
+      "failed": 2
+    },
+    "transition-window-001": {
+      "target_attempts": 6,
+      "accepted": 6,
+      "run_states": {
+        "success": 6
+      },
+      "training_gate": "blocked",
+      "failed": 0
+    }
+  },
+  "automated_tests_passed": 35,
+  "training_gate": "blocked",
+  "numerical_accuracy_demonstrated": false,
+  "proposed_total_numerical_budgets": {
+    "CL": 0.005,
+    "CD": 0.0001,
+    "state": "proposed, not demonstrated or frozen"
+  },
+  "independent_checks": {
+    "high_resolution": 1929,
+    "transition_window": 263
+  },
+  "report_sha256": {
+    "reports/high-resolution-001.md": "51115bc0c0e8904431141278388ad28d8baae4189df41a7a23cae5c8d22748b5",
+    "reports/transition-window-001.md": "213cc2e938142425289fb3c1ec8d935baa8dd30da44ecac78247bda9f8d8393d",
+    "reports/high-resolution-001.png": "11c8f961b1f4ed737d486ca84b062bbc92a4100b673652f9d3886ae6b932a8d5",
+    "reports/high-resolution-001.svg": "94a2c372e762dbca6589e467a15f2a51d894193e781ef16c095c52bf94679a38",
+    "reports/numerical-accuracy-proposal.md": "5a93f6ac3c17f94e12fc7b38e8ed010296e0e0bde205210a3ed5aca80f129b22",
+    "reports/numerical-accuracy-review.md": "089e7ee56a51829ff7377169e6ccfad643cc826bc7f896bd8de8a80dfbe5f5e0",
+    "reports/high-resolution-audit-001.md": "06606f8ef550b66ac9ad5725e637aa8ce26ef55d91366486bee288fbb8c434aa",
+    "reports/high-resolution-audit-001.json": "a2fdb86f0bb3153c548e450d83b41f900f6cf9b5d8444a66e7f406c20f38c02d",
+    "reports/transition-window-audit-001.md": "0d315fc3aa2b1dd6bac5a375cc8ff654874f90a45027b2e5e93e8ca635844630",
+    "reports/transition-window-audit-001.json": "0558a6da1fc549d718a7ebbeaec29c30df68412576228259033d13e364cbf618"
+  },
+  "remaining": [
+    "surface/wake resolution and reproducible source build",
+    "NACA6208 stability and geometry sensitivity",
+    "defensible per-case numerical intervals",
+    "frozen criteria and supported-domain verification",
+    "matched reference comparison; physical validation reported separately"
+  ]
+}

@@ -59,3 +59,9 @@ The default pilot remains cold. Direct `run_case(..., continuation=True)` uses e
 ## Dense local-mesh study and training gate
 
 [Results and accuracy gate](reports/dense-mesh-001.md): 37/37 selected targets converged, but mesh sensitivity and large local post-transition gradients remain. Training is prohibited until numerical accuracy is demonstrated. Reproduce the 24-run screen and 13-run follow-up using the two `tools.run_dense_mesh_*` modules and fresh output directories. Protocol 7 accepts an explicit `refined_area_density_ratio` in (0,4] when a refinement interval is supplied; the default remains 0.2. This is a numerical control range, not an error tolerance. Graphify was queried for this increment; the generated map is marked for refresh after the new source/reports.
+
+## Higher-resolution investigation
+
+[Results and error ledger](reports/high-resolution-001.md): 23/30 targets accepted; unresolved NACA6208 failures, post-transition gradients and wake sensitivity keep training blocked. `python -m tools.run_high_resolution_study --output data/raw/high-resolution-new` and `python -m tools.run_high_resolution_followup --output data/raw/high-resolution-followup-new` reproduce the fixed studies in fresh directories. Protocol 8 allows 80–494 surface nodes after an independent capacity probe; defaults remain unchanged. The binary caps the wake at 36 nodes, so a surface refinement plateau does not establish wake independence.
+
+[Proposed numerical budgets and benchmark plan](reports/numerical-accuracy-proposal.md) distinguish total per-case numerical uncertainty from physical-model/experimental uncertainty. The proposed 0.005 CL and 0.00010 CD budgets are not demonstrated bounds or a passed training gate. All 35 automated tests pass; raw failures and diagnostic source snapshots remain preserved. The generated Graphify map is still marked for refresh.

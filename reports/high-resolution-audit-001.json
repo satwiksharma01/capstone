@@ -1,0 +1,2150 @@
+{
+  "audit_source_sha256": "e58e4ff6812e2093330274bce83922e17139fc6ad9e50680935c82c413a91530",
+  "capacity": {
+    "root": "E:\\my projects\\capstone\\data\\raw\\capacity-probe-001",
+    "plan_sha256": "3a98be9ba5fa9a2f9395eb4019411587b143a87dc93ca6bd58ec1e8ca4267e3f",
+    "records": [
+      {
+        "requested_nodes": 240,
+        "actual_surface_nodes": 240,
+        "warnings": {
+          "surface_array_cap": [],
+          "wake_array_cap": [],
+          "panel_generation": [],
+          "boundary_layer_overflow": [],
+          "surface_overflow": [],
+          "input_distribution": []
+        },
+        "benign_menu_lines_misclassified_by_driver": [
+          "XT rr  Top    side refined area x/c limits    1.000 1.000",
+          "XB rr  Bottom side refined area x/c limits    1.000 1.000",
+          "XT rr  Top    side refined area x/c limits    1.000 1.000",
+          "XB rr  Bottom side refined area x/c limits    1.000 1.000"
+        ]
+      },
+      {
+        "requested_nodes": 280,
+        "actual_surface_nodes": 280,
+        "warnings": {
+          "surface_array_cap": [],
+          "wake_array_cap": [],
+          "panel_generation": [],
+          "boundary_layer_overflow": [],
+          "surface_overflow": [],
+          "input_distribution": []
+        },
+        "benign_menu_lines_misclassified_by_driver": [
+          "XT rr  Top    side refined area x/c limits    1.000 1.000",
+          "XB rr  Bottom side refined area x/c limits    1.000 1.000",
+          "XT rr  Top    side refined area x/c limits    1.000 1.000",
+          "XB rr  Bottom side refined area x/c limits    1.000 1.000"
+        ]
+      },
+      {
+        "requested_nodes": 320,
+        "actual_surface_nodes": 320,
+        "warnings": {
+          "surface_array_cap": [],
+          "wake_array_cap": [],
+          "panel_generation": [],
+          "boundary_layer_overflow": [],
+          "surface_overflow": [],
+          "input_distribution": []
+        },
+        "benign_menu_lines_misclassified_by_driver": [
+          "XT rr  Top    side refined area x/c limits    1.000 1.000",
+          "XB rr  Bottom side refined area x/c limits    1.000 1.000",
+          "XT rr  Top    side refined area x/c limits    1.000 1.000",
+          "XB rr  Bottom side refined area x/c limits    1.000 1.000"
+        ]
+      },
+      {
+        "requested_nodes": 400,
+        "actual_surface_nodes": 400,
+        "warnings": {
+          "surface_array_cap": [],
+          "wake_array_cap": [],
+          "panel_generation": [],
+          "boundary_layer_overflow": [],
+          "surface_overflow": [],
+          "input_distribution": []
+        },
+        "benign_menu_lines_misclassified_by_driver": [
+          "XT rr  Top    side refined area x/c limits    1.000 1.000",
+          "XB rr  Bottom side refined area x/c limits    1.000 1.000",
+          "XT rr  Top    side refined area x/c limits    1.000 1.000",
+          "XB rr  Bottom side refined area x/c limits    1.000 1.000"
+        ]
+      },
+      {
+        "requested_nodes": 494,
+        "actual_surface_nodes": 494,
+        "warnings": {
+          "surface_array_cap": [],
+          "wake_array_cap": [],
+          "panel_generation": [],
+          "boundary_layer_overflow": [],
+          "surface_overflow": [],
+          "input_distribution": []
+        },
+        "benign_menu_lines_misclassified_by_driver": [
+          "XT rr  Top    side refined area x/c limits    1.000 1.000",
+          "XB rr  Bottom side refined area x/c limits    1.000 1.000",
+          "XT rr  Top    side refined area x/c limits    1.000 1.000",
+          "XB rr  Bottom side refined area x/c limits    1.000 1.000"
+        ]
+      },
+      {
+        "requested_nodes": 500,
+        "actual_surface_nodes": 494,
+        "warnings": {
+          "surface_array_cap": [
+            "Change what ? (<cr> if nothing else)   c>    Number of panel nodes reduced to array limit: 494"
+          ],
+          "wake_array_cap": [],
+          "panel_generation": [],
+          "boundary_layer_overflow": [],
+          "surface_overflow": [],
+          "input_distribution": []
+        },
+        "benign_menu_lines_misclassified_by_driver": [
+          "XT rr  Top    side refined area x/c limits    1.000 1.000",
+          "XB rr  Bottom side refined area x/c limits    1.000 1.000",
+          "XT rr  Top    side refined area x/c limits    1.000 1.000",
+          "XB rr  Bottom side refined area x/c limits    1.000 1.000"
+        ]
+      }
+    ],
+    "interpretation": "Actual binary supports requested surface N through 494 and clamps N=500 to 494. Inviscid probes do not exercise wake/BL capacity."
+  },
+  "study": {
+    "root": "E:\\my projects\\capstone\\data\\raw\\high-resolution-001",
+    "plan_sha256": "c70ea45a050af63b614653efc8018ef6be7b8df5b30655988ff0c89b9bd70f08",
+    "manifest_sha256": "48d63d53c25b346485e5a096d4d90c529bbbfec7993219f41ceba49a6b7ca58a",
+    "attempts": 20,
+    "accepted": 15,
+    "records": [
+      {
+        "index": 1,
+        "designation": "0008",
+        "reynolds": 1000000.0,
+        "alpha_deg": 10.0,
+        "panels": 240,
+        "geometry_id": "5960571d7de8e8d17467eeeabde2913df700f78a34595a4c6c758d265d5a125e",
+        "accepted": true,
+        "run_state": "success",
+        "iterations": 200,
+        "points_per_side": 81,
+        "continuation": false,
+        "study_kind": "base",
+        "CL": 1.0479,
+        "CD": 0.02011,
+        "warnings": {
+          "surface_array_cap": [],
+          "wake_array_cap": [],
+          "panel_generation": [],
+          "boundary_layer_overflow": [],
+          "surface_overflow": [],
+          "input_distribution": []
+        },
+        "top_xtr": 0.0085,
+        "bottom_xtr": 1.0,
+        "initialization_audit": {
+          "requested_seeds": [],
+          "saved_seeds": [],
+          "saved_seed_path_complete": null,
+          "result_initialization_complete": null
+        },
+        "exports": {
+          "surface_nodes": 240,
+          "wake_nodes": 32,
+          "rounding_violations": 0,
+          "max_rounding_envelope_fraction": 0.9085770414747101
+        },
+        "upper_mesh": {
+          "window_upper_nodes": 14,
+          "window_upper_arclength_min_median_max": [
+            0.0011499999999999844,
+            0.0011800000000000699,
+            0.0011999999999999789
+          ],
+          "x001_bracket_x": [
+            0.00945,
+            0.0105
+          ],
+          "x001_bracket_arclength": 0.0011899999999999133,
+          "fully_posttransition_pairs": 107,
+          "posttransition_max_Hk_drop": 2.13,
+          "posttransition_Hk_pair_x": [
+            0.00945,
+            0.0105
+          ],
+          "posttransition_Hk_pair_values": [
+            5.667,
+            3.537
+          ],
+          "posttransition_max_abs_Ue_step": 0.1660499999999998,
+          "posttransition_Ue_pair_x": [
+            0.00945,
+            0.0105
+          ]
+        }
+      },
+      {
+        "index": 2,
+        "designation": "0008",
+        "reynolds": 1000000.0,
+        "alpha_deg": 10.0,
+        "panels": 272,
+        "geometry_id": "5960571d7de8e8d17467eeeabde2913df700f78a34595a4c6c758d265d5a125e",
+        "accepted": true,
+        "run_state": "success",
+        "iterations": 200,
+        "points_per_side": 81,
+        "continuation": false,
+        "study_kind": "base",
+        "CL": 1.0469,
+        "CD": 0.0204,
+        "warnings": {
+          "surface_array_cap": [],
+          "wake_array_cap": [],
+          "panel_generation": [],
+          "boundary_layer_overflow": [],
+          "surface_overflow": [],
+          "input_distribution": []
+        },
+        "top_xtr": 0.0086,
+        "bottom_xtr": 1.0,
+        "initialization_audit": {
+          "requested_seeds": [],
+          "saved_seeds": [],
+          "saved_seed_path_complete": null,
+          "result_initialization_complete": null
+        },
+        "exports": {
+          "surface_nodes": 272,
+          "wake_nodes": 36,
+          "rounding_violations": 0,
+          "max_rounding_envelope_fraction": 0.9574398426174943
+        },
+        "upper_mesh": {
+          "window_upper_nodes": 16,
+          "window_upper_arclength_min_median_max": [
+            0.0010100000000000664,
+            0.0010399999999999299,
+            0.0010599999999999499
+          ],
+          "x001_bracket_x": [
+            0.00975,
+            0.01067
+          ],
+          "x001_bracket_arclength": 0.0010499999999999954,
+          "fully_posttransition_pairs": 122,
+          "posttransition_max_Hk_drop": 5.183,
+          "posttransition_Hk_pair_x": [
+            0.00884,
+            0.00975
+          ],
+          "posttransition_Hk_pair_values": [
+            11.099,
+            5.916
+          ],
+          "posttransition_max_abs_Ue_step": 0.16632999999999987,
+          "posttransition_Ue_pair_x": [
+            0.00884,
+            0.00975
+          ]
+        }
+      },
+      {
+        "index": 3,
+        "designation": "0008",
+        "reynolds": 1000000.0,
+        "alpha_deg": 10.0,
+        "panels": 320,
+        "geometry_id": "5960571d7de8e8d17467eeeabde2913df700f78a34595a4c6c758d265d5a125e",
+        "accepted": true,
+        "run_state": "success",
+        "iterations": 200,
+        "points_per_side": 81,
+        "continuation": false,
+        "study_kind": "base",
+        "CL": 1.0487,
+        "CD": 0.02,
+        "warnings": {
+          "surface_array_cap": [],
+          "wake_array_cap": [
+            "Array size (IWX) too small.  Last wake point index reduced."
+          ],
+          "panel_generation": [],
+          "boundary_layer_overflow": [],
+          "surface_overflow": [],
+          "input_distribution": []
+        },
+        "top_xtr": 0.0086,
+        "bottom_xtr": 1.0,
+        "initialization_audit": {
+          "requested_seeds": [],
+          "saved_seeds": [],
+          "saved_seed_path_complete": null,
+          "result_initialization_complete": null
+        },
+        "exports": {
+          "surface_nodes": 320,
+          "wake_nodes": 36,
+          "rounding_violations": 0,
+          "max_rounding_envelope_fraction": 0.9563027496505917
+        },
+        "upper_mesh": {
+          "window_upper_nodes": 19,
+          "window_upper_arclength_min_median_max": [
+            0.0008599999999999719,
+            0.0008800000000000474,
+            0.0009100000000000774
+          ],
+          "x001_bracket_x": [
+            0.0093,
+            0.01008
+          ],
+          "x001_bracket_arclength": 0.0008799999999999919,
+          "fully_posttransition_pairs": 143,
+          "posttransition_max_Hk_drop": 2.4929999999999994,
+          "posttransition_Hk_pair_x": [
+            0.0093,
+            0.01008
+          ],
+          "posttransition_Hk_pair_values": [
+            7.108,
+            4.615
+          ],
+          "posttransition_max_abs_Ue_step": 0.13866000000000023,
+          "posttransition_Ue_pair_x": [
+            0.0093,
+            0.01008
+          ]
+        }
+      },
+      {
+        "index": 4,
+        "designation": "0008",
+        "reynolds": 1000000.0,
+        "alpha_deg": 10.0,
+        "panels": 400,
+        "geometry_id": "5960571d7de8e8d17467eeeabde2913df700f78a34595a4c6c758d265d5a125e",
+        "accepted": true,
+        "run_state": "success",
+        "iterations": 200,
+        "points_per_side": 81,
+        "continuation": false,
+        "study_kind": "base",
+        "CL": 1.0486,
+        "CD": 0.02004,
+        "warnings": {
+          "surface_array_cap": [],
+          "wake_array_cap": [
+            "Array size (IWX) too small.  Last wake point index reduced."
+          ],
+          "panel_generation": [],
+          "boundary_layer_overflow": [],
+          "surface_overflow": [],
+          "input_distribution": []
+        },
+        "top_xtr": 0.0087,
+        "bottom_xtr": 1.0,
+        "initialization_audit": {
+          "requested_seeds": [],
+          "saved_seeds": [],
+          "saved_seed_path_complete": null,
+          "result_initialization_complete": null
+        },
+        "exports": {
+          "surface_nodes": 400,
+          "wake_nodes": 36,
+          "rounding_violations": 0,
+          "max_rounding_envelope_fraction": 0.9897515981616444
+        },
+        "upper_mesh": {
+          "window_upper_nodes": 24,
+          "window_upper_arclength_min_median_max": [
+            0.0006899999999999684,
+            0.0007099999999999884,
+            0.0007200000000000539
+          ],
+          "x001_bracket_x": [
+            0.00983,
+            0.01045
+          ],
+          "x001_bracket_arclength": 0.0007099999999999884,
+          "fully_posttransition_pairs": 179,
+          "posttransition_max_Hk_drop": 2.718,
+          "posttransition_Hk_pair_x": [
+            0.00921,
+            0.00983
+          ],
+          "posttransition_Hk_pair_values": [
+            8.372,
+            5.654
+          ],
+          "posttransition_max_abs_Ue_step": 0.11569999999999991,
+          "posttransition_Ue_pair_x": [
+            0.00921,
+            0.00983
+          ]
+        }
+      },
+      {
+        "index": 5,
+        "designation": "0008",
+        "reynolds": 1000000.0,
+        "alpha_deg": 10.0,
+        "panels": 480,
+        "geometry_id": "5960571d7de8e8d17467eeeabde2913df700f78a34595a4c6c758d265d5a125e",
+        "accepted": true,
+        "run_state": "success",
+        "iterations": 200,
+        "points_per_side": 81,
+        "continuation": false,
+        "study_kind": "base",
+        "CL": 1.0485,
+        "CD": 0.02005,
+        "warnings": {
+          "surface_array_cap": [],
+          "wake_array_cap": [
+            "Array size (IWX) too small.  Last wake point index reduced."
+          ],
+          "panel_generation": [],
+          "boundary_layer_overflow": [],
+          "surface_overflow": [],
+          "input_distribution": []
+        },
+        "top_xtr": 0.0088,
+        "bottom_xtr": 1.0,
+        "initialization_audit": {
+          "requested_seeds": [],
+          "saved_seeds": [],
+          "saved_seed_path_complete": null,
+          "result_initialization_complete": null
+        },
+        "exports": {
+          "surface_nodes": 480,
+          "wake_nodes": 36,
+          "rounding_violations": 0,
+          "max_rounding_envelope_fraction": 0.9716866967478388
+        },
+        "upper_mesh": {
+          "window_upper_nodes": 29,
+          "window_upper_arclength_min_median_max": [
+            0.0005699999999999594,
+            0.0005899999999999794,
+            0.0006099999999999994
+          ],
+          "x001_bracket_x": [
+            0.00966,
+            0.01018
+          ],
+          "x001_bracket_arclength": 0.0005900000000000905,
+          "fully_posttransition_pairs": 215,
+          "posttransition_max_Hk_drop": 2.7509999999999994,
+          "posttransition_Hk_pair_x": [
+            0.00915,
+            0.00966
+          ],
+          "posttransition_Hk_pair_values": [
+            9.151,
+            6.4
+          ],
+          "posttransition_max_abs_Ue_step": 0.1003099999999999,
+          "posttransition_Ue_pair_x": [
+            0.00915,
+            0.00966
+          ]
+        }
+      },
+      {
+        "index": 6,
+        "designation": "6208",
+        "reynolds": 500000.0,
+        "alpha_deg": -4.0,
+        "panels": 240,
+        "geometry_id": "922ede2d2e40fd679d7cea3d84e50f661e35b04cb8159d5028711617a84e41c1",
+        "accepted": true,
+        "run_state": "success",
+        "iterations": 200,
+        "points_per_side": 81,
+        "continuation": false,
+        "study_kind": "base",
+        "CL": 0.145,
+        "CD": 0.04155,
+        "warnings": {
+          "surface_array_cap": [],
+          "wake_array_cap": [],
+          "panel_generation": [],
+          "boundary_layer_overflow": [],
+          "surface_overflow": [],
+          "input_distribution": []
+        },
+        "top_xtr": 0.8158,
+        "bottom_xtr": 0.0176,
+        "initialization_audit": {
+          "requested_seeds": [],
+          "saved_seeds": [],
+          "saved_seed_path_complete": null,
+          "result_initialization_complete": null
+        },
+        "exports": {
+          "surface_nodes": 240,
+          "wake_nodes": 32,
+          "rounding_violations": 0,
+          "max_rounding_envelope_fraction": 0.9245955922563288
+        }
+      },
+      {
+        "index": 7,
+        "designation": "6208",
+        "reynolds": 500000.0,
+        "alpha_deg": -4.0,
+        "panels": 272,
+        "geometry_id": "922ede2d2e40fd679d7cea3d84e50f661e35b04cb8159d5028711617a84e41c1",
+        "accepted": false,
+        "run_state": "nonconverged",
+        "iterations": 200,
+        "points_per_side": 81,
+        "continuation": false,
+        "study_kind": "base",
+        "CL": null,
+        "CD": null,
+        "warnings": {
+          "surface_array_cap": [],
+          "wake_array_cap": [],
+          "panel_generation": [],
+          "boundary_layer_overflow": [],
+          "surface_overflow": [],
+          "input_distribution": []
+        },
+        "top_xtr": null,
+        "bottom_xtr": null,
+        "initialization_audit": {
+          "requested_seeds": [],
+          "saved_seeds": [],
+          "saved_seed_path_complete": null,
+          "result_initialization_complete": null
+        },
+        "exports": {
+          "surface_nodes": 272,
+          "wake_nodes": 36,
+          "rounding_violations": 0,
+          "max_rounding_envelope_fraction": 0.9751167658419589
+        }
+      },
+      {
+        "index": 8,
+        "designation": "6208",
+        "reynolds": 500000.0,
+        "alpha_deg": -4.0,
+        "panels": 320,
+        "geometry_id": "922ede2d2e40fd679d7cea3d84e50f661e35b04cb8159d5028711617a84e41c1",
+        "accepted": true,
+        "run_state": "success",
+        "iterations": 200,
+        "points_per_side": 81,
+        "continuation": false,
+        "study_kind": "base",
+        "CL": 0.1437,
+        "CD": 0.0416,
+        "warnings": {
+          "surface_array_cap": [],
+          "wake_array_cap": [
+            "Array size (IWX) too small.  Last wake point index reduced."
+          ],
+          "panel_generation": [],
+          "boundary_layer_overflow": [],
+          "surface_overflow": [],
+          "input_distribution": []
+        },
+        "top_xtr": 0.8173,
+        "bottom_xtr": 0.0178,
+        "initialization_audit": {
+          "requested_seeds": [],
+          "saved_seeds": [],
+          "saved_seed_path_complete": null,
+          "result_initialization_complete": null
+        },
+        "exports": {
+          "surface_nodes": 320,
+          "wake_nodes": 36,
+          "rounding_violations": 0,
+          "max_rounding_envelope_fraction": 0.9921705619361326
+        }
+      },
+      {
+        "index": 9,
+        "designation": "6208",
+        "reynolds": 500000.0,
+        "alpha_deg": -4.0,
+        "panels": 400,
+        "geometry_id": "922ede2d2e40fd679d7cea3d84e50f661e35b04cb8159d5028711617a84e41c1",
+        "accepted": true,
+        "run_state": "success",
+        "iterations": 200,
+        "points_per_side": 81,
+        "continuation": false,
+        "study_kind": "base",
+        "CL": 0.1441,
+        "CD": 0.04156,
+        "warnings": {
+          "surface_array_cap": [],
+          "wake_array_cap": [
+            "Array size (IWX) too small.  Last wake point index reduced."
+          ],
+          "panel_generation": [],
+          "boundary_layer_overflow": [],
+          "surface_overflow": [],
+          "input_distribution": []
+        },
+        "top_xtr": 0.8174,
+        "bottom_xtr": 0.0179,
+        "initialization_audit": {
+          "requested_seeds": [],
+          "saved_seeds": [],
+          "saved_seed_path_complete": null,
+          "result_initialization_complete": null
+        },
+        "exports": {
+          "surface_nodes": 400,
+          "wake_nodes": 36,
+          "rounding_violations": 0,
+          "max_rounding_envelope_fraction": 0.9852201582348576
+        }
+      },
+      {
+        "index": 10,
+        "designation": "6208",
+        "reynolds": 500000.0,
+        "alpha_deg": -4.0,
+        "panels": 480,
+        "geometry_id": "922ede2d2e40fd679d7cea3d84e50f661e35b04cb8159d5028711617a84e41c1",
+        "accepted": false,
+        "run_state": "timeout",
+        "iterations": 200,
+        "points_per_side": 81,
+        "continuation": false,
+        "study_kind": "base",
+        "CL": null,
+        "CD": null,
+        "warnings": {
+          "surface_array_cap": [],
+          "wake_array_cap": [
+            "Array size (IWX) too small.  Last wake point index reduced."
+          ],
+          "panel_generation": [],
+          "boundary_layer_overflow": [],
+          "surface_overflow": [],
+          "input_distribution": []
+        },
+        "top_xtr": null,
+        "bottom_xtr": null,
+        "initialization_audit": {
+          "requested_seeds": [],
+          "saved_seeds": [],
+          "saved_seed_path_complete": null,
+          "result_initialization_complete": null
+        },
+        "exports": {
+          "error": "[Errno 2] No such file or directory: 'E:\\\\my projects\\\\capstone\\\\data\\\\raw\\\\high-resolution-001\\\\case_0010\\\\pressure.txt'"
+        }
+      },
+      {
+        "index": 11,
+        "designation": "6208",
+        "reynolds": 1000000.0,
+        "alpha_deg": -4.0,
+        "panels": 240,
+        "geometry_id": "922ede2d2e40fd679d7cea3d84e50f661e35b04cb8159d5028711617a84e41c1",
+        "accepted": false,
+        "run_state": "nonconverged",
+        "iterations": 200,
+        "points_per_side": 81,
+        "continuation": false,
+        "study_kind": "base",
+        "CL": null,
+        "CD": null,
+        "warnings": {
+          "surface_array_cap": [],
+          "wake_array_cap": [],
+          "panel_generation": [],
+          "boundary_layer_overflow": [],
+          "surface_overflow": [],
+          "input_distribution": []
+        },
+        "top_xtr": null,
+        "bottom_xtr": null,
+        "initialization_audit": {
+          "requested_seeds": [],
+          "saved_seeds": [],
+          "saved_seed_path_complete": null,
+          "result_initialization_complete": null
+        },
+        "exports": {
+          "surface_nodes": 240,
+          "wake_nodes": 32,
+          "rounding_violations": 0,
+          "max_rounding_envelope_fraction": 0.9566857481762066
+        }
+      },
+      {
+        "index": 12,
+        "designation": "6208",
+        "reynolds": 1000000.0,
+        "alpha_deg": -4.0,
+        "panels": 272,
+        "geometry_id": "922ede2d2e40fd679d7cea3d84e50f661e35b04cb8159d5028711617a84e41c1",
+        "accepted": true,
+        "run_state": "success",
+        "iterations": 200,
+        "points_per_side": 81,
+        "continuation": false,
+        "study_kind": "base",
+        "CL": 0.1399,
+        "CD": 0.04032,
+        "warnings": {
+          "surface_array_cap": [],
+          "wake_array_cap": [],
+          "panel_generation": [],
+          "boundary_layer_overflow": [],
+          "surface_overflow": [],
+          "input_distribution": []
+        },
+        "top_xtr": 0.6689,
+        "bottom_xtr": 0.0119,
+        "initialization_audit": {
+          "requested_seeds": [],
+          "saved_seeds": [],
+          "saved_seed_path_complete": null,
+          "result_initialization_complete": null
+        },
+        "exports": {
+          "surface_nodes": 272,
+          "wake_nodes": 36,
+          "rounding_violations": 0,
+          "max_rounding_envelope_fraction": 0.9214482320662483
+        }
+      },
+      {
+        "index": 13,
+        "designation": "6208",
+        "reynolds": 1000000.0,
+        "alpha_deg": -4.0,
+        "panels": 320,
+        "geometry_id": "922ede2d2e40fd679d7cea3d84e50f661e35b04cb8159d5028711617a84e41c1",
+        "accepted": false,
+        "run_state": "nonconverged",
+        "iterations": 200,
+        "points_per_side": 81,
+        "continuation": false,
+        "study_kind": "base",
+        "CL": null,
+        "CD": null,
+        "warnings": {
+          "surface_array_cap": [],
+          "wake_array_cap": [
+            "Array size (IWX) too small.  Last wake point index reduced."
+          ],
+          "panel_generation": [],
+          "boundary_layer_overflow": [],
+          "surface_overflow": [],
+          "input_distribution": []
+        },
+        "top_xtr": null,
+        "bottom_xtr": null,
+        "initialization_audit": {
+          "requested_seeds": [],
+          "saved_seeds": [],
+          "saved_seed_path_complete": null,
+          "result_initialization_complete": null
+        },
+        "exports": {
+          "error": "could not convert string to float: '1.59992227.915619'"
+        }
+      },
+      {
+        "index": 14,
+        "designation": "6208",
+        "reynolds": 1000000.0,
+        "alpha_deg": -4.0,
+        "panels": 400,
+        "geometry_id": "922ede2d2e40fd679d7cea3d84e50f661e35b04cb8159d5028711617a84e41c1",
+        "accepted": true,
+        "run_state": "success",
+        "iterations": 200,
+        "points_per_side": 81,
+        "continuation": false,
+        "study_kind": "base",
+        "CL": 0.1388,
+        "CD": 0.0406,
+        "warnings": {
+          "surface_array_cap": [],
+          "wake_array_cap": [
+            "Array size (IWX) too small.  Last wake point index reduced."
+          ],
+          "panel_generation": [],
+          "boundary_layer_overflow": [],
+          "surface_overflow": [],
+          "input_distribution": []
+        },
+        "top_xtr": 0.6729,
+        "bottom_xtr": 0.0121,
+        "initialization_audit": {
+          "requested_seeds": [],
+          "saved_seeds": [],
+          "saved_seed_path_complete": null,
+          "result_initialization_complete": null
+        },
+        "exports": {
+          "surface_nodes": 400,
+          "wake_nodes": 36,
+          "rounding_violations": 0,
+          "max_rounding_envelope_fraction": 0.9325273788103319
+        }
+      },
+      {
+        "index": 15,
+        "designation": "6208",
+        "reynolds": 1000000.0,
+        "alpha_deg": -4.0,
+        "panels": 480,
+        "geometry_id": "922ede2d2e40fd679d7cea3d84e50f661e35b04cb8159d5028711617a84e41c1",
+        "accepted": false,
+        "run_state": "timeout",
+        "iterations": 200,
+        "points_per_side": 81,
+        "continuation": false,
+        "study_kind": "base",
+        "CL": null,
+        "CD": null,
+        "warnings": {
+          "surface_array_cap": [],
+          "wake_array_cap": [
+            "Array size (IWX) too small.  Last wake point index reduced."
+          ],
+          "panel_generation": [],
+          "boundary_layer_overflow": [],
+          "surface_overflow": [],
+          "input_distribution": []
+        },
+        "top_xtr": null,
+        "bottom_xtr": null,
+        "initialization_audit": {
+          "requested_seeds": [],
+          "saved_seeds": [],
+          "saved_seed_path_complete": null,
+          "result_initialization_complete": null
+        },
+        "exports": {
+          "error": "[Errno 2] No such file or directory: 'E:\\\\my projects\\\\capstone\\\\data\\\\raw\\\\high-resolution-001\\\\case_0015\\\\pressure.txt'"
+        }
+      },
+      {
+        "index": 16,
+        "designation": "2412",
+        "reynolds": 1000000.0,
+        "alpha_deg": 4.0,
+        "panels": 240,
+        "geometry_id": "0745ca75e13d743922fc342e9017924eb5fce46b98878cec77acd81f2836783e",
+        "accepted": true,
+        "run_state": "success",
+        "iterations": 200,
+        "points_per_side": 81,
+        "continuation": false,
+        "study_kind": "base",
+        "CL": 0.7168,
+        "CD": 0.00701,
+        "warnings": {
+          "surface_array_cap": [],
+          "wake_array_cap": [],
+          "panel_generation": [],
+          "boundary_layer_overflow": [],
+          "surface_overflow": [],
+          "input_distribution": []
+        },
+        "top_xtr": 0.3864,
+        "bottom_xtr": 0.9999,
+        "initialization_audit": {
+          "requested_seeds": [],
+          "saved_seeds": [],
+          "saved_seed_path_complete": null,
+          "result_initialization_complete": null
+        },
+        "exports": {
+          "surface_nodes": 240,
+          "wake_nodes": 32,
+          "rounding_violations": 0,
+          "max_rounding_envelope_fraction": 0.9370990811574217
+        }
+      },
+      {
+        "index": 17,
+        "designation": "2412",
+        "reynolds": 1000000.0,
+        "alpha_deg": 4.0,
+        "panels": 272,
+        "geometry_id": "0745ca75e13d743922fc342e9017924eb5fce46b98878cec77acd81f2836783e",
+        "accepted": true,
+        "run_state": "success",
+        "iterations": 200,
+        "points_per_side": 81,
+        "continuation": false,
+        "study_kind": "base",
+        "CL": 0.7169,
+        "CD": 0.00702,
+        "warnings": {
+          "surface_array_cap": [],
+          "wake_array_cap": [],
+          "panel_generation": [],
+          "boundary_layer_overflow": [],
+          "surface_overflow": [],
+          "input_distribution": []
+        },
+        "top_xtr": 0.3865,
+        "bottom_xtr": 0.9999,
+        "initialization_audit": {
+          "requested_seeds": [],
+          "saved_seeds": [],
+          "saved_seed_path_complete": null,
+          "result_initialization_complete": null
+        },
+        "exports": {
+          "surface_nodes": 272,
+          "wake_nodes": 36,
+          "rounding_violations": 0,
+          "max_rounding_envelope_fraction": 0.9451977491249586
+        }
+      },
+      {
+        "index": 18,
+        "designation": "2412",
+        "reynolds": 1000000.0,
+        "alpha_deg": 4.0,
+        "panels": 320,
+        "geometry_id": "0745ca75e13d743922fc342e9017924eb5fce46b98878cec77acd81f2836783e",
+        "accepted": true,
+        "run_state": "success",
+        "iterations": 200,
+        "points_per_side": 81,
+        "continuation": false,
+        "study_kind": "base",
+        "CL": 0.7168,
+        "CD": 0.00703,
+        "warnings": {
+          "surface_array_cap": [],
+          "wake_array_cap": [
+            "Array size (IWX) too small.  Last wake point index reduced."
+          ],
+          "panel_generation": [],
+          "boundary_layer_overflow": [],
+          "surface_overflow": [],
+          "input_distribution": []
+        },
+        "top_xtr": 0.3868,
+        "bottom_xtr": 0.9999,
+        "initialization_audit": {
+          "requested_seeds": [],
+          "saved_seeds": [],
+          "saved_seed_path_complete": null,
+          "result_initialization_complete": null
+        },
+        "exports": {
+          "surface_nodes": 320,
+          "wake_nodes": 36,
+          "rounding_violations": 0,
+          "max_rounding_envelope_fraction": 0.9612948114380687
+        }
+      },
+      {
+        "index": 19,
+        "designation": "2412",
+        "reynolds": 1000000.0,
+        "alpha_deg": 4.0,
+        "panels": 400,
+        "geometry_id": "0745ca75e13d743922fc342e9017924eb5fce46b98878cec77acd81f2836783e",
+        "accepted": true,
+        "run_state": "success",
+        "iterations": 200,
+        "points_per_side": 81,
+        "continuation": false,
+        "study_kind": "base",
+        "CL": 0.7171,
+        "CD": 0.00702,
+        "warnings": {
+          "surface_array_cap": [],
+          "wake_array_cap": [
+            "Array size (IWX) too small.  Last wake point index reduced."
+          ],
+          "panel_generation": [],
+          "boundary_layer_overflow": [],
+          "surface_overflow": [],
+          "input_distribution": []
+        },
+        "top_xtr": 0.3868,
+        "bottom_xtr": 0.9999,
+        "initialization_audit": {
+          "requested_seeds": [],
+          "saved_seeds": [],
+          "saved_seed_path_complete": null,
+          "result_initialization_complete": null
+        },
+        "exports": {
+          "surface_nodes": 400,
+          "wake_nodes": 36,
+          "rounding_violations": 0,
+          "max_rounding_envelope_fraction": 0.9582425897325945
+        }
+      },
+      {
+        "index": 20,
+        "designation": "2412",
+        "reynolds": 1000000.0,
+        "alpha_deg": 4.0,
+        "panels": 480,
+        "geometry_id": "0745ca75e13d743922fc342e9017924eb5fce46b98878cec77acd81f2836783e",
+        "accepted": true,
+        "run_state": "success",
+        "iterations": 200,
+        "points_per_side": 81,
+        "continuation": false,
+        "study_kind": "base",
+        "CL": 0.7172,
+        "CD": 0.00703,
+        "warnings": {
+          "surface_array_cap": [],
+          "wake_array_cap": [
+            "Array size (IWX) too small.  Last wake point index reduced."
+          ],
+          "panel_generation": [],
+          "boundary_layer_overflow": [],
+          "surface_overflow": [],
+          "input_distribution": []
+        },
+        "top_xtr": 0.3865,
+        "bottom_xtr": 0.9999,
+        "initialization_audit": {
+          "requested_seeds": [],
+          "saved_seeds": [],
+          "saved_seed_path_complete": null,
+          "result_initialization_complete": null
+        },
+        "exports": {
+          "surface_nodes": 480,
+          "wake_nodes": 36,
+          "rounding_violations": 0,
+          "max_rounding_envelope_fraction": 0.9859837346275327
+        }
+      }
+    ],
+    "series": [
+      {
+        "case": [
+          "0008",
+          1000000,
+          10
+        ],
+        "N": [
+          240,
+          272,
+          320,
+          400,
+          480
+        ],
+        "CL": [
+          1.0479,
+          1.0469,
+          1.0487,
+          1.0486,
+          1.0485
+        ],
+        "CD": [
+          0.02011,
+          0.0204,
+          0.02,
+          0.02004,
+          0.02005
+        ],
+        "successive_delta_CL": [
+          -0.001000000000000112,
+          0.0018000000000000238,
+          -9.999999999998899e-05,
+          -9.999999999998899e-05
+        ],
+        "successive_delta_CD": [
+          0.00029000000000000206,
+          -0.00040000000000000105,
+          3.999999999999837e-05,
+          9.999999999999593e-06
+        ]
+      },
+      {
+        "case": [
+          "6208",
+          500000,
+          -4
+        ],
+        "N": [
+          240,
+          272,
+          320,
+          400,
+          480
+        ],
+        "CL": [
+          0.145,
+          null,
+          0.1437,
+          0.1441,
+          null
+        ],
+        "CD": [
+          0.04155,
+          null,
+          0.0416,
+          0.04156,
+          null
+        ],
+        "successive_delta_CL": [
+          null,
+          null,
+          0.00040000000000001146,
+          null
+        ],
+        "successive_delta_CD": [
+          null,
+          null,
+          -3.999999999999837e-05,
+          null
+        ]
+      },
+      {
+        "case": [
+          "6208",
+          1000000,
+          -4
+        ],
+        "N": [
+          240,
+          272,
+          320,
+          400,
+          480
+        ],
+        "CL": [
+          null,
+          0.1399,
+          null,
+          0.1388,
+          null
+        ],
+        "CD": [
+          null,
+          0.04032,
+          null,
+          0.0406,
+          null
+        ],
+        "successive_delta_CL": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "successive_delta_CD": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "case": [
+          "2412",
+          1000000,
+          4
+        ],
+        "N": [
+          240,
+          272,
+          320,
+          400,
+          480
+        ],
+        "CL": [
+          0.7168,
+          0.7169,
+          0.7168,
+          0.7171,
+          0.7172
+        ],
+        "CD": [
+          0.00701,
+          0.00702,
+          0.00703,
+          0.00702,
+          0.00703
+        ],
+        "successive_delta_CL": [
+          9.999999999998899e-05,
+          -9.999999999998899e-05,
+          0.00029999999999996696,
+          9.999999999998899e-05
+        ],
+        "successive_delta_CD": [
+          1.000000000000046e-05,
+          9.999999999999593e-06,
+          -9.999999999999593e-06,
+          9.999999999999593e-06
+        ]
+      }
+    ],
+    "evidence_hashes": {
+      "attempts.csv": "09ad4dbbbcdfc516cfcf0e80b9a132cd0646c3038cf85ec66e56db4c68a00006",
+      "case_0001/airfoil.dat": "5960571d7de8e8d17467eeeabde2913df700f78a34595a4c6c758d265d5a125e",
+      "case_0001/boundary_layer.txt": "25d5eabc4805e0aeb1d6a4502ae89080e7054020ed59695db217e0d531384fa2",
+      "case_0001/input.in": "ee311b73efb37dbf1b46b6f901142c7841a151515e7123c4103be83a28e18d4e",
+      "case_0001/polar.txt": "4bab5fee38eb68dd22e95651f1653e3e4038fd693bc1d089009a18be791daa46",
+      "case_0001/pressure.txt": "4beba10263c8e780d2ea10913419706338d24fd2f913c3aa298ca01e1525e25d",
+      "case_0001/result.json": "43812589a005ea927938ca22c9ca73f11ede068bb72cc5a93f5769c17e775aae",
+      "case_0001/settings.json": "52b66bbb8521dbecdfd62fb5cbdbe660bbbbaa0bb64a295ff77a1d8816568fda",
+      "case_0001/solver.log": "18951c8f757b4b04082c016796065fbf8836ab7ebe84a76eae3e55f8c13e70b9",
+      "case_0002/airfoil.dat": "5960571d7de8e8d17467eeeabde2913df700f78a34595a4c6c758d265d5a125e",
+      "case_0002/boundary_layer.txt": "b0ee268f2cd8cb5883f7ff0fb0959cead0315568b60230f04fda84899a2e709c",
+      "case_0002/input.in": "a934368fd7fb490e96084de9ad261b87d74bea8a60a8ecca4ca305869e0d2248",
+      "case_0002/polar.txt": "102fa5559d12fa721dc970ba333ac5f88d62e850bed73d6c1a840d062c24a586",
+      "case_0002/pressure.txt": "d79ca58a65d6219cf687a9665612758b661f3dedff6f2d9a1e44368d1be0b189",
+      "case_0002/result.json": "48195da9d65210c17b6bc22c611b12102aa8f2c7c2d5b3d9b3e635849e895bf6",
+      "case_0002/settings.json": "bf6d941d7b20a84a0eb02d94b2e4ae71d86c7282e169db9f5ecdab89702e8950",
+      "case_0002/solver.log": "05944b7cd0d2190a0f330bb6ee3481f9ac05663db4ebed4a2249396a3e6a1601",
+      "case_0003/airfoil.dat": "5960571d7de8e8d17467eeeabde2913df700f78a34595a4c6c758d265d5a125e",
+      "case_0003/boundary_layer.txt": "6822404ce24aa2b0306ed05d977b75ea47e7513ac2754f2a58ca5d7b7513362b",
+      "case_0003/input.in": "6b8989d1b1486619b17881545e7a87bbf609544e9fcf85936a903cf0baa93dbc",
+      "case_0003/polar.txt": "7273f2d8eec06cd63b4a1827fe0d594cc7b6c48f6ea8bb42db56413450fc8de4",
+      "case_0003/pressure.txt": "de45b4e17438f15136184e5c8ac5e6a896bb10bbdc9400a22b315f164c3d1170",
+      "case_0003/result.json": "57faeea46cd9d5fca025bd1e218984509aeb45083a731036050aaf88a420741e",
+      "case_0003/settings.json": "983c239885b6d21a3367547b0ecd98321839923604ed02286e1bf6db0a197a8a",
+      "case_0003/solver.log": "54c8c0056682c85a27a308736a97aa6e3ca77912f1bb94509a21d736f6f278b0",
+      "case_0004/airfoil.dat": "5960571d7de8e8d17467eeeabde2913df700f78a34595a4c6c758d265d5a125e",
+      "case_0004/boundary_layer.txt": "903265e21a424a56dddaa2f8bc3fefad7f7c276587fafb11b42c61390038cfaf",
+      "case_0004/input.in": "a673dcb883bbf0e8bf795bfa628873a6891905a18880115f37ad753a68caa055",
+      "case_0004/polar.txt": "25d0c41eeb4aa1702745e74084e3346a3a10f1b78b145a974ef2eed3758d9057",
+      "case_0004/pressure.txt": "0e0a83d6df2f54eba9fa4fe79ae15f92a5d7d4118cbda4f7737b29f701f46ecc",
+      "case_0004/result.json": "a63616f49509db755f56cc4bc2571237940d52219190beeaec3fc3c85628840b",
+      "case_0004/settings.json": "be5d134d9dbc34cef758760637cd3f4eee2bf7ac49d1b803c1f2c8b990e3b61c",
+      "case_0004/solver.log": "e1bacde89d7ea10d4fd94fc3680909ac7c129afda8879c99b4329745e8b2b878",
+      "case_0005/airfoil.dat": "5960571d7de8e8d17467eeeabde2913df700f78a34595a4c6c758d265d5a125e",
+      "case_0005/boundary_layer.txt": "2a3b78e303ac7a5ca34cf3000762e003d90d356c050a4847fee485063055af20",
+      "case_0005/input.in": "51656705f93a43dfa12b6d51524c6ed808fd30181ac6d9fb0f8d1a157f75fd23",
+      "case_0005/polar.txt": "d74a8ae8758c000e4540846c683b0ec51794e50638eaf920cf146f332641a64f",
+      "case_0005/pressure.txt": "d3121e673e1cbc97505febe830f6753911cb4c078220ed5da687f87c84bb1015",
+      "case_0005/result.json": "f1f44b0ccab90516f2e676fbd143e2cad6a21d99e24f2ff50b30008ec642634e",
+      "case_0005/settings.json": "aef79e61963d1b402b5cbd53e904d3ef9814d7117751e1c38c9ca58427d7b956",
+      "case_0005/solver.log": "a8ddf7ef7c666ac3b5900fa8d2f46d9e7b215a4b15287976f1acc95dcbc2bbf1",
+      "case_0006/airfoil.dat": "922ede2d2e40fd679d7cea3d84e50f661e35b04cb8159d5028711617a84e41c1",
+      "case_0006/boundary_layer.txt": "553d83199654ba9459b266bc6b1530b8c8af5e461562870d898acced3f9b6b9c",
+      "case_0006/input.in": "b9ebb39d5ac09424cbf50fff8c4df3ec4a764ac5e0af5a391a758a5a0d43814d",
+      "case_0006/polar.txt": "05dd80c837ca08dffe0f1ecf4409306b907d13fac5dc35d1b44e600b96b57d4f",
+      "case_0006/pressure.txt": "5f243957bb6dbdf29e307f9ef4d062c9e840b856d5f40a5797d85864169342a2",
+      "case_0006/result.json": "1fa73312cfe0429ce7cfd74732de330d8b19cf4fe31fa4bdd2251b4dfbd24259",
+      "case_0006/settings.json": "52b66bbb8521dbecdfd62fb5cbdbe660bbbbaa0bb64a295ff77a1d8816568fda",
+      "case_0006/solver.log": "95e38478bd982d54ea02bef476b957d190d91dd0746a4e2859c8df6e472d4047",
+      "case_0007/airfoil.dat": "922ede2d2e40fd679d7cea3d84e50f661e35b04cb8159d5028711617a84e41c1",
+      "case_0007/boundary_layer.txt": "052b78b7a6189acef4bd7799a48907808424d31a3f1c0d0dc2b4ea3d390683a5",
+      "case_0007/input.in": "24128de171e7eb888383ea5a01a86522a0a5639fa5a42b1aff5bd5cfd6506d32",
+      "case_0007/polar.txt": "36584a81a38de473db890bc073d39109f2cf05fd30b14bb36b563fe9aea9e3b3",
+      "case_0007/pressure.txt": "59c1f5b93af3cbc95505700ea4ae88f14b3522220d2b13a69575836779efacf9",
+      "case_0007/result.json": "97ba51ff2333ad275588a9af2bbf76e9053b9eda1169063e5b3e3b11166b9f1e",
+      "case_0007/settings.json": "bf6d941d7b20a84a0eb02d94b2e4ae71d86c7282e169db9f5ecdab89702e8950",
+      "case_0007/solver.log": "e65be9281d049e6a485dfa03a7adecc64931ac45e92157242e54b33afa53ee22",
+      "case_0008/airfoil.dat": "922ede2d2e40fd679d7cea3d84e50f661e35b04cb8159d5028711617a84e41c1",
+      "case_0008/boundary_layer.txt": "ab2c8dd584b0c1d366f4568c1987c54e16d206b79b7a7f97e424cc120815ba9b",
+      "case_0008/input.in": "0da87283418a8f54191ef069e9b78d5831e669b6456cc948af06c1ecfab1ac70",
+      "case_0008/polar.txt": "3a38391bd134dbb4edc910e3fdfdf0b8cbff41433678ad2a16c91c5e75a0bb9f",
+      "case_0008/pressure.txt": "c088e5e8ba99d377b9e4628005f8bf1b2d76e9ee01a8572994b8a9a48f818468",
+      "case_0008/result.json": "886163c1543031e37c1c30acc379710597af3da15be08861ce97a61b10be9620",
+      "case_0008/settings.json": "983c239885b6d21a3367547b0ecd98321839923604ed02286e1bf6db0a197a8a",
+      "case_0008/solver.log": "911214754c014b1632279e0fd1a38fb02d03d1a7fa9d0044211ac255c9b5ce4b",
+      "case_0009/airfoil.dat": "922ede2d2e40fd679d7cea3d84e50f661e35b04cb8159d5028711617a84e41c1",
+      "case_0009/boundary_layer.txt": "f9c9ab7a3700f204a9dc87179ca02a13d61aaa6cd946135288da4dabbd3a7738",
+      "case_0009/input.in": "eff971d647028eb0a1e36480552e9d281b1a01f4326d8215c8cf0ba7a93fd4ac",
+      "case_0009/polar.txt": "5888fde41e6bb4f235267d67182790db2f552f731452af900b116eb905c6b668",
+      "case_0009/pressure.txt": "70dbaf49dc05a5f060564999cf7b12d6f886b1a8aea017c04fc8cd6c92375917",
+      "case_0009/result.json": "c673a24b19e52a1e55bf3e7f940f38cc2d331f72989fb585904bbd0a9ecaff8f",
+      "case_0009/settings.json": "be5d134d9dbc34cef758760637cd3f4eee2bf7ac49d1b803c1f2c8b990e3b61c",
+      "case_0009/solver.log": "e420ebb78352c93ea8281d50212ae8b977f231323a47359a63aa47be8f900441",
+      "case_0010/airfoil.dat": "922ede2d2e40fd679d7cea3d84e50f661e35b04cb8159d5028711617a84e41c1",
+      "case_0010/input.in": "ea7555363165b0227e6a9fc5445a410067d07d804e0a8b2a10fe5e8c850c302e",
+      "case_0010/polar.txt": "36584a81a38de473db890bc073d39109f2cf05fd30b14bb36b563fe9aea9e3b3",
+      "case_0010/result.json": "255fd257a523041314a909be8d34b678c92d8d82e2176934dbb7eb36c8fe20ab",
+      "case_0010/settings.json": "aef79e61963d1b402b5cbd53e904d3ef9814d7117751e1c38c9ca58427d7b956",
+      "case_0010/solver.log": "c5da7a9de7d916f83258bb386e8a589ef492080551b24afcf65a0b4db2c044d7",
+      "case_0011/airfoil.dat": "922ede2d2e40fd679d7cea3d84e50f661e35b04cb8159d5028711617a84e41c1",
+      "case_0011/boundary_layer.txt": "3e23100552741c88932b7c41d2a0cad05ff029b5d1416c555d9e79b521125480",
+      "case_0011/input.in": "1d763931ddbf9138c087240db7c7122574c625f1eb99bfbd48bcea3b6137082e",
+      "case_0011/polar.txt": "d5612dc3795ddedd67d18024e9ed0c80203402b47d4b2059b3029a50e0d326a2",
+      "case_0011/pressure.txt": "abec03b3487e7ef26b2f5a5d3ac18a6911a8ca47ab238fbd750a2382c97f2dbc",
+      "case_0011/result.json": "048a89a683a2a98f051c2f838d1a5d8a2247f4fa93277a016045cc14076e4cf3",
+      "case_0011/settings.json": "52b66bbb8521dbecdfd62fb5cbdbe660bbbbaa0bb64a295ff77a1d8816568fda",
+      "case_0011/solver.log": "06b4e64a0f6929a934e25aa97350931a79606edd1379f4622063b246db645e30",
+      "case_0012/airfoil.dat": "922ede2d2e40fd679d7cea3d84e50f661e35b04cb8159d5028711617a84e41c1",
+      "case_0012/boundary_layer.txt": "089c4d4bf6093c930d4fe3d7acba91d6b6fd5e9a887035ef69a05c43f820a5d1",
+      "case_0012/input.in": "aff6099c403bca9226e99facbcf59b87686db205ab0e08c2fceeceb559a742ba",
+      "case_0012/polar.txt": "91c6e0f081a4123be7590987f2b90eb47cf08cbecfe1271751bdd4a57500c4ae",
+      "case_0012/pressure.txt": "ce0d5575df1517b20e57cbf21060fc0f0fc37aa626344e787ecdb3d7711ae5f1",
+      "case_0012/result.json": "91ef93c59f5d55475ae7b80caa12ffa37604132473074ef6606bdc7abd4a6dab",
+      "case_0012/settings.json": "bf6d941d7b20a84a0eb02d94b2e4ae71d86c7282e169db9f5ecdab89702e8950",
+      "case_0012/solver.log": "68a0b34157a829f88961abfed86f8950d4f45c8f576d91328003d24f0c1f7c76",
+      "case_0013/airfoil.dat": "922ede2d2e40fd679d7cea3d84e50f661e35b04cb8159d5028711617a84e41c1",
+      "case_0013/boundary_layer.txt": "b7799f130847ab0eb76fe9f5c1d7731d6504fd446207db74baa4799870ff5563",
+      "case_0013/input.in": "dc9821f01e9ce742795cd33eb64b0f8e972ef491d61f3ccecc344cadfeea1f05",
+      "case_0013/polar.txt": "d5612dc3795ddedd67d18024e9ed0c80203402b47d4b2059b3029a50e0d326a2",
+      "case_0013/pressure.txt": "bb59ba28a343cbf02f920b5a177c31ad025683f3e89c2c899054c80ee45aa9b3",
+      "case_0013/result.json": "24abea7139da625571f8d50ba3ca9e755a601eaa3602f41c37bd7748d4798d6e",
+      "case_0013/settings.json": "983c239885b6d21a3367547b0ecd98321839923604ed02286e1bf6db0a197a8a",
+      "case_0013/solver.log": "5d404a97547f2a7c429baeea680b074158e4c6648d7df5d082cbe6e2ea8a0cd0",
+      "case_0014/airfoil.dat": "922ede2d2e40fd679d7cea3d84e50f661e35b04cb8159d5028711617a84e41c1",
+      "case_0014/boundary_layer.txt": "6099e5d8a5748789c5be761a6dd6c7bae3130765a1e72bf33605e5474fe678f9",
+      "case_0014/input.in": "c7388f3418ec6220b525163751dabb4b9c867ec9df04ee687bb7c3d4452007f5",
+      "case_0014/polar.txt": "57c836d7a9b706b576e3b5c86a2caefef69ff7622ac2d96e918549fa2e31673e",
+      "case_0014/pressure.txt": "9c5758ca5bbee24b3dca4eca6b010c3c94e8960a2202f3ff254f3abc34f961a1",
+      "case_0014/result.json": "2995564df2798f04121613ed3b1af5befd5d9b146554645327173b27bded4a31",
+      "case_0014/settings.json": "be5d134d9dbc34cef758760637cd3f4eee2bf7ac49d1b803c1f2c8b990e3b61c",
+      "case_0014/solver.log": "c37f117500e19ec435f636dc4fcee425323df37ec63ecce2549cd277c016b06a",
+      "case_0015/airfoil.dat": "922ede2d2e40fd679d7cea3d84e50f661e35b04cb8159d5028711617a84e41c1",
+      "case_0015/input.in": "fc02e049fbb1748841c4d556c458e9c90ce9481a4550aa7a0e0eeac7dfe274e2",
+      "case_0015/polar.txt": "d5612dc3795ddedd67d18024e9ed0c80203402b47d4b2059b3029a50e0d326a2",
+      "case_0015/result.json": "85f72cb62600ffcf742ba1753d313a2d27083b4a9370de40154c70f414857880",
+      "case_0015/settings.json": "aef79e61963d1b402b5cbd53e904d3ef9814d7117751e1c38c9ca58427d7b956",
+      "case_0015/solver.log": "75875778dc24e98c0a7922351930cc7c7ff7ef2abae5137d22a4a663ffb127f1",
+      "case_0016/airfoil.dat": "0745ca75e13d743922fc342e9017924eb5fce46b98878cec77acd81f2836783e",
+      "case_0016/boundary_layer.txt": "9ce596b493ce04166c0ba8569c46162714850a213adc36597aa5e2f915fc7aff",
+      "case_0016/input.in": "8874809a18d939732e11c2486c89ef707a2f5943567f883f9dda85b7d6514464",
+      "case_0016/polar.txt": "592addfae3ffc3eb9ab9b7e63447102b0fd2107323ef07261e4a982f62495280",
+      "case_0016/pressure.txt": "15c98335ca6542202ed8db7b97e350723472691c98537f598208f6d6c23d1a19",
+      "case_0016/result.json": "18e4b18026fbb1108d2b52fddc0dc57e25f24802c9819d57f6ec9852118a60ce",
+      "case_0016/settings.json": "52b66bbb8521dbecdfd62fb5cbdbe660bbbbaa0bb64a295ff77a1d8816568fda",
+      "case_0016/solver.log": "af74c0fd67ce0e90d6a559794eeaff9de5351a819b68341ed33045b4f69d3e02",
+      "case_0017/airfoil.dat": "0745ca75e13d743922fc342e9017924eb5fce46b98878cec77acd81f2836783e",
+      "case_0017/boundary_layer.txt": "ae39da334a3cbfa302eeaa9ba248c1e24827ccf944b73c99517fea463125dbee",
+      "case_0017/input.in": "7c198c8e0d9e565ef624384c4b7f79725e07764294874f59aa28082b35d38ead",
+      "case_0017/polar.txt": "31151970e1b3ece7be39cc555f633dae7d0caeeb4719c47ccb31d451aa7284fe",
+      "case_0017/pressure.txt": "9ba3fa3db490627d764bcf47d1ef9936afdb5b1e010563ec14116136190082aa",
+      "case_0017/result.json": "573b7ca626bb8f2d0e7b77bf82647281fea13daa3c86cb6724f5879a49019831",
+      "case_0017/settings.json": "bf6d941d7b20a84a0eb02d94b2e4ae71d86c7282e169db9f5ecdab89702e8950",
+      "case_0017/solver.log": "f4b62c6e335e42ba0707dd922d019280e45faa6e52e7424b24f1552cfea4cbac",
+      "case_0018/airfoil.dat": "0745ca75e13d743922fc342e9017924eb5fce46b98878cec77acd81f2836783e",
+      "case_0018/boundary_layer.txt": "af3da84d92558b56e57d713d559c086a9483f6ab108e9f5c71bb82d4e39e8339",
+      "case_0018/input.in": "e61fce40a3d95709dd49879bebb8ce7aec7ca6fa13d4f95e2066d43c2c581b19",
+      "case_0018/polar.txt": "6993b577c15a5e3ac977856ce54c6dabd343c120dbb7ad2a69a0e7237305f24e",
+      "case_0018/pressure.txt": "6774dfd51f747123352989a9592f23e99509f0738a4cd8a88294abab618784f1",
+      "case_0018/result.json": "8c8dc056d84f4f1d18824ee57b58f8ae7d795becaee817754add48e7d372c1de",
+      "case_0018/settings.json": "983c239885b6d21a3367547b0ecd98321839923604ed02286e1bf6db0a197a8a",
+      "case_0018/solver.log": "c059e76e9b59fb8fd029643de77b81d49285ee9265f06a0f831a2b5b934dda9b",
+      "case_0019/airfoil.dat": "0745ca75e13d743922fc342e9017924eb5fce46b98878cec77acd81f2836783e",
+      "case_0019/boundary_layer.txt": "edd8bff9850c3ba25f803bf9822958ce3d43d4124f9127c3a1600620aa155666",
+      "case_0019/input.in": "a67c95bacd4e82aca4c35f3c29690345db536a5ebd2f599386713a4490d22b49",
+      "case_0019/polar.txt": "e5fb2f2c919f64581e59d08634f458343fe4470b50545068e4926670fce9cdb3",
+      "case_0019/pressure.txt": "3aea21f40a3902ee132554775437208dbf08cdbf83dcd8e2cc7ce8227d7ff7f5",
+      "case_0019/result.json": "31af4a41a8388ba26ffc2c16820292b0e8e41b9744c005327ade684a4245dc9c",
+      "case_0019/settings.json": "be5d134d9dbc34cef758760637cd3f4eee2bf7ac49d1b803c1f2c8b990e3b61c",
+      "case_0019/solver.log": "a8effad497c0a891276649a8778ee4ef52d833c5b7376317b16a452f9de80f4a",
+      "case_0020/airfoil.dat": "0745ca75e13d743922fc342e9017924eb5fce46b98878cec77acd81f2836783e",
+      "case_0020/boundary_layer.txt": "34dc7bda3e6f579cc5488aad4026e7bb59ea00f6bb3599a45a9e79bb76a3dbbe",
+      "case_0020/input.in": "9e00f05d62e96134f1961916afaa1b025d02d5da556748795a58febd75a96ce1",
+      "case_0020/polar.txt": "7edffef2739f2eac6a8ee4387a141ec12c8e9f038289db961dfe235bad04e9d0",
+      "case_0020/pressure.txt": "70c111564bc7b8eae539df8a8d8fcd8718fe5cc530c6d1e0995c40a7a7f86abb",
+      "case_0020/result.json": "96fd2e72682cbb491ba06d215ec595af5ee0125b5b125a7f1260884e18c1fab5",
+      "case_0020/settings.json": "aef79e61963d1b402b5cbd53e904d3ef9814d7117751e1c38c9ca58427d7b956",
+      "case_0020/solver.log": "9375f26d03ebd6b0b938da3de880df64f1e868d53a1c7b922c21d78cf6797dfa",
+      "labels.csv": "87614c56b287d14b013ccbc04c7730b08b7f1ca5fc03759b1eb5ede0056699c0",
+      "manifest.json": "48d63d53c25b346485e5a096d4d90c529bbbfec7993219f41ceba49a6b7ca58a",
+      "study_plan.json": "c70ea45a050af63b614653efc8018ef6be7b8df5b30655988ff0c89b9bd70f08",
+      "study_summary.json": "a69cea8955dd3d7eb2b9f3f2c8f50fb773b35ab04baacf7bf00811a9a3754432"
+    },
+    "base_comparisons": []
+  },
+  "followup": {
+    "root": "E:\\my projects\\capstone\\data\\raw\\high-resolution-followup-001",
+    "plan_sha256": "271f971fb0451d043f80f3f7d7d925d93e9a067cf9e010249000684b5e3a27f3",
+    "manifest_sha256": "7cff904b764bbe39152e835336519acf8d464af20e5145184537f25ef0bbb3a5",
+    "attempts": 10,
+    "accepted": 8,
+    "records": [
+      {
+        "index": 1,
+        "designation": "0008",
+        "reynolds": 1000000.0,
+        "alpha_deg": 10.0,
+        "panels": 480,
+        "geometry_id": "5960571d7de8e8d17467eeeabde2913df700f78a34595a4c6c758d265d5a125e",
+        "accepted": true,
+        "run_state": "success",
+        "iterations": 400,
+        "points_per_side": 81,
+        "continuation": false,
+        "study_kind": "iterations",
+        "CL": 1.0485,
+        "CD": 0.02005,
+        "warnings": {
+          "surface_array_cap": [],
+          "wake_array_cap": [
+            "Array size (IWX) too small.  Last wake point index reduced."
+          ],
+          "panel_generation": [],
+          "boundary_layer_overflow": [],
+          "surface_overflow": [],
+          "input_distribution": []
+        },
+        "top_xtr": 0.0088,
+        "bottom_xtr": 1.0,
+        "initialization_audit": {
+          "requested_seeds": [],
+          "saved_seeds": [],
+          "saved_seed_path_complete": null,
+          "result_initialization_complete": null
+        },
+        "exports": {
+          "surface_nodes": 480,
+          "wake_nodes": 36,
+          "rounding_violations": 0,
+          "max_rounding_envelope_fraction": 0.9716866967478388
+        },
+        "upper_mesh": {
+          "window_upper_nodes": 29,
+          "window_upper_arclength_min_median_max": [
+            0.0005699999999999594,
+            0.0005899999999999794,
+            0.0006099999999999994
+          ],
+          "x001_bracket_x": [
+            0.00966,
+            0.01018
+          ],
+          "x001_bracket_arclength": 0.0005900000000000905,
+          "fully_posttransition_pairs": 215,
+          "posttransition_max_Hk_drop": 2.7509999999999994,
+          "posttransition_Hk_pair_x": [
+            0.00915,
+            0.00966
+          ],
+          "posttransition_Hk_pair_values": [
+            9.151,
+            6.4
+          ],
+          "posttransition_max_abs_Ue_step": 0.1003099999999999,
+          "posttransition_Ue_pair_x": [
+            0.00915,
+            0.00966
+          ]
+        }
+      },
+      {
+        "index": 2,
+        "designation": "0008",
+        "reynolds": 1000000.0,
+        "alpha_deg": 10.0,
+        "panels": 480,
+        "geometry_id": "b5758013bf14a052a923c0f68ce230711bb04a89ca9d1095a3590ed6f9f9b459",
+        "accepted": true,
+        "run_state": "success",
+        "iterations": 200,
+        "points_per_side": 161,
+        "continuation": false,
+        "study_kind": "coordinates",
+        "CL": 1.0481,
+        "CD": 0.02008,
+        "warnings": {
+          "surface_array_cap": [],
+          "wake_array_cap": [
+            "Array size (IWX) too small.  Last wake point index reduced."
+          ],
+          "panel_generation": [],
+          "boundary_layer_overflow": [],
+          "surface_overflow": [],
+          "input_distribution": []
+        },
+        "top_xtr": 0.0088,
+        "bottom_xtr": 1.0,
+        "initialization_audit": {
+          "requested_seeds": [],
+          "saved_seeds": [],
+          "saved_seed_path_complete": null,
+          "result_initialization_complete": null
+        },
+        "exports": {
+          "surface_nodes": 480,
+          "wake_nodes": 36,
+          "rounding_violations": 0,
+          "max_rounding_envelope_fraction": 0.9855120758828692
+        },
+        "upper_mesh": {
+          "window_upper_nodes": 29,
+          "window_upper_arclength_min_median_max": [
+            0.0005800000000000249,
+            0.0005899999999999794,
+            0.0006200000000000649
+          ],
+          "x001_bracket_x": [
+            0.00966,
+            0.01018
+          ],
+          "x001_bracket_arclength": 0.0005900000000000905,
+          "fully_posttransition_pairs": 215,
+          "posttransition_max_Hk_drop": 2.8450000000000006,
+          "posttransition_Hk_pair_x": [
+            0.00915,
+            0.00966
+          ],
+          "posttransition_Hk_pair_values": [
+            9.349,
+            6.504
+          ],
+          "posttransition_max_abs_Ue_step": 0.10013999999999967,
+          "posttransition_Ue_pair_x": [
+            0.00915,
+            0.00966
+          ]
+        }
+      },
+      {
+        "index": 3,
+        "designation": "2412",
+        "reynolds": 1000000.0,
+        "alpha_deg": 4.0,
+        "panels": 480,
+        "geometry_id": "0745ca75e13d743922fc342e9017924eb5fce46b98878cec77acd81f2836783e",
+        "accepted": true,
+        "run_state": "success",
+        "iterations": 400,
+        "points_per_side": 81,
+        "continuation": false,
+        "study_kind": "iterations",
+        "CL": 0.7172,
+        "CD": 0.00703,
+        "warnings": {
+          "surface_array_cap": [],
+          "wake_array_cap": [
+            "Array size (IWX) too small.  Last wake point index reduced."
+          ],
+          "panel_generation": [],
+          "boundary_layer_overflow": [],
+          "surface_overflow": [],
+          "input_distribution": []
+        },
+        "top_xtr": 0.3865,
+        "bottom_xtr": 0.9999,
+        "initialization_audit": {
+          "requested_seeds": [],
+          "saved_seeds": [],
+          "saved_seed_path_complete": null,
+          "result_initialization_complete": null
+        },
+        "exports": {
+          "surface_nodes": 480,
+          "wake_nodes": 36,
+          "rounding_violations": 0,
+          "max_rounding_envelope_fraction": 0.9859837346275327
+        }
+      },
+      {
+        "index": 4,
+        "designation": "2412",
+        "reynolds": 1000000.0,
+        "alpha_deg": 4.0,
+        "panels": 480,
+        "geometry_id": "13da39bf78c8381173509dcd5b7e17ec49ddbeaec61f913abae63aee1a32e3a3",
+        "accepted": true,
+        "run_state": "success",
+        "iterations": 200,
+        "points_per_side": 161,
+        "continuation": false,
+        "study_kind": "coordinates",
+        "CL": 0.7171,
+        "CD": 0.00703,
+        "warnings": {
+          "surface_array_cap": [],
+          "wake_array_cap": [
+            "Array size (IWX) too small.  Last wake point index reduced."
+          ],
+          "panel_generation": [],
+          "boundary_layer_overflow": [],
+          "surface_overflow": [],
+          "input_distribution": []
+        },
+        "top_xtr": 0.3868,
+        "bottom_xtr": 0.9999,
+        "initialization_audit": {
+          "requested_seeds": [],
+          "saved_seeds": [],
+          "saved_seed_path_complete": null,
+          "result_initialization_complete": null
+        },
+        "exports": {
+          "surface_nodes": 480,
+          "wake_nodes": 36,
+          "rounding_violations": 0,
+          "max_rounding_envelope_fraction": 0.9572767520381363
+        }
+      },
+      {
+        "index": 5,
+        "designation": "6208",
+        "reynolds": 500000.0,
+        "alpha_deg": -4.0,
+        "panels": 400,
+        "geometry_id": "922ede2d2e40fd679d7cea3d84e50f661e35b04cb8159d5028711617a84e41c1",
+        "accepted": true,
+        "run_state": "success",
+        "iterations": 400,
+        "points_per_side": 81,
+        "continuation": false,
+        "study_kind": "iterations",
+        "CL": 0.1441,
+        "CD": 0.04156,
+        "warnings": {
+          "surface_array_cap": [],
+          "wake_array_cap": [
+            "Array size (IWX) too small.  Last wake point index reduced."
+          ],
+          "panel_generation": [],
+          "boundary_layer_overflow": [],
+          "surface_overflow": [],
+          "input_distribution": []
+        },
+        "top_xtr": 0.8174,
+        "bottom_xtr": 0.0179,
+        "initialization_audit": {
+          "requested_seeds": [],
+          "saved_seeds": [],
+          "saved_seed_path_complete": null,
+          "result_initialization_complete": null
+        },
+        "exports": {
+          "surface_nodes": 400,
+          "wake_nodes": 36,
+          "rounding_violations": 0,
+          "max_rounding_envelope_fraction": 0.9852201582348576
+        }
+      },
+      {
+        "index": 6,
+        "designation": "6208",
+        "reynolds": 500000.0,
+        "alpha_deg": -4.0,
+        "panels": 400,
+        "geometry_id": "61b3f534ebc613ecf475cc1353afee034db7c193e517b2f6e916cf4e2f4d5f9d",
+        "accepted": true,
+        "run_state": "success",
+        "iterations": 200,
+        "points_per_side": 161,
+        "continuation": false,
+        "study_kind": "coordinates",
+        "CL": 0.1444,
+        "CD": 0.0415,
+        "warnings": {
+          "surface_array_cap": [],
+          "wake_array_cap": [
+            "Array size (IWX) too small.  Last wake point index reduced."
+          ],
+          "panel_generation": [],
+          "boundary_layer_overflow": [],
+          "surface_overflow": [],
+          "input_distribution": []
+        },
+        "top_xtr": 0.8177,
+        "bottom_xtr": 0.0179,
+        "initialization_audit": {
+          "requested_seeds": [],
+          "saved_seeds": [],
+          "saved_seed_path_complete": null,
+          "result_initialization_complete": null
+        },
+        "exports": {
+          "surface_nodes": 400,
+          "wake_nodes": 36,
+          "rounding_violations": 0,
+          "max_rounding_envelope_fraction": 0.9607673777174128
+        }
+      },
+      {
+        "index": 7,
+        "designation": "6208",
+        "reynolds": 1000000.0,
+        "alpha_deg": -4.0,
+        "panels": 400,
+        "geometry_id": "922ede2d2e40fd679d7cea3d84e50f661e35b04cb8159d5028711617a84e41c1",
+        "accepted": true,
+        "run_state": "success",
+        "iterations": 400,
+        "points_per_side": 81,
+        "continuation": false,
+        "study_kind": "iterations",
+        "CL": 0.1388,
+        "CD": 0.0406,
+        "warnings": {
+          "surface_array_cap": [],
+          "wake_array_cap": [
+            "Array size (IWX) too small.  Last wake point index reduced."
+          ],
+          "panel_generation": [],
+          "boundary_layer_overflow": [],
+          "surface_overflow": [],
+          "input_distribution": []
+        },
+        "top_xtr": 0.6729,
+        "bottom_xtr": 0.0121,
+        "initialization_audit": {
+          "requested_seeds": [],
+          "saved_seeds": [],
+          "saved_seed_path_complete": null,
+          "result_initialization_complete": null
+        },
+        "exports": {
+          "surface_nodes": 400,
+          "wake_nodes": 36,
+          "rounding_violations": 0,
+          "max_rounding_envelope_fraction": 0.9325273788103319
+        }
+      },
+      {
+        "index": 8,
+        "designation": "6208",
+        "reynolds": 1000000.0,
+        "alpha_deg": -4.0,
+        "panels": 400,
+        "geometry_id": "61b3f534ebc613ecf475cc1353afee034db7c193e517b2f6e916cf4e2f4d5f9d",
+        "accepted": false,
+        "run_state": "nonconverged",
+        "iterations": 200,
+        "points_per_side": 161,
+        "continuation": false,
+        "study_kind": "coordinates",
+        "CL": null,
+        "CD": null,
+        "warnings": {
+          "surface_array_cap": [],
+          "wake_array_cap": [
+            "Array size (IWX) too small.  Last wake point index reduced."
+          ],
+          "panel_generation": [],
+          "boundary_layer_overflow": [],
+          "surface_overflow": [],
+          "input_distribution": []
+        },
+        "top_xtr": null,
+        "bottom_xtr": null,
+        "initialization_audit": {
+          "requested_seeds": [],
+          "saved_seeds": [],
+          "saved_seed_path_complete": null,
+          "result_initialization_complete": null
+        },
+        "exports": {
+          "surface_nodes": 400,
+          "wake_nodes": 36,
+          "rounding_violations": 0,
+          "max_rounding_envelope_fraction": 0.961594488161497
+        }
+      },
+      {
+        "index": 9,
+        "designation": "6208",
+        "reynolds": 500000.0,
+        "alpha_deg": -4.0,
+        "panels": 480,
+        "geometry_id": "922ede2d2e40fd679d7cea3d84e50f661e35b04cb8159d5028711617a84e41c1",
+        "accepted": true,
+        "run_state": "success",
+        "iterations": 200,
+        "points_per_side": 81,
+        "continuation": true,
+        "study_kind": "initialization",
+        "CL": 0.1436,
+        "CD": 0.0416,
+        "warnings": {
+          "surface_array_cap": [],
+          "wake_array_cap": [
+            "Array size (IWX) too small.  Last wake point index reduced.",
+            "Array size (IWX) too small.  Last wake point index reduced.",
+            "Array size (IWX) too small.  Last wake point index reduced.",
+            "Array size (IWX) too small.  Last wake point index reduced.",
+            "Array size (IWX) too small.  Last wake point index reduced."
+          ],
+          "panel_generation": [],
+          "boundary_layer_overflow": [],
+          "surface_overflow": [],
+          "input_distribution": []
+        },
+        "top_xtr": 0.8176,
+        "bottom_xtr": 0.018,
+        "initialization_audit": {
+          "requested_seeds": [
+            0.0,
+            -1.0,
+            -2.0,
+            -3.0
+          ],
+          "saved_seeds": [
+            0.0,
+            -1.0,
+            -2.0,
+            -3.0
+          ],
+          "saved_seed_path_complete": true,
+          "result_initialization_complete": true
+        },
+        "exports": {
+          "surface_nodes": 480,
+          "wake_nodes": 36,
+          "rounding_violations": 0,
+          "max_rounding_envelope_fraction": 0.9276873888688546
+        }
+      },
+      {
+        "index": 10,
+        "designation": "6208",
+        "reynolds": 1000000.0,
+        "alpha_deg": -4.0,
+        "panels": 480,
+        "geometry_id": "922ede2d2e40fd679d7cea3d84e50f661e35b04cb8159d5028711617a84e41c1",
+        "accepted": false,
+        "run_state": "timeout",
+        "iterations": 200,
+        "points_per_side": 81,
+        "continuation": true,
+        "study_kind": "initialization",
+        "CL": null,
+        "CD": null,
+        "warnings": {
+          "surface_array_cap": [],
+          "wake_array_cap": [
+            "Array size (IWX) too small.  Last wake point index reduced.",
+            "Array size (IWX) too small.  Last wake point index reduced.",
+            "Array size (IWX) too small.  Last wake point index reduced.",
+            "Array size (IWX) too small.  Last wake point index reduced."
+          ],
+          "panel_generation": [],
+          "boundary_layer_overflow": [],
+          "surface_overflow": [],
+          "input_distribution": []
+        },
+        "top_xtr": null,
+        "bottom_xtr": null,
+        "initialization_audit": {
+          "requested_seeds": [
+            0.0,
+            -1.0,
+            -2.0,
+            -3.0
+          ],
+          "saved_seeds": [
+            0.0,
+            -1.0
+          ],
+          "saved_seed_path_complete": false,
+          "result_initialization_complete": null
+        },
+        "exports": {
+          "error": "[Errno 2] No such file or directory: 'E:\\\\my projects\\\\capstone\\\\data\\\\raw\\\\high-resolution-followup-001\\\\case_0010\\\\pressure.txt'"
+        }
+      }
+    ],
+    "series": [],
+    "evidence_hashes": {
+      "attempts.csv": "66287006ca20a96dfe04203ab883dd536eff259946a3596fbf4ccc8077673810",
+      "case_0001/airfoil.dat": "5960571d7de8e8d17467eeeabde2913df700f78a34595a4c6c758d265d5a125e",
+      "case_0001/boundary_layer.txt": "2a3b78e303ac7a5ca34cf3000762e003d90d356c050a4847fee485063055af20",
+      "case_0001/input.in": "c6ac3535a3941b7bdace5537028af72f675da18594a63e44b978d5079ce2b53b",
+      "case_0001/polar.txt": "d74a8ae8758c000e4540846c683b0ec51794e50638eaf920cf146f332641a64f",
+      "case_0001/pressure.txt": "d3121e673e1cbc97505febe830f6753911cb4c078220ed5da687f87c84bb1015",
+      "case_0001/result.json": "115997b15e09eab3f3c7206d7408eee8dad461dde33e87a1a2e70d00cfbc750e",
+      "case_0001/settings.json": "e688069185617c9876d559195391d3ccd53edd8e90befafa91ba64c9736d7c55",
+      "case_0001/solver.log": "a8ddf7ef7c666ac3b5900fa8d2f46d9e7b215a4b15287976f1acc95dcbc2bbf1",
+      "case_0002/airfoil.dat": "b5758013bf14a052a923c0f68ce230711bb04a89ca9d1095a3590ed6f9f9b459",
+      "case_0002/boundary_layer.txt": "034169c4c0255436a770e159e95d85e2ff93d43932e94133810e94d1338f02e3",
+      "case_0002/input.in": "51656705f93a43dfa12b6d51524c6ed808fd30181ac6d9fb0f8d1a157f75fd23",
+      "case_0002/polar.txt": "194b06080fde680f9fbfd3a8f1c7c3f2aa00823851933827da25157959a5cdef",
+      "case_0002/pressure.txt": "03d93f98468f5abfcfaf5e87df733ed83f69756df598f608d63cb12dffe7855b",
+      "case_0002/result.json": "a34c4d515de17cb3910054430aab6d3b8c373ec175b4d25804b79a6efbd2a948",
+      "case_0002/settings.json": "fc5bea24494c225ab5586d2bd85db272838923d6d3b26aba4f935309e2941170",
+      "case_0002/solver.log": "64a1e53959ccab2ed37235c634121d1f2c3a3d89e96d06636e317af62282a76d",
+      "case_0003/airfoil.dat": "0745ca75e13d743922fc342e9017924eb5fce46b98878cec77acd81f2836783e",
+      "case_0003/boundary_layer.txt": "34dc7bda3e6f579cc5488aad4026e7bb59ea00f6bb3599a45a9e79bb76a3dbbe",
+      "case_0003/input.in": "0df135784d6556de1bb90e8675797c310237e7540970261b1b41e781d74c8210",
+      "case_0003/polar.txt": "7edffef2739f2eac6a8ee4387a141ec12c8e9f038289db961dfe235bad04e9d0",
+      "case_0003/pressure.txt": "70c111564bc7b8eae539df8a8d8fcd8718fe5cc530c6d1e0995c40a7a7f86abb",
+      "case_0003/result.json": "990cd3be76e88db9ac2e23eb68a91308c59e297236c845f4eac5d5d2abac6005",
+      "case_0003/settings.json": "e688069185617c9876d559195391d3ccd53edd8e90befafa91ba64c9736d7c55",
+      "case_0003/solver.log": "9375f26d03ebd6b0b938da3de880df64f1e868d53a1c7b922c21d78cf6797dfa",
+      "case_0004/airfoil.dat": "13da39bf78c8381173509dcd5b7e17ec49ddbeaec61f913abae63aee1a32e3a3",
+      "case_0004/boundary_layer.txt": "da50e94a2b53eec0a264ad0c131ae75d612e76d7849a1822632e3b79a5085538",
+      "case_0004/input.in": "9e00f05d62e96134f1961916afaa1b025d02d5da556748795a58febd75a96ce1",
+      "case_0004/polar.txt": "9cc4b1cad61e517ce970cfdc15af503d284efdbccc50caf62422f6cbbc875903",
+      "case_0004/pressure.txt": "06b0575ba6565d2cd27cc4bedaa399078663f0dd7cf008d410f363da837dd184",
+      "case_0004/result.json": "33680186556eaf8f4d103d367038b1ea162c720899ad5bdae99f30f21bfd7a14",
+      "case_0004/settings.json": "fc5bea24494c225ab5586d2bd85db272838923d6d3b26aba4f935309e2941170",
+      "case_0004/solver.log": "035bdcd0473d216760e2ed62f6a2b808438fe6ec6c6dfd016eff05487019b917",
+      "case_0005/airfoil.dat": "922ede2d2e40fd679d7cea3d84e50f661e35b04cb8159d5028711617a84e41c1",
+      "case_0005/boundary_layer.txt": "f9c9ab7a3700f204a9dc87179ca02a13d61aaa6cd946135288da4dabbd3a7738",
+      "case_0005/input.in": "e5741593d3a7bd09a3a92c920a14ab1efad70931b8b881aeeac068c278f06e97",
+      "case_0005/polar.txt": "5888fde41e6bb4f235267d67182790db2f552f731452af900b116eb905c6b668",
+      "case_0005/pressure.txt": "70dbaf49dc05a5f060564999cf7b12d6f886b1a8aea017c04fc8cd6c92375917",
+      "case_0005/result.json": "48253a4e95fc96845b8b3802ce09c861011e48ff879d3833430c4d5d43acc7a2",
+      "case_0005/settings.json": "029d641391c44a69690a298109d19c08c251eb87158e17a47af4a23cf0e92c0d",
+      "case_0005/solver.log": "e420ebb78352c93ea8281d50212ae8b977f231323a47359a63aa47be8f900441",
+      "case_0006/airfoil.dat": "61b3f534ebc613ecf475cc1353afee034db7c193e517b2f6e916cf4e2f4d5f9d",
+      "case_0006/boundary_layer.txt": "6c43c1b55e8124fbb493910f5a2b0758179b100d9803ca06d9a2fc34d1808025",
+      "case_0006/input.in": "eff971d647028eb0a1e36480552e9d281b1a01f4326d8215c8cf0ba7a93fd4ac",
+      "case_0006/polar.txt": "077da140b3c974618d47ee065ef76ed9bb95f5d5cff0e0eb27540fe205b82403",
+      "case_0006/pressure.txt": "ad9854ca5c7f2b90c01745ad9bcf6dceed7d28b6ed1b74896ffd5975ac736749",
+      "case_0006/result.json": "1f8f343527050f2257e5f9638dc7bd20981c52ea91d2b9a3141d278e4bcd0e33",
+      "case_0006/settings.json": "55a618b50d65e0c491a64b2145430e2303063647002a47c30232d23b62a3c137",
+      "case_0006/solver.log": "5ce208e21e892b613bda0616b02da53c48e8bf56091d2bb4fd5baebd1a2d638e",
+      "case_0007/airfoil.dat": "922ede2d2e40fd679d7cea3d84e50f661e35b04cb8159d5028711617a84e41c1",
+      "case_0007/boundary_layer.txt": "6099e5d8a5748789c5be761a6dd6c7bae3130765a1e72bf33605e5474fe678f9",
+      "case_0007/input.in": "bcdcef93427f32c0a766009dc97f270d3ddebe0ae3cf770ee604c0dab9509c36",
+      "case_0007/polar.txt": "57c836d7a9b706b576e3b5c86a2caefef69ff7622ac2d96e918549fa2e31673e",
+      "case_0007/pressure.txt": "9c5758ca5bbee24b3dca4eca6b010c3c94e8960a2202f3ff254f3abc34f961a1",
+      "case_0007/result.json": "154ebec560e539cd4a17ed227f8e9d83234057481f1c225911283b53ce17cc99",
+      "case_0007/settings.json": "029d641391c44a69690a298109d19c08c251eb87158e17a47af4a23cf0e92c0d",
+      "case_0007/solver.log": "c37f117500e19ec435f636dc4fcee425323df37ec63ecce2549cd277c016b06a",
+      "case_0008/airfoil.dat": "61b3f534ebc613ecf475cc1353afee034db7c193e517b2f6e916cf4e2f4d5f9d",
+      "case_0008/boundary_layer.txt": "80883c04e19376191cfdc4936e70c9f59798dffb2af85e82c3adebdd90a11513",
+      "case_0008/input.in": "c7388f3418ec6220b525163751dabb4b9c867ec9df04ee687bb7c3d4452007f5",
+      "case_0008/polar.txt": "d5612dc3795ddedd67d18024e9ed0c80203402b47d4b2059b3029a50e0d326a2",
+      "case_0008/pressure.txt": "467c51ff90546aa49ff5449b9c9809db45168618e0ce7b3aafc916028880553f",
+      "case_0008/result.json": "c3422ed4f4ea69f0e8dcc330ddcf8e2f66fb40f6ff0a167b682339f729e1a039",
+      "case_0008/settings.json": "55a618b50d65e0c491a64b2145430e2303063647002a47c30232d23b62a3c137",
+      "case_0008/solver.log": "3c35991981b3f797be5a3c4cc6007837539cb1f46c35f2793d8b44b45498342b",
+      "case_0009/airfoil.dat": "922ede2d2e40fd679d7cea3d84e50f661e35b04cb8159d5028711617a84e41c1",
+      "case_0009/boundary_layer.txt": "dde61874be7b1717a1fd3b7ed3fcf03dc503c6efc636a22a4d78c59d124aa3d5",
+      "case_0009/input.in": "32fd61350ae2b74c2817d0b29c73ac7ff02b9891b911228a11873dcce6b10ef2",
+      "case_0009/polar.txt": "995e44d2c476fde1186f9c0ba21485e219efe9aa57013d52c4e935464541d16e",
+      "case_0009/pressure.txt": "2a1de2698edb95f8a27e31431f3a65293380482aa679dac24a4536e92c7606c2",
+      "case_0009/result.json": "3e8a090807820b8074659f1049439187942a60bea4157ef8284c9f8bedb73c64",
+      "case_0009/settings.json": "f8f2383b1da52fc860ae9d1f0edc1773715387ebf5ada634d65496f74715e036",
+      "case_0009/solver.log": "835d66030c696c38094bb120de42e80158cf29a2773e92cec03f4d72690a3e99",
+      "case_0010/airfoil.dat": "922ede2d2e40fd679d7cea3d84e50f661e35b04cb8159d5028711617a84e41c1",
+      "case_0010/input.in": "f1e36c5450d343b150ef7ccc7ba0d2bd4091e0df52e3925a9c9eca2f2858c16d",
+      "case_0010/polar.txt": "fa6a1fbb5a9ca4787d0bccf700cecd267e9b60f1f1978afe95906c6116a9fbff",
+      "case_0010/result.json": "a9202e709c0050a3153e61b7326856b26c9c40e0e0b46d831b9ffd6df665bf93",
+      "case_0010/settings.json": "f8f2383b1da52fc860ae9d1f0edc1773715387ebf5ada634d65496f74715e036",
+      "case_0010/solver.log": "19f3f8c437c011def70045b93d5ec5ac08e28caddbb67617a0e004a26aa8d58f",
+      "labels.csv": "e793c9e7c8fa50095dd58ccd03a00fa6e937b39744203b37dd59f6ec0f2bd2ce",
+      "manifest.json": "7cff904b764bbe39152e835336519acf8d464af20e5145184537f25ef0bbb3a5",
+      "study_plan.json": "271f971fb0451d043f80f3f7d7d925d93e9a067cf9e010249000684b5e3a27f3",
+      "study_summary.json": "dadc4369729b33215bb5ba228221ffa6f39512d5617caadc520311cf5e78df51"
+    },
+    "base_comparisons": [
+      {
+        "index": 1,
+        "case": [
+          "0008",
+          1000000.0,
+          10.0
+        ],
+        "kind": "iterations",
+        "base_N": 480,
+        "base_state": "success",
+        "followup_state": "success",
+        "delta_CL": 0.0,
+        "delta_CD": 0.0,
+        "timeout_change": [
+          15,
+          30
+        ],
+        "geometry_hash_equal": true
+      },
+      {
+        "index": 2,
+        "case": [
+          "0008",
+          1000000.0,
+          10.0
+        ],
+        "kind": "coordinates",
+        "base_N": 480,
+        "base_state": "success",
+        "followup_state": "success",
+        "delta_CL": -0.00039999999999995595,
+        "delta_CD": 3.0000000000002247e-05,
+        "timeout_change": [
+          15,
+          30
+        ],
+        "geometry_hash_equal": false
+      },
+      {
+        "index": 3,
+        "case": [
+          "2412",
+          1000000.0,
+          4.0
+        ],
+        "kind": "iterations",
+        "base_N": 480,
+        "base_state": "success",
+        "followup_state": "success",
+        "delta_CL": 0.0,
+        "delta_CD": 0.0,
+        "timeout_change": [
+          15,
+          30
+        ],
+        "geometry_hash_equal": true
+      },
+      {
+        "index": 4,
+        "case": [
+          "2412",
+          1000000.0,
+          4.0
+        ],
+        "kind": "coordinates",
+        "base_N": 480,
+        "base_state": "success",
+        "followup_state": "success",
+        "delta_CL": -9.999999999998899e-05,
+        "delta_CD": 0.0,
+        "timeout_change": [
+          15,
+          30
+        ],
+        "geometry_hash_equal": false
+      },
+      {
+        "index": 5,
+        "case": [
+          "6208",
+          500000.0,
+          -4.0
+        ],
+        "kind": "iterations",
+        "base_N": 400,
+        "base_state": "success",
+        "followup_state": "success",
+        "delta_CL": 0.0,
+        "delta_CD": 0.0,
+        "timeout_change": [
+          15,
+          30
+        ],
+        "geometry_hash_equal": true
+      },
+      {
+        "index": 6,
+        "case": [
+          "6208",
+          500000.0,
+          -4.0
+        ],
+        "kind": "coordinates",
+        "base_N": 400,
+        "base_state": "success",
+        "followup_state": "success",
+        "delta_CL": 0.0002999999999999947,
+        "delta_CD": -5.9999999999997555e-05,
+        "timeout_change": [
+          15,
+          30
+        ],
+        "geometry_hash_equal": false
+      },
+      {
+        "index": 7,
+        "case": [
+          "6208",
+          1000000.0,
+          -4.0
+        ],
+        "kind": "iterations",
+        "base_N": 400,
+        "base_state": "success",
+        "followup_state": "success",
+        "delta_CL": 0.0,
+        "delta_CD": 0.0,
+        "timeout_change": [
+          15,
+          30
+        ],
+        "geometry_hash_equal": true
+      },
+      {
+        "index": 8,
+        "case": [
+          "6208",
+          1000000.0,
+          -4.0
+        ],
+        "kind": "coordinates",
+        "base_N": 400,
+        "base_state": "success",
+        "followup_state": "nonconverged",
+        "delta_CL": null,
+        "delta_CD": null,
+        "timeout_change": [
+          15,
+          30
+        ],
+        "geometry_hash_equal": false
+      },
+      {
+        "index": 9,
+        "case": [
+          "6208",
+          500000.0,
+          -4.0
+        ],
+        "kind": "initialization",
+        "base_N": 480,
+        "base_state": "timeout",
+        "followup_state": "success",
+        "delta_CL": null,
+        "delta_CD": null,
+        "timeout_change": [
+          15,
+          30
+        ],
+        "geometry_hash_equal": true
+      },
+      {
+        "index": 10,
+        "case": [
+          "6208",
+          1000000.0,
+          -4.0
+        ],
+        "kind": "initialization",
+        "base_N": 480,
+        "base_state": "timeout",
+        "followup_state": "timeout",
+        "delta_CL": null,
+        "delta_CD": null,
+        "timeout_change": [
+          15,
+          30
+        ],
+        "geometry_hash_equal": true
+      }
+    ]
+  },
+  "checks": {
+    "passed": 1929
+  },
+  "issues": [],
+  "training_gate": "blocked",
+  "limits": [
+    "Selected cases do not verify the full domain or establish error bounds.",
+    "Iterations, input sampling, and a trusted matched reference still require separate verification.",
+    "N=240/272 use 32/36 wake nodes; N>=280 caps at 36, so the first refinement is not a pure surface-only comparison.",
+    "Fixed wake count does not freeze wake coordinates; those follow the solved flow and trailing-edge spacing.",
+    "Local statistics apply only to symmetric 0008; 6208 fitted/nominal chord axes differ.",
+    "Cp/Ue algebra tests serialization consistency, not aerodynamic accuracy.",
+    "Dump x/s round to 5dp, transition to 4dp, Hk to 3dp; reported deltas are rounded diagnostics.",
+    "Failed-solution exports are preserved diagnostics and cannot establish physical flow properties."
+  ]
+}
