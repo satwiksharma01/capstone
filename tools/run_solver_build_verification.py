@@ -76,14 +76,20 @@ def verification_plan(controlled_only=False):
     return [case for case in cases if case["build"] == "controlled_dp"] if controlled_only else cases
 
 
-def run_attempt(case, executable, output):
+def run_attempt(case, executable, output, *, iterations=200, timeout_s=60):
+    if type(iterations) is not int or not 1 <= iterations <= 1000:
+        raise ValueError("iterations must be an integer in 1..1000.")
+    if type(timeout_s) not in (int, float) or not 1 <= timeout_s <= 120:
+        raise ValueError("timeout_s must be in 1..120 seconds.")
+    script = case["input_script"]
+    if re.findall(r"(?im)^ITER\s+(\d+)\s*$", script) != [str(iterations)]:
+        raise ValueError("Script ITER must match the requested iterations exactly.")
     output.mkdir(parents=True, exist_ok=False)
     geometry = dat_text(case["designation"], 81).encode("ascii")
-    script = case["input_script"]
     settings = {key: value for key, value in case.items() if key != "input_script"}
     settings.update(protocol_version=1, solver_sha256=digest(executable.read_bytes()), mach=0.0,
                     ncrit=9.0, xtr_top=1.0, xtr_bottom=1.0, reynolds_type=1, mach_type=1,
-                    iterations=200, timeout_s=60, points_per_side=81,
+                    iterations=iterations, timeout_s=timeout_s, points_per_side=81,
                     initialization="same-process wake reinitialization" if case["purpose"] == "wake_reinitialization" else "cold",
                     refined_area_density_ratio=1.0, wake_length="unchanged default 1 chord",
                     geometry_sha256=digest(geometry), input_sha256=digest(script.encode("ascii")),
@@ -105,13 +111,13 @@ def run_attempt(case, executable, output):
     with (output / "solver.log").open("w", encoding="utf-8", newline="\n") as log:
         try:
             process = subprocess.run([str(executable)], input=script, text=True, stdout=log,
-                                     stderr=subprocess.STDOUT, cwd=output, timeout=60,
+                                     stderr=subprocess.STDOUT, cwd=output, timeout=timeout_s,
                                      creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
             result["return_code"] = process.returncode
             if process.returncode:
                 result.update(run_state="process_error", failure_reason=f"Solver exited with {process.returncode}.")
         except subprocess.TimeoutExpired:
-            result.update(run_state="timeout", failure_reason="Solver exceeded 60 seconds.")
+            result.update(run_state="timeout", failure_reason=f"Solver exceeded {timeout_s:g} seconds.")
         except OSError as error:
             result.update(run_state="process_error", failure_reason=str(error))
     result["elapsed_s"] = time.perf_counter() - started
