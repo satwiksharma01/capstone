@@ -1,0 +1,73 @@
+{
+  "protocol_version": 1,
+  "created_utc": "2026-10-15T13:33:22.850475+00:00",
+  "method": "Narrow read-only comparison of the three manifest command lists; no full audit, solver, compiler or test reruns.",
+  "original_full_audit_checks": 16693,
+  "original_full_audit_sha256": "0fee83c3f829f61814222f8004e8c01ac86e505e96c2b040f98974d42f983b04",
+  "original_full_audit_markdown_sha256": "7656490ed7efd5e85a3cbc5994e2ea5b2f3b5136c8e922dbfca81f3f63592976",
+  "resolver_script_sha256": "c4da37ee5a666eea97267ce0473a5f0bf60372369f63b8e084fb04a37d495f42",
+  "original_findings": 3,
+  "resolved_findings": 3,
+  "unresolved_findings": 0,
+  "resolutions": [
+    {
+      "initial_issue_id": "initial-001",
+      "initial_issue_json_index": 0,
+      "initial_issue_detail": {
+        "scope": "controlled-dp-b-003",
+        "message": "Ordered build commands unchanged"
+      },
+      "resolution": "Resolved: only the build-local absolute path of the precision-probe invocation differs. All 39 ordered compiler/link commands and compiler flags are identical.",
+      "different_command_index_zero_based": 39,
+      "baseline_command": [
+        "E:\\my projects\\capstone\\tools\\xfoil\\source-builds\\controlled-dp-a-003\\precision_probe.exe"
+      ],
+      "candidate_command": [
+        "E:\\my projects\\capstone\\tools\\xfoil\\source-builds\\controlled-dp-b-003\\precision_probe.exe"
+      ],
+      "baseline_manifest_sha256": "9ff41c1002a7a1bce3ac6129524f271d84bed3f6cf840a6413a8a7ddbff8fbd8",
+      "candidate_manifest_sha256": "509cd2a9a015ca0a8ccf850371def8a1f4afe283a49797cf6e47058848518345",
+      "same_64bit_precision_probe_result_and_executable_hash": true
+    },
+    {
+      "initial_issue_id": "initial-002",
+      "initial_issue_json_index": 1,
+      "initial_issue_detail": {
+        "scope": "diagnostic-dp-a-002",
+        "message": "Ordered build commands unchanged"
+      },
+      "resolution": "Resolved: only the build-local absolute path of the precision-probe invocation differs. All 39 ordered compiler/link commands and compiler flags are identical.",
+      "different_command_index_zero_based": 39,
+      "baseline_command": [
+        "E:\\my projects\\capstone\\tools\\xfoil\\source-builds\\controlled-dp-a-003\\precision_probe.exe"
+      ],
+      "candidate_command": [
+        "E:\\my projects\\capstone\\tools\\xfoil\\source-builds\\diagnostic-dp-a-002\\precision_probe.exe"
+      ],
+      "baseline_manifest_sha256": "9ff41c1002a7a1bce3ac6129524f271d84bed3f6cf840a6413a8a7ddbff8fbd8",
+      "candidate_manifest_sha256": "1efc083d93f8a6f52b11bff8c4894e0164256eba0cddc2b92c96cd36a1833f57",
+      "same_64bit_precision_probe_result_and_executable_hash": true
+    },
+    {
+      "initial_issue_id": "initial-003",
+      "initial_issue_json_index": 2,
+      "initial_issue_detail": {
+        "scope": "diagnostic-dp-b-002",
+        "message": "Ordered build commands unchanged"
+      },
+      "resolution": "Resolved: only the build-local absolute path of the precision-probe invocation differs. All 39 ordered compiler/link commands and compiler flags are identical.",
+      "different_command_index_zero_based": 39,
+      "baseline_command": [
+        "E:\\my projects\\capstone\\tools\\xfoil\\source-builds\\controlled-dp-a-003\\precision_probe.exe"
+      ],
+      "candidate_command": [
+        "E:\\my projects\\capstone\\tools\\xfoil\\source-builds\\diagnostic-dp-b-002\\precision_probe.exe"
+      ],
+      "baseline_manifest_sha256": "9ff41c1002a7a1bce3ac6129524f271d84bed3f6cf840a6413a8a7ddbff8fbd8",
+      "candidate_manifest_sha256": "224cca0360923cc83b38fd5f56f0bb8f50ce12698bdae4912abdc445078bb023",
+      "same_64bit_precision_probe_result_and_executable_hash": true
+    }
+  ],
+  "numerical_accuracy_gate": "unresolved",
+  "training_gate": "blocked"
+}

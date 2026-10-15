@@ -1,0 +1,13 @@
+case_directory,designation,reynolds,alpha_deg,panels,wake_token,build,requested_iterations,requested_timeout_s,run_state,accepted,elapsed_s,last_logged_iteration,last_logged_rms,iteration_budget_completed,right_censored,diagnostic_state,CL,CD,precise_CL,precise_CD,wake_span_residual,upper_nodes,upper_max_velocity_step,upper_max_hk_drop,lower_nodes,lower_max_velocity_step,lower_max_hk_drop
+case_0001,0008,1000000,10,1600,128,controlled_dp,200,120,success,True,16.30681270000059,23,4.318e-05,False,False,not_requested,1.049,0.01991,,,,,,,,,
+case_0002,0008,1000000,10,1600,128,diagnostic_dp,200,120,success,True,15.571898399997735,23,4.318e-05,False,False,valid,1.049,0.01991,1.049007147718684,0.019910316143261695,5.473365760622073e-09,100,0.035816014572268795,1.629828058620582,1,,
+case_0003,2412,1000000,4,1600,512,controlled_dp,200,120,success,True,19.241654399986146,9,3.613e-05,False,False,not_requested,0.7171,0.00703,,,,,,,,,
+case_0004,2412,1000000,4,1600,512,diagnostic_dp,200,120,success,True,19.499390300014056,9,3.613e-05,False,False,valid,0.7171,0.00703,0.7171053791884571,0.007028612194049729,9.103828801926284e-14,17,0.0036030133971796108,0.08881884215952596,1,,
+case_0005,6208,500000,-4,400,128,controlled_dp,200,120,success,True,0.8017823999980465,36,2.804e-05,False,False,not_requested,0.144,0.04142,,,,,,,,,
+case_0006,6208,500000,-4,400,128,diagnostic_dp,200,120,success,True,0.8182003000110853,36,2.804e-05,False,False,valid,0.144,0.04142,0.14398217966099414,0.041415895390006084,4.118927421359331e-13,5,0.007481301298000842,0.19449263266008066,15,0.013352137341406056,15.640906258964527
+case_0007,0008,1000000,10,1600,256,diagnostic_dp,200,120,nonconverged,False,101.28823959999136,200,37.4,True,False,valid,,,,,3.9360292802825825e-10,,,,,,
+case_0008,0008,1000000,10,1600,256,diagnostic_dp,400,120,timeout,False,120.02122819999931,238,124.2,False,True,partial,,,,,,,,,,,
+case_0009,6208,500000,-4,800,256,diagnostic_dp,200,120,nonconverged,False,19.281986499991035,200,3600.0,True,False,valid,,,,,6.934453011808728e-13,,,,,,
+case_0010,6208,500000,-4,800,256,diagnostic_dp,400,120,nonconverged,False,34.99866660000407,400,2264.0,True,False,valid,,,,,6.934453011808728e-13,,,,,,
+case_0011,6208,500000,-4,1600,128,diagnostic_dp,200,120,nonconverged,False,73.09830009998404,200,8.715,True,False,valid,,,,,5.245642586970689e-09,,,,,,
+case_0012,6208,500000,-4,1600,128,diagnostic_dp,400,120,timeout,False,120.01718570000958,313,6.933,False,True,partial,,,,,,,,,,,
