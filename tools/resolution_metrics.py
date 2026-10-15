@@ -77,8 +77,19 @@ def measure_exports(case_dir: Path, surface_nodes: int, wake_nodes: int, point: 
             raise ValueError("Saved transition x must be finite and in [0, 1].")
         end = transition_x + .03
         selected = [row for row in surface if transition_x <= row["x"] <= end]
+        summary = summarize_surface(selected)[name]
+        sign = 1 if name == "upper" else -1
+        side = sorted((row for row in surface if sign * row["ue"] > 0),
+                      key=lambda row: row["s"], reverse=sign == 1)
+        # Filter original flow-adjacent pairs; selected nodes may form disjoint blocks.
+        pairs = [summarize_surface([a, b])[name] for a, b in zip(side, side[1:])
+                 if transition_x <= a["x"] <= end and transition_x <= b["x"] <= end]
+        for value, location in (("max_velocity_step", "velocity_step_x"), ("max_hk_drop", "hk_drop_x")):
+            worst = max(pairs, key=lambda pair: pair[value]) if pairs else None
+            summary[value] = worst[value] if worst else None
+            summary[location] = worst[location] if worst else None
         windows[name] = {"transition_x_over_chord": transition_x, "raw_x_proxy_range": [transition_x, end],
-                         **summarize_surface(selected)[name]}
+                         **summary}
     return {
         "surface": {"nodes": len(surface),
                     "spacing_xy_min": min(surface_spacing) if surface_spacing else None,

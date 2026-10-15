@@ -149,6 +149,45 @@ class ResolutionMetricsTests(unittest.TestCase):
         self.assertNotIn("transition_x", proxy["upper"])
         self.assertNotIn("x_range", proxy["upper"])
 
+    def test_proxy_steps_do_not_bridge_nodes_outside_raw_x_window(self):
+        # Physical flow order is reverse contour order for this upper side.
+        # The four selected nodes form three blocks; only Ue 3.2 -> 3.4 is
+        # an original adjacent pair, with Ue step .2 and Hk drop 1.
+        surface = [
+            [0, .00916, .01, 5.7, .002, .001, .001, 1],
+            [1, .05, .01, 3.5, .002, .001, .001, 4],
+            [2, .01, .01, 3.4, .002, .001, .001, 6],
+            [3, .00916, .01, 3.2, .002, .001, .001, 7],
+            [4, .05, .01, 1.1, .002, .001, .001, 8],
+            [5, .00916, .01, 1, .002, .001, .001, 10],
+        ]
+        wake = [[5, 1, 0, 1, .002, .001, 0, 2],
+                [5.05, 1.05, 0, 1, .002, .001, 0, 2],
+                [6, 2, 0, 1, .002, .001, 0, 2]]
+        self.exports(surface, wake)
+        upper = self.measure({"Top_Xtr": .00916}, surface_nodes=6)["transition_window_proxy"]["upper"]
+        self.assertEqual(upper["surface_nodes"], 4)
+        self.assertAlmostEqual(upper["max_velocity_step"], .2)
+        self.assertEqual(upper["velocity_step_x"], [.00916, .01])
+        self.assertEqual(upper["max_hk_drop"], 1)
+        self.assertEqual(upper["hk_drop_x"], [.00916, .01])
+
+    def test_disjoint_proxy_nodes_have_count_but_no_adjacent_step(self):
+        surface = [
+            [0, .00916, .01, 5.7, .002, .001, .001, 1],
+            [1, .05, .01, 3.5, .002, .001, .001, 4],
+            [2, .00916, .01, 3.2, .002, .001, .001, 7],
+            [3, .05, .01, 1.1, .002, .001, .001, 8],
+            [4, .00916, .01, 1, .002, .001, .001, 10],
+        ]
+        self.exports(surface)
+        upper = self.measure({"Top_Xtr": .00916})["transition_window_proxy"]["upper"]
+        self.assertEqual(upper["surface_nodes"], 3)
+        self.assertIsNone(upper["max_velocity_step"])
+        self.assertIsNone(upper["velocity_step_x"])
+        self.assertIsNone(upper["max_hk_drop"])
+        self.assertIsNone(upper["hk_drop_x"])
+
     def test_all_ten_dump_columns_are_checked(self):
         self.exports(extended=True)
         self.assertEqual(self.measure()["wake"]["nodes"], 3)
