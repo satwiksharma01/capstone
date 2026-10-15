@@ -1,40 +1,38 @@
-# Capstone handoff — reproducible solver build milestone
+# Capstone handoff — surface and wake sensitivity
 
-Updated 2026-10-15. Project: **AI-Based Real-Time Aerodynamic Prediction and Optimization of Airfoils Using Surrogate Modeling**.
+Updated 2026-10-15. Formal title: **AI-Based Real-Time Aerodynamic Prediction and Optimization of Airfoils Using Surrogate Modeling**.
 
 ## Start here
 
-Code: `E:\my projects\capstone`; Obsidian: `D:\obsidian\capstone`. Read project `AGENTS.md`, `reports/solver-build-001.md`, and Obsidian `4 progress/capstone status.md`. The source mirror under the ChatGPT workspace `sources/` stays read-only.
+Code `E:\my projects\capstone`; Obsidian `D:\obsidian\capstone`. Read project AGENTS.md, reports/resolution-study-001.md, reports/resolution-study-audit-001.md and Obsidian capstone status. The ChatGPT workspace sources/ mirror is read-only.
 
-The reproducible source-build/control milestone is complete. **Numerical accuracy remains unresolved. Do not train, release bulk training labels, or start surrogate optimization.** Convergence, repeatability, a lower drag value and identical executable bytes do not establish aerodynamic accuracy.
+**Numerical accuracy remains unresolved. Do not train, release bulk training labels or start surrogate optimization.** The user clarified that this chat will continue until numerical accuracy is demonstrated; do not suggest changing chats at intermediate milestones.
 
-## Current verified build
+## Verified build and implementation
 
-- Final research executable: `tools/xfoil/source-builds/controlled-dp-a-003/xfoil.exe`; repeat `controlled-dp-b-003` is byte-identical.
-- SHA256: `9204eb821cda1755421a824db69d95d316286272b3112add496ae9bbaf753926`.
-- Precision probe: REAL64 / DOUBLE PRECISION64; bounds checks enabled.
-- Capacity: 1600 surface points and explicit `OPER WN 3..512`; `WN 0` is automatic. Wake length stays at default one chord.
-- Build tool: `python -m tools.build_xfoil`; pinned portable compiler at `tools/xfoil/build-toolchain/extract/w64devkit`. Exact archive URLs/hashes are in `tools/SOURCES.md`. No global install or PATH change.
-- Default production solver/API remains the official executable with its existing 494-point bound. The experimental research runner sends source-build commands directly; it creates no training-label file.
+The reviewed research executable remains tools/xfoil/source-builds/controlled-dp-a-003/xfoil.exe; repeat b003 is byte-identical. SHA256 `9204eb821cda1755421a824db69d95d316286272b3112add496ae9bbaf753926`. REAL64/DOUBLE PRECISION64, bounds enabled, capacity1600surface/512wake. Default production solver/API remains the official executable with its existing494-node bound. Compiler is portable and pinned; no global install. See tools/SOURCES.md and reports/solver-build-001.md.
 
-## Completed evidence
+New research modules tools/run_resolution_study.py and tools/resolution_metrics.py reuse existing saved-polar acceptance and flow helpers. Final full suite: **67 tests pass**. Implementation checkpoint `cd02cb2`; later correction/evidence checkpoint is recorded in Obsidian status. No push.
 
-44 automated tests pass. Final validation combines unchanged baseline evidence with corrected controlled tests: 29 saved targets, 12 malformed WN rejections, one unsupported old command. There are 42 logical targets and 68 actual initial/follow-up attempts; failures were retained.
+## Latest retained evidence
 
-Raw: `data/raw/solver-build-verification-001`, `solver-build-verification-002`, and final geometry capacity `source-build-capacity-004`. Final builds/manifests are under `tools/xfoil/source-builds`. Independent evidence: `reports/solver-build-audit-002.md/json`.
+Fixed 36 attempts: **22 saved targets, 14 failures**; states `{'success': 22, 'timeout': 11, 'nonconverged': 3}`. All saved targets have valid export sets. Conditions0008/Re1M/alpha10,2412/Re1M/alpha4 and6208/Re0.5M/alpha−4. Surface N200/400/800/1600 at WN128and256; wake16/32/64/128/256/512 at N1600. Shared settings solved once. Geometry81points/side, Mach0,Ncrit9,XTR1/1,cold,ITER200,timeout60s, WAKLEN1 and per-condition fixed PPAR profiles.
 
-Earlier controlled001/002 candidates are rejected. Bounds checking exposed PANPLT S(0), then CPDISP's surface-only dummy extent for wake arrays. Final source guards both, expands reached spline/LU workspaces, moves BL bounds checks before writes, and removes unsafe enlarged scratch aliases. Wake changes preserve valid surface influence state while resetting wake/BL state. Do not remove these fixes or disable bounds checking to pass a case. Original and modified sources, compiler logs and patch provenance are retained.
+Raw36 attempts and frozen original sources: data/raw/resolution-study-001. Additive corrected diagnostics: data/raw/resolution-analysis-002. Independent audit: data/raw/resolution-audit-001 and reports/resolution-study-audit-001.md/json. Coefficients/failures remain unchanged; no solver reruns were used to correct analysis. Report CSV/JSON and CL/CD figures are under reports/.
 
-## Next work: numerical accuracy
+## Important mathematical limits
 
-1. Design a fixed family that varies surface resolution and wake resolution separately; measure actual spacing, wake endpoint and post-transition gradients.
-2. Assess coordinate/spline and iteration sensitivity separately. Keep geometry, Mach0, Ncrit9, transition limits1/1 and coefficient conventions matched.
-3. Revisit NACA6208/Re0.5M and Re1M/alpha-4 instability. The new build has not resolved the full supported domain.
-4. Justify per-case numerical intervals and freeze criteria/scope before accepting reference data. Proposed total budgets CL0.005/CD0.00010 remain proposals; see `reports/numerical-accuracy-proposal.md`.
-5. Keep physical-model/experimental uncertainty separate. Missing uncertainty is unknown, never zero. No matched physical validation has been completed.
+- Fixed WN keeps count fixed; first wake spacing derives from terminal surface intervals, so surface changes also alter wake spacing/trajectory. Wake-count doubling redistributes later intervals without a uniform mesh ratio. These are setting sensitivities, not isolated error components or a GCI.
+- SETEXP can warn then continue with its last Newton ratio; there is no fallback or final endpoint enforcement. Actual wake span/endpoint are measured. PANGEN recomputes operative fitted CHORD/LE, which are not exported; LOAD's printed CHORDB is historical. Exact wake target/residual remains null.
+- Polar Top_Xtr/Bot_Xtr are projected normalized XOCTR; DUMP x is raw. The .03 raw-x window is explicitly a proxy with unresolved transform, not an exact post-transition window. Original proxy analysis bridged disjoint selected contour nodes; two independent analytic regressions reproduced it. Corrected metrics use only original consecutive flow-node pairs. Original evidence is preserved.
+- Saved rounding only: per-value CL±.00005/CD±.000005; differences CL±.0001/CD±.00001. Small or identical printed changes do not certify accuracy. Timeout60s does not imply200 iterations completed. Missing uncertainty is unknown, never zero.
 
-Selected new 0008/Re1M/alpha10 CD at surface800/1200/1600, wake128: .01999/.01995/.01991. Equal changes do not demonstrate a plateau or a valid extrapolation. Stock/new compiler outputs differ slightly; reported comparisons are sensitivities, not total error bounds.
+## Next work
 
-## Working preferences
+1. Obtain trustworthy operative LE/CHORD/coordinate-transform and high-precision diagnostic outputs, then measure exact wake endpoint residuals and post-transition resolution.
+2. Investigate incomplete surface/wake families with preserved failures and explicitly controlled comparisons; avoid automatic retries or silent settings changes.
+3. Assess coordinate/spline and iteration sensitivity separately, and revisit6208/Re1M/alpha−4/full proposed domain stability.
+4. Justify per-case intervals and freeze criteria/scope before accepting reference data. Proposed total budgets CL.005/CD.00010 remain proposals, not demonstrated bounds.
+5. Keep physical-model/experimental validation separate; none is completed.
 
-Use Ponytail, Karpathy guidelines, relevant agent skills and Graphify. Read only relevant code; retain full logs but show them only for failures; do not repeat unchanged checks; keep updates brief. Ask the user to change chats at completed milestones and maintain this handoff. Graphify was queried, but the generated map remains stale and marked for refresh. No push or publication is authorized.
+Use Ponytail, Karpathy, relevant agent skills and Graphify. Read relevant code only, retain full logs but show them on failures, do not repeat unchanged checks, keep updates brief. The Graphify map remains stale and marked for refresh. No remote push/publication is authorized.

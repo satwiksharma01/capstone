@@ -1,0 +1,1923 @@
+{
+  "recorded_date": "2026-10-15",
+  "raw_root": "E:\\my projects\\capstone\\data\\raw\\resolution-study-001",
+  "corrected_diagnostics_root": "E:\\my projects\\capstone\\data\\raw\\resolution-analysis-002",
+  "corrected_manifest_sha256": "625a4e848aca2e4d2aee6c0d6b1bea0ceac52e536054bc2ddac90192a2c2723a",
+  "plan_sha256": "e45d7da07cc3936c7d11999ee22923ee820f80f960a3aded82356b6aac7eb982",
+  "summary_sha256": "7985c1154946f89d086ca0adc89493de091fe3cea2baad028537b9947c047c62",
+  "summary": {
+    "attempted": 36,
+    "saved_targets": 22,
+    "valid_exports": 22,
+    "run_states": {
+      "success": 22,
+      "timeout": 11,
+      "nonconverged": 3
+    },
+    "measurement_states": {
+      "valid": 22,
+      "unconverged": 14
+    },
+    "distribution_warnings": 0,
+    "families": {
+      "0008-surface-WN128": {
+        "levels": [
+          {
+            "level": 200,
+            "run_state": "success",
+            "measurement_state": "valid",
+            "distribution_warning": false,
+            "CL": 1.0469,
+            "CD": 0.02048
+          },
+          {
+            "level": 400,
+            "run_state": "success",
+            "measurement_state": "valid",
+            "distribution_warning": false,
+            "CL": 1.0485,
+            "CD": 0.02002
+          },
+          {
+            "level": 800,
+            "run_state": "success",
+            "measurement_state": "valid",
+            "distribution_warning": false,
+            "CL": 1.0487,
+            "CD": 0.01999
+          },
+          {
+            "level": 1600,
+            "run_state": "success",
+            "measurement_state": "valid",
+            "distribution_warning": false,
+            "CL": 1.049,
+            "CD": 0.01991
+          }
+        ],
+        "complete": true,
+        "complete_interpretation": "Saved targets and exports only; not mesh quality or accuracy.",
+        "mesh_quality": "unresolved",
+        "adjacent_changes": [
+          {
+            "coarse": 200,
+            "fine": 400,
+            "comparison_state": "measured_sensitivity",
+            "distribution_warning": false,
+            "CL_delta": 0.0016,
+            "CD_delta": -0.00046
+          },
+          {
+            "coarse": 400,
+            "fine": 800,
+            "comparison_state": "measured_sensitivity",
+            "distribution_warning": false,
+            "CL_delta": 0.0002,
+            "CD_delta": -3e-05
+          },
+          {
+            "coarse": 800,
+            "fine": 1600,
+            "comparison_state": "measured_sensitivity",
+            "distribution_warning": false,
+            "CL_delta": 0.0003,
+            "CD_delta": -8e-05
+          }
+        ],
+        "output_difference_rounding_radius": {
+          "CL": 0.0001,
+          "CD": 1e-05
+        },
+        "numerical_error_bound": null
+      },
+      "0008-surface-WN256": {
+        "levels": [
+          {
+            "level": 200,
+            "run_state": "success",
+            "measurement_state": "valid",
+            "distribution_warning": false,
+            "CL": 1.0469,
+            "CD": 0.02047
+          },
+          {
+            "level": 400,
+            "run_state": "success",
+            "measurement_state": "valid",
+            "distribution_warning": false,
+            "CL": 1.0485,
+            "CD": 0.02003
+          },
+          {
+            "level": 800,
+            "run_state": "success",
+            "measurement_state": "valid",
+            "distribution_warning": false,
+            "CL": 1.0486,
+            "CD": 0.02
+          },
+          {
+            "level": 1600,
+            "run_state": "timeout",
+            "measurement_state": "unconverged",
+            "distribution_warning": false,
+            "CL": null,
+            "CD": null
+          }
+        ],
+        "complete": false,
+        "complete_interpretation": "Saved targets and exports only; not mesh quality or accuracy.",
+        "mesh_quality": "unresolved",
+        "adjacent_changes": [
+          {
+            "coarse": 200,
+            "fine": 400,
+            "comparison_state": "measured_sensitivity",
+            "distribution_warning": false,
+            "CL_delta": 0.0016,
+            "CD_delta": -0.00044
+          },
+          {
+            "coarse": 400,
+            "fine": 800,
+            "comparison_state": "measured_sensitivity",
+            "distribution_warning": false,
+            "CL_delta": 0.0001,
+            "CD_delta": -3e-05
+          },
+          {
+            "coarse": 800,
+            "fine": 1600,
+            "comparison_state": "unresolved",
+            "distribution_warning": false,
+            "CL_delta": null,
+            "CD_delta": null
+          }
+        ],
+        "output_difference_rounding_radius": {
+          "CL": 0.0001,
+          "CD": 1e-05
+        },
+        "numerical_error_bound": null
+      },
+      "0008-wake-N1600": {
+        "levels": [
+          {
+            "level": 16,
+            "run_state": "timeout",
+            "measurement_state": "unconverged",
+            "distribution_warning": false,
+            "CL": null,
+            "CD": null
+          },
+          {
+            "level": 32,
+            "run_state": "timeout",
+            "measurement_state": "unconverged",
+            "distribution_warning": false,
+            "CL": null,
+            "CD": null
+          },
+          {
+            "level": 64,
+            "run_state": "timeout",
+            "measurement_state": "unconverged",
+            "distribution_warning": false,
+            "CL": null,
+            "CD": null
+          },
+          {
+            "level": 128,
+            "run_state": "success",
+            "measurement_state": "valid",
+            "distribution_warning": false,
+            "CL": 1.049,
+            "CD": 0.01991
+          },
+          {
+            "level": 256,
+            "run_state": "timeout",
+            "measurement_state": "unconverged",
+            "distribution_warning": false,
+            "CL": null,
+            "CD": null
+          },
+          {
+            "level": 512,
+            "run_state": "timeout",
+            "measurement_state": "unconverged",
+            "distribution_warning": false,
+            "CL": null,
+            "CD": null
+          }
+        ],
+        "complete": false,
+        "complete_interpretation": "Saved targets and exports only; not mesh quality or accuracy.",
+        "mesh_quality": "unresolved",
+        "adjacent_changes": [
+          {
+            "coarse": 16,
+            "fine": 32,
+            "comparison_state": "unresolved",
+            "distribution_warning": false,
+            "CL_delta": null,
+            "CD_delta": null
+          },
+          {
+            "coarse": 32,
+            "fine": 64,
+            "comparison_state": "unresolved",
+            "distribution_warning": false,
+            "CL_delta": null,
+            "CD_delta": null
+          },
+          {
+            "coarse": 64,
+            "fine": 128,
+            "comparison_state": "unresolved",
+            "distribution_warning": false,
+            "CL_delta": null,
+            "CD_delta": null
+          },
+          {
+            "coarse": 128,
+            "fine": 256,
+            "comparison_state": "unresolved",
+            "distribution_warning": false,
+            "CL_delta": null,
+            "CD_delta": null
+          },
+          {
+            "coarse": 256,
+            "fine": 512,
+            "comparison_state": "unresolved",
+            "distribution_warning": false,
+            "CL_delta": null,
+            "CD_delta": null
+          }
+        ],
+        "output_difference_rounding_radius": {
+          "CL": 0.0001,
+          "CD": 1e-05
+        },
+        "numerical_error_bound": null
+      },
+      "2412-surface-WN128": {
+        "levels": [
+          {
+            "level": 200,
+            "run_state": "success",
+            "measurement_state": "valid",
+            "distribution_warning": false,
+            "CL": 0.7167,
+            "CD": 0.00701
+          },
+          {
+            "level": 400,
+            "run_state": "success",
+            "measurement_state": "valid",
+            "distribution_warning": false,
+            "CL": 0.7171,
+            "CD": 0.00702
+          },
+          {
+            "level": 800,
+            "run_state": "success",
+            "measurement_state": "valid",
+            "distribution_warning": false,
+            "CL": 0.7172,
+            "CD": 0.00703
+          },
+          {
+            "level": 1600,
+            "run_state": "success",
+            "measurement_state": "valid",
+            "distribution_warning": false,
+            "CL": 0.7171,
+            "CD": 0.00703
+          }
+        ],
+        "complete": true,
+        "complete_interpretation": "Saved targets and exports only; not mesh quality or accuracy.",
+        "mesh_quality": "unresolved",
+        "adjacent_changes": [
+          {
+            "coarse": 200,
+            "fine": 400,
+            "comparison_state": "measured_sensitivity",
+            "distribution_warning": false,
+            "CL_delta": 0.0004,
+            "CD_delta": 1e-05
+          },
+          {
+            "coarse": 400,
+            "fine": 800,
+            "comparison_state": "measured_sensitivity",
+            "distribution_warning": false,
+            "CL_delta": 0.0001,
+            "CD_delta": 1e-05
+          },
+          {
+            "coarse": 800,
+            "fine": 1600,
+            "comparison_state": "measured_sensitivity",
+            "distribution_warning": false,
+            "CL_delta": -0.0001,
+            "CD_delta": 0.0
+          }
+        ],
+        "output_difference_rounding_radius": {
+          "CL": 0.0001,
+          "CD": 1e-05
+        },
+        "numerical_error_bound": null
+      },
+      "2412-surface-WN256": {
+        "levels": [
+          {
+            "level": 200,
+            "run_state": "success",
+            "measurement_state": "valid",
+            "distribution_warning": false,
+            "CL": 0.7167,
+            "CD": 0.00701
+          },
+          {
+            "level": 400,
+            "run_state": "success",
+            "measurement_state": "valid",
+            "distribution_warning": false,
+            "CL": 0.7171,
+            "CD": 0.00702
+          },
+          {
+            "level": 800,
+            "run_state": "success",
+            "measurement_state": "valid",
+            "distribution_warning": false,
+            "CL": 0.7172,
+            "CD": 0.00703
+          },
+          {
+            "level": 1600,
+            "run_state": "success",
+            "measurement_state": "valid",
+            "distribution_warning": false,
+            "CL": 0.7171,
+            "CD": 0.00703
+          }
+        ],
+        "complete": true,
+        "complete_interpretation": "Saved targets and exports only; not mesh quality or accuracy.",
+        "mesh_quality": "unresolved",
+        "adjacent_changes": [
+          {
+            "coarse": 200,
+            "fine": 400,
+            "comparison_state": "measured_sensitivity",
+            "distribution_warning": false,
+            "CL_delta": 0.0004,
+            "CD_delta": 1e-05
+          },
+          {
+            "coarse": 400,
+            "fine": 800,
+            "comparison_state": "measured_sensitivity",
+            "distribution_warning": false,
+            "CL_delta": 0.0001,
+            "CD_delta": 1e-05
+          },
+          {
+            "coarse": 800,
+            "fine": 1600,
+            "comparison_state": "measured_sensitivity",
+            "distribution_warning": false,
+            "CL_delta": -0.0001,
+            "CD_delta": 0.0
+          }
+        ],
+        "output_difference_rounding_radius": {
+          "CL": 0.0001,
+          "CD": 1e-05
+        },
+        "numerical_error_bound": null
+      },
+      "2412-wake-N1600": {
+        "levels": [
+          {
+            "level": 16,
+            "run_state": "success",
+            "measurement_state": "valid",
+            "distribution_warning": false,
+            "CL": 0.7173,
+            "CD": 0.00703
+          },
+          {
+            "level": 32,
+            "run_state": "success",
+            "measurement_state": "valid",
+            "distribution_warning": false,
+            "CL": 0.7171,
+            "CD": 0.00703
+          },
+          {
+            "level": 64,
+            "run_state": "success",
+            "measurement_state": "valid",
+            "distribution_warning": false,
+            "CL": 0.7171,
+            "CD": 0.00703
+          },
+          {
+            "level": 128,
+            "run_state": "success",
+            "measurement_state": "valid",
+            "distribution_warning": false,
+            "CL": 0.7171,
+            "CD": 0.00703
+          },
+          {
+            "level": 256,
+            "run_state": "success",
+            "measurement_state": "valid",
+            "distribution_warning": false,
+            "CL": 0.7171,
+            "CD": 0.00703
+          },
+          {
+            "level": 512,
+            "run_state": "success",
+            "measurement_state": "valid",
+            "distribution_warning": false,
+            "CL": 0.7171,
+            "CD": 0.00703
+          }
+        ],
+        "complete": true,
+        "complete_interpretation": "Saved targets and exports only; not mesh quality or accuracy.",
+        "mesh_quality": "unresolved",
+        "adjacent_changes": [
+          {
+            "coarse": 16,
+            "fine": 32,
+            "comparison_state": "measured_sensitivity",
+            "distribution_warning": false,
+            "CL_delta": -0.0002,
+            "CD_delta": 0.0
+          },
+          {
+            "coarse": 32,
+            "fine": 64,
+            "comparison_state": "measured_sensitivity",
+            "distribution_warning": false,
+            "CL_delta": 0.0,
+            "CD_delta": 0.0
+          },
+          {
+            "coarse": 64,
+            "fine": 128,
+            "comparison_state": "measured_sensitivity",
+            "distribution_warning": false,
+            "CL_delta": 0.0,
+            "CD_delta": 0.0
+          },
+          {
+            "coarse": 128,
+            "fine": 256,
+            "comparison_state": "measured_sensitivity",
+            "distribution_warning": false,
+            "CL_delta": 0.0,
+            "CD_delta": 0.0
+          },
+          {
+            "coarse": 256,
+            "fine": 512,
+            "comparison_state": "measured_sensitivity",
+            "distribution_warning": false,
+            "CL_delta": 0.0,
+            "CD_delta": 0.0
+          }
+        ],
+        "output_difference_rounding_radius": {
+          "CL": 0.0001,
+          "CD": 1e-05
+        },
+        "numerical_error_bound": null
+      },
+      "6208-surface-WN128": {
+        "levels": [
+          {
+            "level": 200,
+            "run_state": "nonconverged",
+            "measurement_state": "unconverged",
+            "distribution_warning": false,
+            "CL": null,
+            "CD": null
+          },
+          {
+            "level": 400,
+            "run_state": "success",
+            "measurement_state": "valid",
+            "distribution_warning": false,
+            "CL": 0.144,
+            "CD": 0.04142
+          },
+          {
+            "level": 800,
+            "run_state": "success",
+            "measurement_state": "valid",
+            "distribution_warning": false,
+            "CL": 0.1441,
+            "CD": 0.04151
+          },
+          {
+            "level": 1600,
+            "run_state": "timeout",
+            "measurement_state": "unconverged",
+            "distribution_warning": false,
+            "CL": null,
+            "CD": null
+          }
+        ],
+        "complete": false,
+        "complete_interpretation": "Saved targets and exports only; not mesh quality or accuracy.",
+        "mesh_quality": "unresolved",
+        "adjacent_changes": [
+          {
+            "coarse": 200,
+            "fine": 400,
+            "comparison_state": "unresolved",
+            "distribution_warning": false,
+            "CL_delta": null,
+            "CD_delta": null
+          },
+          {
+            "coarse": 400,
+            "fine": 800,
+            "comparison_state": "measured_sensitivity",
+            "distribution_warning": false,
+            "CL_delta": 0.0001,
+            "CD_delta": 9e-05
+          },
+          {
+            "coarse": 800,
+            "fine": 1600,
+            "comparison_state": "unresolved",
+            "distribution_warning": false,
+            "CL_delta": null,
+            "CD_delta": null
+          }
+        ],
+        "output_difference_rounding_radius": {
+          "CL": 0.0001,
+          "CD": 1e-05
+        },
+        "numerical_error_bound": null
+      },
+      "6208-surface-WN256": {
+        "levels": [
+          {
+            "level": 200,
+            "run_state": "nonconverged",
+            "measurement_state": "unconverged",
+            "distribution_warning": false,
+            "CL": null,
+            "CD": null
+          },
+          {
+            "level": 400,
+            "run_state": "success",
+            "measurement_state": "valid",
+            "distribution_warning": false,
+            "CL": 0.1439,
+            "CD": 0.04157
+          },
+          {
+            "level": 800,
+            "run_state": "nonconverged",
+            "measurement_state": "unconverged",
+            "distribution_warning": false,
+            "CL": null,
+            "CD": null
+          },
+          {
+            "level": 1600,
+            "run_state": "timeout",
+            "measurement_state": "unconverged",
+            "distribution_warning": false,
+            "CL": null,
+            "CD": null
+          }
+        ],
+        "complete": false,
+        "complete_interpretation": "Saved targets and exports only; not mesh quality or accuracy.",
+        "mesh_quality": "unresolved",
+        "adjacent_changes": [
+          {
+            "coarse": 200,
+            "fine": 400,
+            "comparison_state": "unresolved",
+            "distribution_warning": false,
+            "CL_delta": null,
+            "CD_delta": null
+          },
+          {
+            "coarse": 400,
+            "fine": 800,
+            "comparison_state": "unresolved",
+            "distribution_warning": false,
+            "CL_delta": null,
+            "CD_delta": null
+          },
+          {
+            "coarse": 800,
+            "fine": 1600,
+            "comparison_state": "unresolved",
+            "distribution_warning": false,
+            "CL_delta": null,
+            "CD_delta": null
+          }
+        ],
+        "output_difference_rounding_radius": {
+          "CL": 0.0001,
+          "CD": 1e-05
+        },
+        "numerical_error_bound": null
+      },
+      "6208-wake-N1600": {
+        "levels": [
+          {
+            "level": 16,
+            "run_state": "timeout",
+            "measurement_state": "unconverged",
+            "distribution_warning": false,
+            "CL": null,
+            "CD": null
+          },
+          {
+            "level": 32,
+            "run_state": "timeout",
+            "measurement_state": "unconverged",
+            "distribution_warning": false,
+            "CL": null,
+            "CD": null
+          },
+          {
+            "level": 64,
+            "run_state": "timeout",
+            "measurement_state": "unconverged",
+            "distribution_warning": false,
+            "CL": null,
+            "CD": null
+          },
+          {
+            "level": 128,
+            "run_state": "timeout",
+            "measurement_state": "unconverged",
+            "distribution_warning": false,
+            "CL": null,
+            "CD": null
+          },
+          {
+            "level": 256,
+            "run_state": "timeout",
+            "measurement_state": "unconverged",
+            "distribution_warning": false,
+            "CL": null,
+            "CD": null
+          },
+          {
+            "level": 512,
+            "run_state": "timeout",
+            "measurement_state": "unconverged",
+            "distribution_warning": false,
+            "CL": null,
+            "CD": null
+          }
+        ],
+        "complete": false,
+        "complete_interpretation": "Saved targets and exports only; not mesh quality or accuracy.",
+        "mesh_quality": "unresolved",
+        "adjacent_changes": [
+          {
+            "coarse": 16,
+            "fine": 32,
+            "comparison_state": "unresolved",
+            "distribution_warning": false,
+            "CL_delta": null,
+            "CD_delta": null
+          },
+          {
+            "coarse": 32,
+            "fine": 64,
+            "comparison_state": "unresolved",
+            "distribution_warning": false,
+            "CL_delta": null,
+            "CD_delta": null
+          },
+          {
+            "coarse": 64,
+            "fine": 128,
+            "comparison_state": "unresolved",
+            "distribution_warning": false,
+            "CL_delta": null,
+            "CD_delta": null
+          },
+          {
+            "coarse": 128,
+            "fine": 256,
+            "comparison_state": "unresolved",
+            "distribution_warning": false,
+            "CL_delta": null,
+            "CD_delta": null
+          },
+          {
+            "coarse": 256,
+            "fine": 512,
+            "comparison_state": "unresolved",
+            "distribution_warning": false,
+            "CL_delta": null,
+            "CD_delta": null
+          }
+        ],
+        "output_difference_rounding_radius": {
+          "CL": 0.0001,
+          "CD": 1e-05
+        },
+        "numerical_error_bound": null
+      }
+    },
+    "numerical_error_bound": null,
+    "numerical_accuracy_gate": "unresolved",
+    "training_gate": "blocked"
+  },
+  "measurements": [
+    {
+      "designation": "0008",
+      "reynolds": 1000000,
+      "alpha_deg": 10,
+      "panels": 200,
+      "wake_token": "128",
+      "run_state": "success",
+      "measurement_state": "valid",
+      "distribution_warning": false,
+      "CL": 1.0469,
+      "CD": 0.02048,
+      "elapsed_s": 0.12491820001741871,
+      "last_logged_iteration": 10,
+      "last_logged_rms_token": "0.5434E-04",
+      "last_logged_rms": 5.434e-05,
+      "surface_min_ds": 0.0013444314783580464,
+      "surface_max_ds": 0.012986138186543336,
+      "terminal_panel_mean_ds": 0.00511111983815681,
+      "wake_first_ds": 0.00511000000000017,
+      "wake_min_xy_ds": 0.0051100391387933096,
+      "wake_max_xy_ds": 0.011473295080315866,
+      "wake_length_s": 1.0,
+      "wake_endpoint_x": 1.99575,
+      "wake_endpoint_y": 0.08919,
+      "Top_Xtr": 0.0084,
+      "Bot_Xtr": 1.0
+    },
+    {
+      "designation": "0008",
+      "reynolds": 1000000,
+      "alpha_deg": 10,
+      "panels": 400,
+      "wake_token": "128",
+      "run_state": "success",
+      "measurement_state": "valid",
+      "distribution_warning": false,
+      "CL": 1.0485,
+      "CD": 0.02002,
+      "elapsed_s": 0.3062930000014603,
+      "last_logged_iteration": 7,
+      "last_logged_rms_token": "0.1523E-04",
+      "last_logged_rms": 1.523e-05,
+      "surface_min_ds": 0.0006681803648716425,
+      "surface_max_ds": 0.006464622030714537,
+      "terminal_panel_mean_ds": 0.002417493329877092,
+      "wake_first_ds": 0.0024199999999998667,
+      "wake_min_xy_ds": 0.002420020661068915,
+      "wake_max_xy_ds": 0.01832255713594577,
+      "wake_length_s": 1.0,
+      "wake_endpoint_x": 1.99576,
+      "wake_endpoint_y": 0.08915,
+      "Top_Xtr": 0.0088,
+      "Bot_Xtr": 1.0
+    },
+    {
+      "designation": "0008",
+      "reynolds": 1000000,
+      "alpha_deg": 10,
+      "panels": 800,
+      "wake_token": "128",
+      "run_state": "success",
+      "measurement_state": "valid",
+      "distribution_warning": false,
+      "CL": 1.0487,
+      "CD": 0.01999,
+      "elapsed_s": 1.480301600007806,
+      "last_logged_iteration": 10,
+      "last_logged_rms_token": "0.2913E-04",
+      "last_logged_rms": 2.913e-05,
+      "surface_min_ds": 0.0003332416540590331,
+      "surface_max_ds": 0.003225718214599572,
+      "terminal_panel_mean_ds": 0.0011740706963381477,
+      "wake_first_ds": 0.0011699999999996713,
+      "wake_min_xy_ds": 0.0011700000000001154,
+      "wake_max_xy_ds": 0.025180550033706704,
+      "wake_length_s": 1.0,
+      "wake_endpoint_x": 1.99577,
+      "wake_endpoint_y": 0.08907,
+      "Top_Xtr": 0.0088,
+      "Bot_Xtr": 1.0
+    },
+    {
+      "designation": "0008",
+      "reynolds": 1000000,
+      "alpha_deg": 10,
+      "panels": 1600,
+      "wake_token": "128",
+      "run_state": "success",
+      "measurement_state": "valid",
+      "distribution_warning": false,
+      "CL": 1.049,
+      "CD": 0.01991,
+      "elapsed_s": 20.527334499987774,
+      "last_logged_iteration": 23,
+      "last_logged_rms_token": "0.4318E-04",
+      "last_logged_rms": 4.318e-05,
+      "surface_min_ds": 0.00016592166826547993,
+      "surface_max_ds": 0.0016115489443389798,
+      "terminal_panel_mean_ds": 0.0005785257124795959,
+      "wake_first_ds": 0.0005799999999998029,
+      "wake_min_xy_ds": 0.0005800000000000249,
+      "wake_max_xy_ds": 0.03187849745518147,
+      "wake_length_s": 1.0,
+      "wake_endpoint_x": 1.99578,
+      "wake_endpoint_y": 0.08898,
+      "Top_Xtr": 0.0089,
+      "Bot_Xtr": 1.0
+    },
+    {
+      "designation": "0008",
+      "reynolds": 1000000,
+      "alpha_deg": 10,
+      "panels": 200,
+      "wake_token": "256",
+      "run_state": "success",
+      "measurement_state": "valid",
+      "distribution_warning": false,
+      "CL": 1.0469,
+      "CD": 0.02047,
+      "elapsed_s": 0.18199800001457334,
+      "last_logged_iteration": 7,
+      "last_logged_rms_token": "0.2947E-04",
+      "last_logged_rms": 2.947e-05,
+      "surface_min_ds": 0.0013444314783580464,
+      "surface_max_ds": 0.012986138186543336,
+      "terminal_panel_mean_ds": 0.00511111983815681,
+      "wake_first_ds": 0.00511000000000017,
+      "wake_min_xy_ds": 0.0029309725348422863,
+      "wake_max_xy_ds": 0.0051100391387933096,
+      "wake_length_s": 1.0,
+      "wake_endpoint_x": 1.99574,
+      "wake_endpoint_y": 0.08932,
+      "Top_Xtr": 0.0084,
+      "Bot_Xtr": 1.0
+    },
+    {
+      "designation": "0008",
+      "reynolds": 1000000,
+      "alpha_deg": 10,
+      "panels": 400,
+      "wake_token": "256",
+      "run_state": "success",
+      "measurement_state": "valid",
+      "distribution_warning": false,
+      "CL": 1.0485,
+      "CD": 0.02003,
+      "elapsed_s": 0.49042759998701513,
+      "last_logged_iteration": 7,
+      "last_logged_rms_token": "0.2357E-04",
+      "last_logged_rms": 2.357e-05,
+      "surface_min_ds": 0.0006681803648716425,
+      "surface_max_ds": 0.006464622030714537,
+      "terminal_panel_mean_ds": 0.002417493329877092,
+      "wake_first_ds": 0.0024199999999998667,
+      "wake_min_xy_ds": 0.002420020661068693,
+      "wake_max_xy_ds": 0.0059437698474957956,
+      "wake_length_s": 1.0,
+      "wake_endpoint_x": 1.99574,
+      "wake_endpoint_y": 0.08934,
+      "Top_Xtr": 0.0088,
+      "Bot_Xtr": 1.0
+    },
+    {
+      "designation": "0008",
+      "reynolds": 1000000,
+      "alpha_deg": 10,
+      "panels": 800,
+      "wake_token": "256",
+      "run_state": "success",
+      "measurement_state": "valid",
+      "distribution_warning": false,
+      "CL": 1.0486,
+      "CD": 0.02,
+      "elapsed_s": 2.05156680001528,
+      "last_logged_iteration": 10,
+      "last_logged_rms_token": "0.2699E-04",
+      "last_logged_rms": 2.699e-05,
+      "surface_min_ds": 0.0003332416540590331,
+      "surface_max_ds": 0.003225718214599572,
+      "terminal_panel_mean_ds": 0.0011740706963381477,
+      "wake_first_ds": 0.0011699999999996713,
+      "wake_min_xy_ds": 0.0011700000000001154,
+      "wake_max_xy_ds": 0.009266720023827077,
+      "wake_length_s": 1.0,
+      "wake_endpoint_x": 1.99575,
+      "wake_endpoint_y": 0.08932,
+      "Top_Xtr": 0.0088,
+      "Bot_Xtr": 1.0
+    },
+    {
+      "designation": "0008",
+      "reynolds": 1000000,
+      "alpha_deg": 10,
+      "panels": 1600,
+      "wake_token": "256",
+      "run_state": "timeout",
+      "measurement_state": "unconverged",
+      "distribution_warning": false,
+      "CL": null,
+      "CD": null,
+      "elapsed_s": 60.023148600012064,
+      "last_logged_iteration": 79,
+      "last_logged_rms_token": "0.7587E+00",
+      "last_logged_rms": 0.7587,
+      "surface_min_ds": null,
+      "surface_max_ds": null,
+      "terminal_panel_mean_ds": null,
+      "wake_first_ds": null,
+      "wake_min_xy_ds": null,
+      "wake_max_xy_ds": null,
+      "wake_length_s": null,
+      "wake_endpoint_x": null,
+      "wake_endpoint_y": null,
+      "Top_Xtr": null,
+      "Bot_Xtr": null
+    },
+    {
+      "designation": "0008",
+      "reynolds": 1000000,
+      "alpha_deg": 10,
+      "panels": 1600,
+      "wake_token": "16",
+      "run_state": "timeout",
+      "measurement_state": "unconverged",
+      "distribution_warning": false,
+      "CL": null,
+      "CD": null,
+      "elapsed_s": 60.021640399994794,
+      "last_logged_iteration": 114,
+      "last_logged_rms_token": "0.4316E+03",
+      "last_logged_rms": 431.6,
+      "surface_min_ds": null,
+      "surface_max_ds": null,
+      "terminal_panel_mean_ds": null,
+      "wake_first_ds": null,
+      "wake_min_xy_ds": null,
+      "wake_max_xy_ds": null,
+      "wake_length_s": null,
+      "wake_endpoint_x": null,
+      "wake_endpoint_y": null,
+      "Top_Xtr": null,
+      "Bot_Xtr": null
+    },
+    {
+      "designation": "0008",
+      "reynolds": 1000000,
+      "alpha_deg": 10,
+      "panels": 1600,
+      "wake_token": "32",
+      "run_state": "timeout",
+      "measurement_state": "unconverged",
+      "distribution_warning": false,
+      "CL": null,
+      "CD": null,
+      "elapsed_s": 60.02133970000432,
+      "last_logged_iteration": 113,
+      "last_logged_rms_token": "0.4963E+03",
+      "last_logged_rms": 496.3,
+      "surface_min_ds": null,
+      "surface_max_ds": null,
+      "terminal_panel_mean_ds": null,
+      "wake_first_ds": null,
+      "wake_min_xy_ds": null,
+      "wake_max_xy_ds": null,
+      "wake_length_s": null,
+      "wake_endpoint_x": null,
+      "wake_endpoint_y": null,
+      "Top_Xtr": null,
+      "Bot_Xtr": null
+    },
+    {
+      "designation": "0008",
+      "reynolds": 1000000,
+      "alpha_deg": 10,
+      "panels": 1600,
+      "wake_token": "64",
+      "run_state": "timeout",
+      "measurement_state": "unconverged",
+      "distribution_warning": false,
+      "CL": null,
+      "CD": null,
+      "elapsed_s": 60.025635900005,
+      "last_logged_iteration": 117,
+      "last_logged_rms_token": "0.3206E+04",
+      "last_logged_rms": 3206.0,
+      "surface_min_ds": null,
+      "surface_max_ds": null,
+      "terminal_panel_mean_ds": null,
+      "wake_first_ds": null,
+      "wake_min_xy_ds": null,
+      "wake_max_xy_ds": null,
+      "wake_length_s": null,
+      "wake_endpoint_x": null,
+      "wake_endpoint_y": null,
+      "Top_Xtr": null,
+      "Bot_Xtr": null
+    },
+    {
+      "designation": "0008",
+      "reynolds": 1000000,
+      "alpha_deg": 10,
+      "panels": 1600,
+      "wake_token": "512",
+      "run_state": "timeout",
+      "measurement_state": "unconverged",
+      "distribution_warning": false,
+      "CL": null,
+      "CD": null,
+      "elapsed_s": 60.015499400004046,
+      "last_logged_iteration": 58,
+      "last_logged_rms_token": "0.1204E+02",
+      "last_logged_rms": 12.04,
+      "surface_min_ds": null,
+      "surface_max_ds": null,
+      "terminal_panel_mean_ds": null,
+      "wake_first_ds": null,
+      "wake_min_xy_ds": null,
+      "wake_max_xy_ds": null,
+      "wake_length_s": null,
+      "wake_endpoint_x": null,
+      "wake_endpoint_y": null,
+      "Top_Xtr": null,
+      "Bot_Xtr": null
+    },
+    {
+      "designation": "2412",
+      "reynolds": 1000000,
+      "alpha_deg": 4,
+      "panels": 200,
+      "wake_token": "128",
+      "run_state": "success",
+      "measurement_state": "valid",
+      "distribution_warning": false,
+      "CL": 0.7167,
+      "CD": 0.00701,
+      "elapsed_s": 0.1201283999835141,
+      "last_logged_iteration": 5,
+      "last_logged_rms_token": "0.2147E-05",
+      "last_logged_rms": 2.147e-06,
+      "surface_min_ds": 0.0016090027967657476,
+      "surface_max_ds": 0.015430222065803195,
+      "terminal_panel_mean_ds": 0.005674685093729318,
+      "wake_first_ds": 0.005670000000000286,
+      "wake_min_xy_ds": 0.0056708112294450415,
+      "wake_max_xy_ds": 0.010575793114466608,
+      "wake_length_s": 1.00007,
+      "wake_endpoint_x": 1.9999,
+      "wake_endpoint_y": 0.01058,
+      "Top_Xtr": 0.3866,
+      "Bot_Xtr": 0.9999
+    },
+    {
+      "designation": "2412",
+      "reynolds": 1000000,
+      "alpha_deg": 4,
+      "panels": 400,
+      "wake_token": "128",
+      "run_state": "success",
+      "measurement_state": "valid",
+      "distribution_warning": false,
+      "CL": 0.7171,
+      "CD": 0.00702,
+      "elapsed_s": 0.3238326999999117,
+      "last_logged_iteration": 6,
+      "last_logged_rms_token": "0.3212E-05",
+      "last_logged_rms": 3.212e-06,
+      "surface_min_ds": 0.0007998462352227443,
+      "surface_max_ds": 0.00768168347434329,
+      "terminal_panel_mean_ds": 0.002746964039949646,
+      "wake_first_ds": 0.0027400000000001867,
+      "wake_min_xy_ds": 0.002745268657162684,
+      "wake_max_xy_ds": 0.017119491814887457,
+      "wake_length_s": 1.00008,
+      "wake_endpoint_x": 1.9999,
+      "wake_endpoint_y": 0.01055,
+      "Top_Xtr": 0.3867,
+      "Bot_Xtr": 0.9999
+    },
+    {
+      "designation": "2412",
+      "reynolds": 1000000,
+      "alpha_deg": 4,
+      "panels": 800,
+      "wake_token": "128",
+      "run_state": "success",
+      "measurement_state": "valid",
+      "distribution_warning": false,
+      "CL": 0.7172,
+      "CD": 0.00703,
+      "elapsed_s": 1.4039918000053149,
+      "last_logged_iteration": 7,
+      "last_logged_rms_token": "0.9616E-05",
+      "last_logged_rms": 9.616e-06,
+      "surface_min_ds": 0.0003988546101024775,
+      "surface_max_ds": 0.0038332921881850594,
+      "terminal_panel_mean_ds": 0.0013515200696215897,
+      "wake_first_ds": 0.0013499999999999623,
+      "wake_min_xy_ds": 0.0013523682930325963,
+      "wake_max_xy_ds": 0.02385341904214161,
+      "wake_length_s": 1.00008,
+      "wake_endpoint_x": 1.99991,
+      "wake_endpoint_y": 0.0105,
+      "Top_Xtr": 0.3868,
+      "Bot_Xtr": 0.9999
+    },
+    {
+      "designation": "2412",
+      "reynolds": 1000000,
+      "alpha_deg": 4,
+      "panels": 1600,
+      "wake_token": "128",
+      "run_state": "success",
+      "measurement_state": "valid",
+      "distribution_warning": false,
+      "CL": 0.7171,
+      "CD": 0.00703,
+      "elapsed_s": 16.459766400017543,
+      "last_logged_iteration": 9,
+      "last_logged_rms_token": "0.2331E-04",
+      "last_logged_rms": 2.331e-05,
+      "surface_min_ds": 0.00019880643852752895,
+      "surface_max_ds": 0.0019151493414352797,
+      "terminal_panel_mean_ds": 0.0006699738561459522,
+      "wake_first_ds": 0.0006699999999999484,
+      "wake_min_xy_ds": 0.0006711929677819419,
+      "wake_max_xy_ds": 0.030496729332831804,
+      "wake_length_s": 1.00008,
+      "wake_endpoint_x": 1.99991,
+      "wake_endpoint_y": 0.01043,
+      "Top_Xtr": 0.3869,
+      "Bot_Xtr": 0.9999
+    },
+    {
+      "designation": "2412",
+      "reynolds": 1000000,
+      "alpha_deg": 4,
+      "panels": 200,
+      "wake_token": "256",
+      "run_state": "success",
+      "measurement_state": "valid",
+      "distribution_warning": false,
+      "CL": 0.7167,
+      "CD": 0.00701,
+      "elapsed_s": 0.1703964000043925,
+      "last_logged_iteration": 5,
+      "last_logged_rms_token": "0.1941E-05",
+      "last_logged_rms": 1.941e-06,
+      "surface_min_ds": 0.0016090027967657476,
+      "surface_max_ds": 0.015430222065803195,
+      "terminal_panel_mean_ds": 0.005674685093729318,
+      "wake_first_ds": 0.005670000000000286,
+      "wake_min_xy_ds": 0.002571244834705517,
+      "wake_max_xy_ds": 0.0056708112294450415,
+      "wake_length_s": 1.00007,
+      "wake_endpoint_x": 1.9999,
+      "wake_endpoint_y": 0.01067,
+      "Top_Xtr": 0.3866,
+      "Bot_Xtr": 0.9999
+    },
+    {
+      "designation": "2412",
+      "reynolds": 1000000,
+      "alpha_deg": 4,
+      "panels": 400,
+      "wake_token": "256",
+      "run_state": "success",
+      "measurement_state": "valid",
+      "distribution_warning": false,
+      "CL": 0.7171,
+      "CD": 0.00702,
+      "elapsed_s": 0.522625399986282,
+      "last_logged_iteration": 6,
+      "last_logged_rms_token": "0.3055E-05",
+      "last_logged_rms": 3.055e-06,
+      "surface_min_ds": 0.0007998462352227443,
+      "surface_max_ds": 0.00768168347434329,
+      "terminal_panel_mean_ds": 0.002746964039949646,
+      "wake_first_ds": 0.0027400000000001867,
+      "wake_min_xy_ds": 0.002745268657162684,
+      "wake_max_xy_ds": 0.005383353973128589,
+      "wake_length_s": 1.00008,
+      "wake_endpoint_x": 1.9999,
+      "wake_endpoint_y": 0.01069,
+      "Top_Xtr": 0.3867,
+      "Bot_Xtr": 0.9999
+    },
+    {
+      "designation": "2412",
+      "reynolds": 1000000,
+      "alpha_deg": 4,
+      "panels": 800,
+      "wake_token": "256",
+      "run_state": "success",
+      "measurement_state": "valid",
+      "distribution_warning": false,
+      "CL": 0.7172,
+      "CD": 0.00703,
+      "elapsed_s": 1.9584847000078298,
+      "last_logged_iteration": 7,
+      "last_logged_rms_token": "0.1011E-04",
+      "last_logged_rms": 1.011e-05,
+      "surface_min_ds": 0.0003988546101024775,
+      "surface_max_ds": 0.0038332921881850594,
+      "terminal_panel_mean_ds": 0.0013515200696215897,
+      "wake_first_ds": 0.0013499999999999623,
+      "wake_min_xy_ds": 0.0013523682930325963,
+      "wake_max_xy_ds": 0.0085948938329686,
+      "wake_length_s": 1.00008,
+      "wake_endpoint_x": 1.9999,
+      "wake_endpoint_y": 0.01067,
+      "Top_Xtr": 0.3868,
+      "Bot_Xtr": 0.9999
+    },
+    {
+      "designation": "2412",
+      "reynolds": 1000000,
+      "alpha_deg": 4,
+      "panels": 1600,
+      "wake_token": "256",
+      "run_state": "success",
+      "measurement_state": "valid",
+      "distribution_warning": false,
+      "CL": 0.7171,
+      "CD": 0.00703,
+      "elapsed_s": 18.63505029998487,
+      "last_logged_iteration": 9,
+      "last_logged_rms_token": "0.1914E-04",
+      "last_logged_rms": 1.914e-05,
+      "surface_min_ds": 0.00019880643852752895,
+      "surface_max_ds": 0.0019151493414352797,
+      "terminal_panel_mean_ds": 0.0006699738561459522,
+      "wake_first_ds": 0.0006699999999999484,
+      "wake_min_xy_ds": 0.0006711929677819419,
+      "wake_max_xy_ds": 0.011946698288648687,
+      "wake_length_s": 1.00008,
+      "wake_endpoint_x": 1.99991,
+      "wake_endpoint_y": 0.01064,
+      "Top_Xtr": 0.3869,
+      "Bot_Xtr": 0.9999
+    },
+    {
+      "designation": "2412",
+      "reynolds": 1000000,
+      "alpha_deg": 4,
+      "panels": 1600,
+      "wake_token": "16",
+      "run_state": "success",
+      "measurement_state": "valid",
+      "distribution_warning": false,
+      "CL": 0.7173,
+      "CD": 0.00703,
+      "elapsed_s": 13.173367600014899,
+      "last_logged_iteration": 9,
+      "last_logged_rms_token": "0.3832E-04",
+      "last_logged_rms": 3.832e-05,
+      "surface_min_ds": 0.00019880643852752895,
+      "surface_max_ds": 0.0019151493414352797,
+      "terminal_panel_mean_ds": 0.0006699738561459522,
+      "wake_first_ds": 0.0006699999999999484,
+      "wake_min_xy_ds": 0.0006711929677819419,
+      "wake_max_xy_ds": 0.3625289585674502,
+      "wake_length_s": 1.00008,
+      "wake_endpoint_x": 1.99997,
+      "wake_endpoint_y": 0.00529,
+      "Top_Xtr": 0.3868,
+      "Bot_Xtr": 0.9999
+    },
+    {
+      "designation": "2412",
+      "reynolds": 1000000,
+      "alpha_deg": 4,
+      "panels": 1600,
+      "wake_token": "32",
+      "run_state": "success",
+      "measurement_state": "valid",
+      "distribution_warning": false,
+      "CL": 0.7171,
+      "CD": 0.00703,
+      "elapsed_s": 13.40336609998485,
+      "last_logged_iteration": 9,
+      "last_logged_rms_token": "0.3600E-04",
+      "last_logged_rms": 3.6e-05,
+      "surface_min_ds": 0.00019880643852752895,
+      "surface_max_ds": 0.0019151493414352797,
+      "terminal_panel_mean_ds": 0.0006699738561459522,
+      "wake_first_ds": 0.0006699999999999484,
+      "wake_min_xy_ds": 0.0006711929677819419,
+      "wake_max_xy_ds": 0.16890431906851883,
+      "wake_length_s": 1.00008,
+      "wake_endpoint_x": 1.99993,
+      "wake_endpoint_y": 0.00862,
+      "Top_Xtr": 0.3868,
+      "Bot_Xtr": 0.9999
+    },
+    {
+      "designation": "2412",
+      "reynolds": 1000000,
+      "alpha_deg": 4,
+      "panels": 1600,
+      "wake_token": "64",
+      "run_state": "success",
+      "measurement_state": "valid",
+      "distribution_warning": false,
+      "CL": 0.7171,
+      "CD": 0.00703,
+      "elapsed_s": 14.775389399990672,
+      "last_logged_iteration": 9,
+      "last_logged_rms_token": "0.3034E-04",
+      "last_logged_rms": 3.034e-05,
+      "surface_min_ds": 0.00019880643852752895,
+      "surface_max_ds": 0.0019151493414352797,
+      "terminal_panel_mean_ds": 0.0006699738561459522,
+      "wake_first_ds": 0.0006699999999999484,
+      "wake_min_xy_ds": 0.0006711929677819419,
+      "wake_max_xy_ds": 0.07361783751238553,
+      "wake_length_s": 1.00008,
+      "wake_endpoint_x": 1.99991,
+      "wake_endpoint_y": 0.0099,
+      "Top_Xtr": 0.3869,
+      "Bot_Xtr": 0.9999
+    },
+    {
+      "designation": "2412",
+      "reynolds": 1000000,
+      "alpha_deg": 4,
+      "panels": 1600,
+      "wake_token": "512",
+      "run_state": "success",
+      "measurement_state": "valid",
+      "distribution_warning": false,
+      "CL": 0.7171,
+      "CD": 0.00703,
+      "elapsed_s": 26.961541199998464,
+      "last_logged_iteration": 9,
+      "last_logged_rms_token": "0.3613E-04",
+      "last_logged_rms": 3.613e-05,
+      "surface_min_ds": 0.00019880643852752895,
+      "surface_max_ds": 0.0019151493414352797,
+      "terminal_panel_mean_ds": 0.0006699738561459522,
+      "wake_first_ds": 0.0006699999999999484,
+      "wake_min_xy_ds": 0.0006711929677819419,
+      "wake_max_xy_ds": 0.0043122731824410555,
+      "wake_length_s": 1.00008,
+      "wake_endpoint_x": 1.9999,
+      "wake_endpoint_y": 0.01073,
+      "Top_Xtr": 0.3869,
+      "Bot_Xtr": 0.9999
+    },
+    {
+      "designation": "6208",
+      "reynolds": 500000,
+      "alpha_deg": -4,
+      "panels": 200,
+      "wake_token": "128",
+      "run_state": "nonconverged",
+      "measurement_state": "unconverged",
+      "distribution_warning": false,
+      "CL": null,
+      "CD": null,
+      "elapsed_s": 1.093723299971316,
+      "last_logged_iteration": 200,
+      "last_logged_rms_token": "0.8319E+04",
+      "last_logged_rms": 8319.0,
+      "surface_min_ds": null,
+      "surface_max_ds": null,
+      "terminal_panel_mean_ds": null,
+      "wake_first_ds": null,
+      "wake_min_xy_ds": null,
+      "wake_max_xy_ds": null,
+      "wake_length_s": null,
+      "wake_endpoint_x": null,
+      "wake_endpoint_y": null,
+      "Top_Xtr": null,
+      "Bot_Xtr": null
+    },
+    {
+      "designation": "6208",
+      "reynolds": 500000,
+      "alpha_deg": -4,
+      "panels": 400,
+      "wake_token": "128",
+      "run_state": "success",
+      "measurement_state": "valid",
+      "distribution_warning": false,
+      "CL": 0.144,
+      "CD": 0.04142,
+      "elapsed_s": 0.7889547999948263,
+      "last_logged_iteration": 36,
+      "last_logged_rms_token": "0.2804E-04",
+      "last_logged_rms": 2.804e-05,
+      "surface_min_ds": 0.0007277121683742828,
+      "surface_max_ds": 0.006923534140884998,
+      "terminal_panel_mean_ds": 0.0024522579458030242,
+      "wake_first_ds": 0.0024500000000000632,
+      "wake_min_xy_ds": 0.0024565219315120456,
+      "wake_max_xy_ds": 0.01821024162387759,
+      "wake_length_s": 1.0009100000000002,
+      "wake_endpoint_x": 1.99659,
+      "wake_endpoint_y": -0.09314,
+      "Top_Xtr": 0.8182,
+      "Bot_Xtr": 0.0178
+    },
+    {
+      "designation": "6208",
+      "reynolds": 500000,
+      "alpha_deg": -4,
+      "panels": 800,
+      "wake_token": "128",
+      "run_state": "success",
+      "measurement_state": "valid",
+      "distribution_warning": false,
+      "CL": 0.1441,
+      "CD": 0.04151,
+      "elapsed_s": 10.56098639999982,
+      "last_logged_iteration": 106,
+      "last_logged_rms_token": "0.9148E-04",
+      "last_logged_rms": 9.148e-05,
+      "surface_min_ds": 0.0003627795473838069,
+      "surface_max_ds": 0.003455267572851672,
+      "terminal_panel_mean_ds": 0.001192628359171474,
+      "wake_first_ds": 0.0011900000000002464,
+      "wake_min_xy_ds": 0.0011936498649101012,
+      "wake_max_xy_ds": 0.02506316021574295,
+      "wake_length_s": 1.0009100000000002,
+      "wake_endpoint_x": 1.99659,
+      "wake_endpoint_y": -0.09317,
+      "Top_Xtr": 0.8185,
+      "Bot_Xtr": 0.0181
+    },
+    {
+      "designation": "6208",
+      "reynolds": 500000,
+      "alpha_deg": -4,
+      "panels": 1600,
+      "wake_token": "128",
+      "run_state": "timeout",
+      "measurement_state": "unconverged",
+      "distribution_warning": false,
+      "CL": null,
+      "CD": null,
+      "elapsed_s": 60.02852540000458,
+      "last_logged_iteration": 102,
+      "last_logged_rms_token": "0.8353E+00",
+      "last_logged_rms": 0.8353,
+      "surface_min_ds": null,
+      "surface_max_ds": null,
+      "terminal_panel_mean_ds": null,
+      "wake_first_ds": null,
+      "wake_min_xy_ds": null,
+      "wake_max_xy_ds": null,
+      "wake_length_s": null,
+      "wake_endpoint_x": null,
+      "wake_endpoint_y": null,
+      "Top_Xtr": null,
+      "Bot_Xtr": null
+    },
+    {
+      "designation": "6208",
+      "reynolds": 500000,
+      "alpha_deg": -4,
+      "panels": 200,
+      "wake_token": "256",
+      "run_state": "nonconverged",
+      "measurement_state": "unconverged",
+      "distribution_warning": false,
+      "CL": null,
+      "CD": null,
+      "elapsed_s": 1.946874299988849,
+      "last_logged_iteration": 200,
+      "last_logged_rms_token": "0.5622E+03",
+      "last_logged_rms": 562.2,
+      "surface_min_ds": null,
+      "surface_max_ds": null,
+      "terminal_panel_mean_ds": null,
+      "wake_first_ds": null,
+      "wake_min_xy_ds": null,
+      "wake_max_xy_ds": null,
+      "wake_length_s": null,
+      "wake_endpoint_x": null,
+      "wake_endpoint_y": null,
+      "Top_Xtr": null,
+      "Bot_Xtr": null
+    },
+    {
+      "designation": "6208",
+      "reynolds": 500000,
+      "alpha_deg": -4,
+      "panels": 400,
+      "wake_token": "256",
+      "run_state": "success",
+      "measurement_state": "valid",
+      "distribution_warning": false,
+      "CL": 0.1439,
+      "CD": 0.04157,
+      "elapsed_s": 1.5185155000071973,
+      "last_logged_iteration": 51,
+      "last_logged_rms_token": "0.8424E-04",
+      "last_logged_rms": 8.424e-05,
+      "surface_min_ds": 0.0007277121683742828,
+      "surface_max_ds": 0.006923534140884998,
+      "terminal_panel_mean_ds": 0.0024522579458030242,
+      "wake_first_ds": 0.0024500000000000632,
+      "wake_min_xy_ds": 0.002455076373557603,
+      "wake_max_xy_ds": 0.00588959251561582,
+      "wake_length_s": 1.0009100000000002,
+      "wake_endpoint_x": 1.9966,
+      "wake_endpoint_y": -0.09307,
+      "Top_Xtr": 0.8175,
+      "Bot_Xtr": 0.0179
+    },
+    {
+      "designation": "6208",
+      "reynolds": 500000,
+      "alpha_deg": -4,
+      "panels": 800,
+      "wake_token": "256",
+      "run_state": "nonconverged",
+      "measurement_state": "unconverged",
+      "distribution_warning": false,
+      "CL": null,
+      "CD": null,
+      "elapsed_s": 27.06611369998427,
+      "last_logged_iteration": 200,
+      "last_logged_rms_token": "0.3600E+04",
+      "last_logged_rms": 3600.0,
+      "surface_min_ds": null,
+      "surface_max_ds": null,
+      "terminal_panel_mean_ds": null,
+      "wake_first_ds": null,
+      "wake_min_xy_ds": null,
+      "wake_max_xy_ds": null,
+      "wake_length_s": null,
+      "wake_endpoint_x": null,
+      "wake_endpoint_y": null,
+      "Top_Xtr": null,
+      "Bot_Xtr": null
+    },
+    {
+      "designation": "6208",
+      "reynolds": 500000,
+      "alpha_deg": -4,
+      "panels": 1600,
+      "wake_token": "256",
+      "run_state": "timeout",
+      "measurement_state": "unconverged",
+      "distribution_warning": false,
+      "CL": null,
+      "CD": null,
+      "elapsed_s": 60.02130729999044,
+      "last_logged_iteration": 79,
+      "last_logged_rms_token": "0.5089E+02",
+      "last_logged_rms": 50.89,
+      "surface_min_ds": null,
+      "surface_max_ds": null,
+      "terminal_panel_mean_ds": null,
+      "wake_first_ds": null,
+      "wake_min_xy_ds": null,
+      "wake_max_xy_ds": null,
+      "wake_length_s": null,
+      "wake_endpoint_x": null,
+      "wake_endpoint_y": null,
+      "Top_Xtr": null,
+      "Bot_Xtr": null
+    },
+    {
+      "designation": "6208",
+      "reynolds": 500000,
+      "alpha_deg": -4,
+      "panels": 1600,
+      "wake_token": "16",
+      "run_state": "timeout",
+      "measurement_state": "unconverged",
+      "distribution_warning": false,
+      "CL": null,
+      "CD": null,
+      "elapsed_s": 60.02257790000294,
+      "last_logged_iteration": 105,
+      "last_logged_rms_token": "0.1013E+01",
+      "last_logged_rms": 1.013,
+      "surface_min_ds": null,
+      "surface_max_ds": null,
+      "terminal_panel_mean_ds": null,
+      "wake_first_ds": null,
+      "wake_min_xy_ds": null,
+      "wake_max_xy_ds": null,
+      "wake_length_s": null,
+      "wake_endpoint_x": null,
+      "wake_endpoint_y": null,
+      "Top_Xtr": null,
+      "Bot_Xtr": null
+    },
+    {
+      "designation": "6208",
+      "reynolds": 500000,
+      "alpha_deg": -4,
+      "panels": 1600,
+      "wake_token": "32",
+      "run_state": "timeout",
+      "measurement_state": "unconverged",
+      "distribution_warning": false,
+      "CL": null,
+      "CD": null,
+      "elapsed_s": 60.01899730000878,
+      "last_logged_iteration": 111,
+      "last_logged_rms_token": "0.6785E+00",
+      "last_logged_rms": 0.6785,
+      "surface_min_ds": null,
+      "surface_max_ds": null,
+      "terminal_panel_mean_ds": null,
+      "wake_first_ds": null,
+      "wake_min_xy_ds": null,
+      "wake_max_xy_ds": null,
+      "wake_length_s": null,
+      "wake_endpoint_x": null,
+      "wake_endpoint_y": null,
+      "Top_Xtr": null,
+      "Bot_Xtr": null
+    },
+    {
+      "designation": "6208",
+      "reynolds": 500000,
+      "alpha_deg": -4,
+      "panels": 1600,
+      "wake_token": "64",
+      "run_state": "timeout",
+      "measurement_state": "unconverged",
+      "distribution_warning": false,
+      "CL": null,
+      "CD": null,
+      "elapsed_s": 60.01854819999426,
+      "last_logged_iteration": 102,
+      "last_logged_rms_token": "0.4280E+03",
+      "last_logged_rms": 428.0,
+      "surface_min_ds": null,
+      "surface_max_ds": null,
+      "terminal_panel_mean_ds": null,
+      "wake_first_ds": null,
+      "wake_min_xy_ds": null,
+      "wake_max_xy_ds": null,
+      "wake_length_s": null,
+      "wake_endpoint_x": null,
+      "wake_endpoint_y": null,
+      "Top_Xtr": null,
+      "Bot_Xtr": null
+    },
+    {
+      "designation": "6208",
+      "reynolds": 500000,
+      "alpha_deg": -4,
+      "panels": 1600,
+      "wake_token": "512",
+      "run_state": "timeout",
+      "measurement_state": "unconverged",
+      "distribution_warning": false,
+      "CL": null,
+      "CD": null,
+      "elapsed_s": 60.029355999984546,
+      "last_logged_iteration": 57,
+      "last_logged_rms_token": "0.4116E+00",
+      "last_logged_rms": 0.4116,
+      "surface_min_ds": null,
+      "surface_max_ds": null,
+      "terminal_panel_mean_ds": null,
+      "wake_first_ds": null,
+      "wake_min_xy_ds": null,
+      "wake_max_xy_ds": null,
+      "wake_length_s": null,
+      "wake_endpoint_x": null,
+      "wake_endpoint_y": null,
+      "Top_Xtr": null,
+      "Bot_Xtr": null
+    }
+  ],
+  "surface_wake_interactions": [
+    {
+      "designation": "0008",
+      "coarse_surface": 200,
+      "fine_surface": 400,
+      "changes_at_WN128": {
+        "CL": 0.0016,
+        "CD": -0.00046
+      },
+      "changes_at_WN256": {
+        "CL": 0.0016,
+        "CD": -0.00044
+      },
+      "difference_of_changes": {
+        "CL": 0.0,
+        "CD": 2e-05
+      },
+      "rounding_radius": {
+        "CL": 0.0002,
+        "CD": 2e-05
+      }
+    },
+    {
+      "designation": "0008",
+      "coarse_surface": 400,
+      "fine_surface": 800,
+      "changes_at_WN128": {
+        "CL": 0.0002,
+        "CD": -3e-05
+      },
+      "changes_at_WN256": {
+        "CL": 0.0001,
+        "CD": -3e-05
+      },
+      "difference_of_changes": {
+        "CL": -0.0001,
+        "CD": 0.0
+      },
+      "rounding_radius": {
+        "CL": 0.0002,
+        "CD": 2e-05
+      }
+    },
+    {
+      "designation": "0008",
+      "coarse_surface": 800,
+      "fine_surface": 1600,
+      "changes_at_WN128": {
+        "CL": 0.0003,
+        "CD": -8e-05
+      },
+      "changes_at_WN256": {
+        "CL": null,
+        "CD": null
+      },
+      "difference_of_changes": {
+        "CL": null,
+        "CD": null
+      },
+      "rounding_radius": {
+        "CL": 0.0002,
+        "CD": 2e-05
+      }
+    },
+    {
+      "designation": "2412",
+      "coarse_surface": 200,
+      "fine_surface": 400,
+      "changes_at_WN128": {
+        "CL": 0.0004,
+        "CD": 1e-05
+      },
+      "changes_at_WN256": {
+        "CL": 0.0004,
+        "CD": 1e-05
+      },
+      "difference_of_changes": {
+        "CL": 0.0,
+        "CD": 0.0
+      },
+      "rounding_radius": {
+        "CL": 0.0002,
+        "CD": 2e-05
+      }
+    },
+    {
+      "designation": "2412",
+      "coarse_surface": 400,
+      "fine_surface": 800,
+      "changes_at_WN128": {
+        "CL": 0.0001,
+        "CD": 1e-05
+      },
+      "changes_at_WN256": {
+        "CL": 0.0001,
+        "CD": 1e-05
+      },
+      "difference_of_changes": {
+        "CL": 0.0,
+        "CD": 0.0
+      },
+      "rounding_radius": {
+        "CL": 0.0002,
+        "CD": 2e-05
+      }
+    },
+    {
+      "designation": "2412",
+      "coarse_surface": 800,
+      "fine_surface": 1600,
+      "changes_at_WN128": {
+        "CL": -0.0001,
+        "CD": 0.0
+      },
+      "changes_at_WN256": {
+        "CL": -0.0001,
+        "CD": 0.0
+      },
+      "difference_of_changes": {
+        "CL": 0.0,
+        "CD": 0.0
+      },
+      "rounding_radius": {
+        "CL": 0.0002,
+        "CD": 2e-05
+      }
+    },
+    {
+      "designation": "6208",
+      "coarse_surface": 200,
+      "fine_surface": 400,
+      "changes_at_WN128": {
+        "CL": null,
+        "CD": null
+      },
+      "changes_at_WN256": {
+        "CL": null,
+        "CD": null
+      },
+      "difference_of_changes": {
+        "CL": null,
+        "CD": null
+      },
+      "rounding_radius": {
+        "CL": 0.0002,
+        "CD": 2e-05
+      }
+    },
+    {
+      "designation": "6208",
+      "coarse_surface": 400,
+      "fine_surface": 800,
+      "changes_at_WN128": {
+        "CL": 0.0001,
+        "CD": 9e-05
+      },
+      "changes_at_WN256": {
+        "CL": null,
+        "CD": null
+      },
+      "difference_of_changes": {
+        "CL": null,
+        "CD": null
+      },
+      "rounding_radius": {
+        "CL": 0.0002,
+        "CD": 2e-05
+      }
+    },
+    {
+      "designation": "6208",
+      "coarse_surface": 800,
+      "fine_surface": 1600,
+      "changes_at_WN128": {
+        "CL": null,
+        "CD": null
+      },
+      "changes_at_WN256": {
+        "CL": null,
+        "CD": null
+      },
+      "difference_of_changes": {
+        "CL": null,
+        "CD": null
+      },
+      "rounding_radius": {
+        "CL": 0.0002,
+        "CD": 2e-05
+      }
+    }
+  ],
+  "numerical_accuracy_gate": "unresolved",
+  "training_gate": "blocked",
+  "numerical_error_bound": null,
+  "rounding_interpretation": "Difference radii cover saved-output rounding only; no numerical error bound."
+}

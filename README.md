@@ -68,4 +68,8 @@ The default pilot remains cold. Direct `run_case(..., continuation=True)` uses e
 
 ## Reproducible source build and independent wake controls
 
-[Build milestone and reproduction](reports/solver-build-001.md): final controlled003 builds are byte-identical, use verified 64-bit real arithmetic and retain bounds checking. Actual capacity is 1600 surface points and 3–512 explicit wake points. All 44 tests pass; the independent build/control audit records 1,358 checks with zero unresolved issues. The official executable and production solver API remain unchanged. Numerical accuracy is still unresolved and training remains blocked. [Continue in a fresh chat](HANDOFF.md).
+[Build milestone and reproduction](reports/solver-build-001.md): final controlled003 builds are byte-identical, use verified 64-bit real arithmetic and retain bounds checking. Actual capacity is 1600 surface points and 3–512 explicit wake points. All 44 tests pass; the independent build/control audit records 1,358 checks with zero unresolved issues. The official executable and production solver API remain unchanged. Numerical accuracy is still unresolved and training remains blocked. [Project handoff](HANDOFF.md).
+
+## Surface and wake resolution sensitivity
+
+[Study, figures and error ledger](reports/resolution-study-001.md):36 fixed attempts retained 22 saved targets and 14 failures. Actual counts/spacing are measured; surface/wake coupling, incomplete families and unexported operative geometry keep numerical accuracy unresolved. No GCI/error-bound or training release is claimed. Research reproduction: `python -m tools.run_resolution_study --output data/raw/resolution-new`. Additive diagnostic correction preserves the original frozen evidence and requires no solver reruns. All 67 tests pass. [Independent audit](reports/resolution-study-audit-001.md). The user will continue this chat until numerical accuracy is demonstrated.
