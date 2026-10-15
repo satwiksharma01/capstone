@@ -1,0 +1,29 @@
+{
+  "milestone": "reproducible solver build and resolution controls",
+  "complete": true,
+  "work_date": "2026-10-15",
+  "executable_sha256": "9204eb821cda1755421a824db69d95d316286272b3112add496ae9bbaf753926",
+  "surface_limit": 1600,
+  "wake_limit": 512,
+  "precision_bits": [
+    64,
+    64
+  ],
+  "bounds_checked": true,
+  "clean_repeat_byte_identical": true,
+  "automated_tests": 44,
+  "independent_checks": 1358,
+  "logical_targets": 42,
+  "actual_main_followup_attempts": 68,
+  "saved_targets": 29,
+  "final_expected_rejections": 12,
+  "excluded_unsupported_command": 1,
+  "production_api_changed": false,
+  "numerical_accuracy_demonstrated": false,
+  "training_gate": "blocked",
+  "report_hashes": {
+    "solver-build-001.md": "8f11d358f3d68b8959931d74f0458cef0cce193f535266ed27adc43ccad38b0b",
+    "solver-build-audit-002.md": "593fee237596df77e9b8613733f715c2024c358b2cc2bdd01af841d934c72d9b",
+    "solver-build-audit-002.json": "372bcdc9a5b9aceaa3f79f5746a2c95520bfae581c064bff3b127b264cb36c32"
+  }
+}
