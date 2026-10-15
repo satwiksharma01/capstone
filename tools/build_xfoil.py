@@ -72,7 +72,10 @@ def headless_backend(root):
     return "\n".join(lines) + "\n", sorted(symbols)
 
 
-def build_solver(toolchain, source_archive, output, precision="double", resolution_controls=False, bounds_check=False):
+def build_solver(toolchain, source_archive, output, precision="double", resolution_controls=False, bounds_check=False,
+                 diagnostics=False):
+    if diagnostics and (precision != "double" or not bounds_check or not resolution_controls):
+        raise ValueError("diagnostics require double precision, bounds checking, and resolution controls.")
     output = Path(output).resolve()
     if output.exists():
         raise FileExistsError(f"Build output must be a fresh directory: {output}")
@@ -116,6 +119,12 @@ def build_solver(toolchain, source_archive, output, precision="double", resoluti
             manifest["patch_driver_sha256"] = sha256(Path(__file__).with_name("patch_resolution.py"))
         else:
             manifest["resolution_patch"] = None
+        if diagnostics:
+            from tools.patch_diagnostics import SCHEMA_VERSION, patch_sources
+            manifest["diagnostics"] = True
+            manifest["diagnostic_schema_version"] = SCHEMA_VERSION
+            manifest["diagnostic_patch"] = patch_sources(root)
+            manifest["diagnostic_patch_driver_sha256"] = sha256(Path(__file__).with_name("patch_diagnostics.py"))
         manifest["source_patched_sha256"] = source_hashes(root)
         manifest["build_driver_sha256"] = sha256(__file__)
         manifest["capacity_declarations"] = [line.strip() for line in (root / "src/XFOIL.INC").read_text().splitlines()
@@ -196,8 +205,10 @@ def main():
     parser.add_argument("--precision", choices=("single", "double"), default="double")
     parser.add_argument("--resolution-controls", action="store_true")
     parser.add_argument("--bounds-check", action="store_true")
+    parser.add_argument("--diagnostics", action="store_true")
     args = parser.parse_args()
-    result = build_solver(args.toolchain, args.source_archive, args.output, args.precision, args.resolution_controls, args.bounds_check)
+    result = build_solver(args.toolchain, args.source_archive, args.output, args.precision, args.resolution_controls,
+                          args.bounds_check, args.diagnostics)
     print(json.dumps({key: result[key] for key in ("state", "precision", "resolution_controls", "executable_sha256")}, indent=2))
 
 
