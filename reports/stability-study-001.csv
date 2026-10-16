@@ -1,0 +1,17 @@
+target_id,designation,reynolds,alpha_deg,panels,wake_nodes,initialization,vacc,target_attempted,target_status,accepted,target_call_accepted,seed_calls,accepted_seed_calls,stop_reason,target_iterations,target_last_rms,target_iteration_budget_completed,target_elapsed_s,procedure_elapsed_s,right_censored,precise_CL,precise_CD,omitted_residual_records
+7e1ae2d22a1de32427b76fd9631ddcbf1b561723c06327f559fd05c45aa29b97,0008,1000000,10,1600,256,cold,0.01,True,nonconverged,False,False,0,0,none,200,37.4,True,94.31733179997536,94.45969780001906,False,,,0
+8f5a033aab8c6314c0dcf82f32bcd2e5a62467c92287b3e38bd17a427eaa4dd8,0008,1000000,10,1600,256,cold,0,True,invalid,False,True,0,0,none,11,2.925e-05,False,64.83672940000542,65.03557780000847,False,,,0
+429d2bac77b3d47b0afd005a7fcbb41c6932b7d5fe4c575294c6b50c98e66129,0008,1000000,10,1600,256,continuation,0.01,False,not_attempted,False,,8,7,seed alpha=7 nonconverged,,,,,133.49913110001944,False,,,0
+aa891774f7055e461f52ce46c7a41e4e5737dd46d71a0189b6a2c848235a9581,0008,1000000,10,1600,256,continuation,0,True,invalid,False,True,10,10,none,6,7.428e-06,False,32.671943599998485,615.0402522000077,False,,,0
+1c21c67b77a7c41754126f0e5bc3a84d8c72d6c3de9a777cb3503bd1fad79de0,6208,500000,-4,800,256,cold,0.01,True,nonconverged,False,False,0,0,none,200,3600.0,True,18.833466500014765,18.95998780001537,False,,,0
+d538f6b99b6712a23da1947fa144771a4ec53cfeffa5c333f61acb32d1b5da54,6208,500000,-4,800,256,cold,0,True,invalid,False,True,0,0,none,86,1.373e-06,False,72.5211444000015,72.68742820000625,False,,,0
+cbc3f48f32ba5a17aab77e29e8ed28f0b958a4e2b6ff19c9408de8f92f1643f5,6208,500000,-4,800,256,continuation,0.01,True,invalid,False,True,4,4,none,44,9.497e-05,False,4.939645600010408,15.863480400003027,False,,,0
+9e6c5770d70bfd37e78de7c7733790428832413d306f8a50e107dc07867429fc,6208,500000,-4,800,256,continuation,0,False,not_attempted,False,,2,1,seed alpha=-1 timeout,,,,,131.47479840001324,True,,,0
+e0a7d51a054f241e9a09756a1bc13eda9f096f13f5c70326f7cc2f2f4c353ec9,6208,500000,-4,1600,128,cold,0.01,True,nonconverged,False,False,0,0,none,200,8.715,True,73.07813909999095,73.30170630000066,False,,,0
+cc4fb348dd3c511db0f535b122b9c366ee5231f42b43293e54538b69c5bacb2d,6208,500000,-4,1600,128,cold,0,True,timeout,False,False,0,0,none,26,0.4369,False,120.04054280000855,120.1199600000109,True,,,0
+cf99f46006894a3abe8d72be9441ec8a3e0cc2d251396f56d1f7d0175b5ee17b,6208,500000,-4,1600,128,continuation,0.01,False,not_attempted,False,,2,1,seed alpha=-1 nonconverged,,,,,90.42023130002781,False,,,0
+3f423895aeaca53d0ae17a54c09d3ed64514db5723335fa02d9d331354c7118a,6208,500000,-4,1600,128,continuation,0,False,not_attempted,False,,2,1,seed alpha=-1 timeout,,,,,179.39445150000392,True,,,0
+676afeee9b8987ff84ac03a8ef854dc9cb30d118b4c9ebf06b606dcba5908d08,2412,1000000,4,1600,512,cold,0.01,True,invalid,False,True,0,0,none,9,3.613e-05,False,25.937799999985145,26.239628599985735,False,,,0
+959ceafe6fa61ff2b879a5fc840547f3ddacf991bed6b8d2bd49a67823893b6d,2412,1000000,4,1600,512,cold,0,True,timeout,False,False,0,0,none,9,0.0001065,False,120.03787509998074,120.14123350000591,True,,,0
+de03005860b363dd67b44e3ddf89d7fa2c467cf9733434678ff28a37862dff9a,2412,1000000,4,1600,512,continuation,0.01,True,invalid,False,True,4,4,none,7,2.952e-05,False,14.56490009999834,93.45045149998623,False,,,0
+2ab6f089b752c08e8d3aa43bcfbadfe909e47d7fee3a40c4cd505a66cb59eb9b,2412,1000000,4,1600,512,continuation,0,False,not_attempted,False,,2,1,seed alpha=1 timeout,,,,,234.1024064999947,True,,,0

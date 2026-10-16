@@ -1,0 +1,475 @@
+{
+  "state": "completed_one_probe",
+  "run": {
+    "state": "completed",
+    "purpose": "one first divide-by-zero source-localization probe only",
+    "source_case": "E:\\my projects\\capstone\\data\\raw\\stability-export-isolation-001\\case_0001",
+    "source_settings_sha256": "34a3de068c412c1e9a9ad8bfbe436f543ff0f4683b4c4a1d3e481832e14a712b",
+    "source_result_sha256": "c27793737745a939ad908c9a39cfe433c93235994455f0fca4f96e13f19c2a8a",
+    "representative": {
+      "designation": "0008",
+      "reynolds": 1000000,
+      "alpha_deg": 10,
+      "panels": 1600,
+      "wake_token": "256",
+      "initialization": "cold",
+      "vacc": 0,
+      "iterations": 200,
+      "stage_timeout_s": 120,
+      "child_environment": {
+        "GFORTRAN_UNBUFFERED_ALL": "y"
+      }
+    },
+    "run_directory": "C:\\Users\\thedh\\.codex\\.chatgpt-projects\\g-p-6accfbdb15d08191a57f2cf0c8d8d151\\artifacts\\stability-fpe-probe-001\\run",
+    "executable": "C:\\Users\\thedh\\.codex\\.chatgpt-projects\\g-p-6accfbdb15d08191a57f2cf0c8d8d151\\artifacts\\stability-fpe-probe-001\\build\\xfoil.exe",
+    "executable_sha256": "61b5e692f32bf7137eeaa0c78e6d2e3865278699a281cd73361be0253e1fb8ba",
+    "build_manifest_sha256": "8a2a4b09d0992b0e0b225e8ef6d481620a7472bd2afc27c031ec99a424f57747",
+    "postbuild_verification_sha256": "75369b0943d4dfbec08798f85849d074ca7aabb7ff6a242edbdc3f72d58c604c",
+    "sent_input_sha256": "801bf4fce9723629e2e1498bc4822dd4fcd09106bffc3b5f10e2a0eb7e183419",
+    "sent_input_bytes": 292,
+    "source_sent_input_sha256": "801bf4fce9723629e2e1498bc4822dd4fcd09106bffc3b5f10e2a0eb7e183419",
+    "geometry_sha256": "5960571d7de8e8d17467eeeabde2913df700f78a34595a4c6c758d265d5a125e",
+    "source_geometry_sha256": "5960571d7de8e8d17467eeeabde2913df700f78a34595a4c6c758d265d5a125e",
+    "child_environment_overrides": {
+      "GFORTRAN_UNBUFFERED_ALL": "y"
+    },
+    "watchdog_seconds": 120,
+    "stdin_delivery": "exact persisted sent.in bytes supplied once through stdin",
+    "solver_launches": 1,
+    "started_at_utc": "2026-10-16T06:49:36.868741+00:00",
+    "process_id": 32280,
+    "return_code": 3,
+    "timed_out": false,
+    "elapsed_seconds": 0.37139569999999367,
+    "completed_at_utc": "2026-10-16T06:49:37.240573+00:00",
+    "stdout_sha256": "3e41978ea560a8d311c3b9eacc6d2a11dd4dcf308f1640d2b2dfc4aeebe9d421",
+    "stderr_sha256": "4e7fd2e6dcdadbfec17ea41c6fc4eed7e9ccaf72ab04fb46045e3e76a583cfc0",
+    "artifacts_sha256": {
+      "airfoil.dat": "5960571d7de8e8d17467eeeabde2913df700f78a34595a4c6c758d265d5a125e",
+      "sent.in": "801bf4fce9723629e2e1498bc4822dd4fcd09106bffc3b5f10e2a0eb7e183419",
+      "stderr.txt": "4e7fd2e6dcdadbfec17ea41c6fc4eed7e9ccaf72ab04fb46045e3e76a583cfc0",
+      "stdout.txt": "3e41978ea560a8d311c3b9eacc6d2a11dd4dcf308f1640d2b2dfc4aeebe9d421"
+    }
+  },
+  "build_launches": {
+    "attempts": 2,
+    "compiler_builds": 1,
+    "initial_launch": "Stopped at source-archive Path.resolve with WinError 5 before output directory creation or compiler execution.",
+    "successful_launch": "Same prepared command with known E: read access; no changed flags or build method."
+  },
+  "build_verification": {
+    "prebuild": {
+      "passed": true,
+      "toolchain_files_verified": 972,
+      "original_A002_manifest_sha256": "1efc083d93f8a6f52b11bff8c4894e0164256eba0cddc2b92c96cd36a1833f57",
+      "original_A002_executable_sha256": "382d156d02b48928e748af2bfccb5b2fbef1839306cf004267f98a12599d4489",
+      "source_archive_sha256": "940bdb5be4d0345a5062cfb430c90d1d9411f4db00ca283a48e5a1de940d08c7",
+      "probe_driver_sha256": "ea357c97a6dde885c2b2ab11c4f5a4bcf6b7cdf14ab613bdebe50ef981fc5092",
+      "only_added_fortran_flags": [
+        "-g",
+        "-ffpe-trap=zero"
+      ]
+    },
+    "postbuild": {
+      "passed": true,
+      "patched_source_files_verified": 125,
+      "build_manifest_sha256": "8a2a4b09d0992b0e0b225e8ef6d481620a7472bd2afc27c031ec99a424f57747",
+      "executable_sha256": "61b5e692f32bf7137eeaa0c78e6d2e3865278699a281cd73361be0253e1fb8ba",
+      "fortran_flags": [
+        "-O2",
+        "-std=legacy",
+        "-ffp-contract=off",
+        "-g",
+        "-ffpe-trap=zero",
+        "-fdefault-real-8",
+        "-fdefault-double-8",
+        "-fcheck=bounds"
+      ],
+      "precision_bits": [
+        64,
+        64
+      ],
+      "source_formulas_and_initialization_unchanged_from_A002": true
+    },
+    "verified_at_utc": "2026-10-16T06:49:21.080931+00:00"
+  },
+  "observed_signal": "SIGFPE: Floating-point exception - erroneous arithmetic operation.",
+  "raw_backtrace": "\nProgram received signal SIGFPE: Floating-point exception - erroneous arithmetic operation.\n\nBacktrace for this error:\n#0  0xc8012543\n#1  0xc8009543\n#2  0xc7fe7241\n#3  0xde4cbdae\n#4  0xdf7454fe\n#5  0xdf6abd24\n#6  0xdf744e3d\n#7  0xc7fce813\n#8  0xc7f895ed\n#9  0xc7f8cf9b\n#10  0xc7f25fbc\n#11  0xc7f2c612\n#12  0xc802c1f9\n#13  0xc7f210d9\n#14  0xc7f21455\n#15  0xde15cd86\n#16  0xdf68caeb\n#17  0xffffffff\n",
+  "phase": "PPAR entry / GETPAN plotting setup, after LOAD and before panel settings or ALFA 10",
+  "target_operating_point_reached": false,
+  "confirmed_runtime_source_location": null,
+  "conditional_source_localization": {
+    "frame": 7,
+    "raw_address": "0xc7fce813",
+    "inferred_preferred_address": "0x00000001400ae813",
+    "function": "getwinsize_",
+    "source_location": "C:\\Users\\thedh\\.codex\\.chatgpt-projects\\g-p-6accfbdb15d08191a57f2cf0c8d8d151\\artifacts\\stability-fpe-probe-001\\build/source/Xfoil699src/plotlib/plt_base.f:681",
+    "status": "inferred relocation, internally cross-checked",
+    "source_relative_path": "plotlib/plt_base.f",
+    "source_line": 681,
+    "source_formula": "XSIZE = float(GX_SIZ) / G_SCALE",
+    "source_sha256": "86e3cb017f26a1afc61ded7a130092abc5f4cf040a459ffa7d5f6cdeead96455",
+    "inferred_instruction_preferred_address": "0x1400ae814",
+    "instruction": "divsd %xmm1,%xmm0",
+    "operand_values_captured": false,
+    "call_chain": "GETWINSIZE <- PLTINI <- PANPLT <- GETPAN <- XFOIL"
+  },
+  "symbolization": {
+    "executable_sha256": "61b5e692f32bf7137eeaa0c78e6d2e3865278699a281cd73361be0253e1fb8ba",
+    "raw_stderr_sha256": "4e7fd2e6dcdadbfec17ea41c6fc4eed7e9ccaf72ab04fb46045e3e76a583cfc0",
+    "raw_address_resolution": "unresolved: raw 32-bit ASLR addresses return ??:0",
+    "preferred_image_base": "0x140000000",
+    "size_of_image": "0xbc27000",
+    "PE_dynamic_base_enabled": true,
+    "PE_high_entropy_VA_enabled": true,
+    "runtime_module_base_observed": false,
+    "relocation_status": "inferred and internally cross-checked; runtime module base was not captured",
+    "relocation_method": "Same 64-KiB-aligned low-32-bit load base from three startup call return addresses; recorded backtrace addresses are one byte before those return PCs.",
+    "inferred_runtime_base_low32": "0xc7f20000",
+    "startup_anchor_checks": [
+      {
+        "call_preferred_address": "0x140001451",
+        "return_preferred_address": "0x140001456",
+        "callee": "__tmainCRTStartup",
+        "frame": 14,
+        "raw_backtrace_address": "0xc7f21455",
+        "inferred_runtime_base_low32": "0xc7f20000"
+      },
+      {
+        "call_preferred_address": "0x1400010d5",
+        "return_preferred_address": "0x1400010da",
+        "callee": "main",
+        "frame": 13,
+        "raw_backtrace_address": "0xc7f210d9",
+        "inferred_runtime_base_low32": "0xc7f20000"
+      },
+      {
+        "call_preferred_address": "0x14010c1f5",
+        "return_preferred_address": "0x14010c1fa",
+        "callee": "MAIN__",
+        "frame": 12,
+        "raw_backtrace_address": "0xc802c1f9",
+        "inferred_runtime_base_low32": "0xc7f20000"
+      }
+    ],
+    "source_call_chain_checks": [
+      {
+        "call_preferred_address": "0x1400695e9",
+        "return_preferred_address": "0x1400695ee",
+        "callee": "getwinsize_",
+        "frame": 8,
+        "caller": "pltini_",
+        "matched_recorded_return_PC_minus_one": true
+      },
+      {
+        "call_preferred_address": "0x14006cf97",
+        "return_preferred_address": "0x14006cf9c",
+        "callee": "pltini_",
+        "frame": 9,
+        "caller": "panplt_",
+        "matched_recorded_return_PC_minus_one": true
+      },
+      {
+        "call_preferred_address": "0x140005fb8",
+        "return_preferred_address": "0x140005fbd",
+        "callee": "panplt_",
+        "frame": 10,
+        "caller": "getpan_",
+        "matched_recorded_return_PC_minus_one": true
+      },
+      {
+        "call_preferred_address": "0x14000c60e",
+        "return_preferred_address": "0x14000c613",
+        "callee": "getpan_",
+        "frame": 11,
+        "caller": "MAIN__",
+        "matched_recorded_return_PC_minus_one": true
+      }
+    ],
+    "inferred_mapped_frames": [
+      {
+        "frame": 0,
+        "raw_address": "0xc8012543",
+        "inferred_preferred_address": "0x00000001400f2543",
+        "function": "??",
+        "source_location": "mbsrtowcs.c:?"
+      },
+      {
+        "frame": 1,
+        "raw_address": "0xc8009543",
+        "inferred_preferred_address": "0x00000001400e9543",
+        "function": "??",
+        "source_location": "mbsrtowcs.c:?"
+      },
+      {
+        "frame": 2,
+        "raw_address": "0xc7fe7241",
+        "inferred_preferred_address": "0x00000001400c7241",
+        "function": "??",
+        "source_location": "crt_handler.c:?"
+      },
+      {
+        "frame": 7,
+        "raw_address": "0xc7fce813",
+        "inferred_preferred_address": "0x00000001400ae813",
+        "function": "getwinsize_",
+        "source_location": "C:\\Users\\thedh\\.codex\\.chatgpt-projects\\g-p-6accfbdb15d08191a57f2cf0c8d8d151\\artifacts\\stability-fpe-probe-001\\build/source/Xfoil699src/plotlib/plt_base.f:681"
+      },
+      {
+        "frame": 8,
+        "raw_address": "0xc7f895ed",
+        "inferred_preferred_address": "0x00000001400695ed",
+        "function": "pltini_",
+        "source_location": "C:\\Users\\thedh\\.codex\\.chatgpt-projects\\g-p-6accfbdb15d08191a57f2cf0c8d8d151\\artifacts\\stability-fpe-probe-001\\build/source/Xfoil699src/src/xplots.f:37"
+      },
+      {
+        "frame": 9,
+        "raw_address": "0xc7f8cf9b",
+        "inferred_preferred_address": "0x000000014006cf9b",
+        "function": "panplt_",
+        "source_location": "C:\\Users\\thedh\\.codex\\.chatgpt-projects\\g-p-6accfbdb15d08191a57f2cf0c8d8d151\\artifacts\\stability-fpe-probe-001\\build/source/Xfoil699src/src/xplots.f:96"
+      },
+      {
+        "frame": 10,
+        "raw_address": "0xc7f25fbc",
+        "inferred_preferred_address": "0x0000000140005fbc",
+        "function": "getpan_",
+        "source_location": "C:\\Users\\thedh\\.codex\\.chatgpt-projects\\g-p-6accfbdb15d08191a57f2cf0c8d8d151\\artifacts\\stability-fpe-probe-001\\build/source/Xfoil699src/src/xfoil.f:2159"
+      },
+      {
+        "frame": 11,
+        "raw_address": "0xc7f2c612",
+        "inferred_preferred_address": "0x000000014000c612",
+        "function": "xfoil",
+        "source_location": "C:\\Users\\thedh\\.codex\\.chatgpt-projects\\g-p-6accfbdb15d08191a57f2cf0c8d8d151\\artifacts\\stability-fpe-probe-001\\build/source/Xfoil699src/src/xfoil.f:292"
+      },
+      {
+        "frame": 12,
+        "raw_address": "0xc802c1f9",
+        "inferred_preferred_address": "0x000000014010c1f9",
+        "function": "main",
+        "source_location": "C:\\Users\\thedh\\.codex\\.chatgpt-projects\\g-p-6accfbdb15d08191a57f2cf0c8d8d151\\artifacts\\stability-fpe-probe-001\\build/source/Xfoil699src/src/xfoil.f:375"
+      },
+      {
+        "frame": 13,
+        "raw_address": "0xc7f210d9",
+        "inferred_preferred_address": "0x00000001400010d9",
+        "function": "??",
+        "source_location": "crtexe.c:?"
+      },
+      {
+        "frame": 14,
+        "raw_address": "0xc7f21455",
+        "inferred_preferred_address": "0x0000000140001455",
+        "function": "??",
+        "source_location": "crtexe.c:?"
+      }
+    ],
+    "inferred_first_trap_frame": 7,
+    "inferred_first_trap_instruction_preferred_address": "0x1400ae814",
+    "inferred_first_trap_instruction": "divsd %xmm1,%xmm0",
+    "symbolizer_tool_sha256": {
+      "addr2line": "fb4322ac08206dcc8ca9cc0f93515479ecf0a7a9fbb41bc73c7f45d59983671e",
+      "nm": "cdde8f139260ec941625110a5c4b4430c20833d04bf578071e5b44c62a1dffdb",
+      "objdump": "646bff0974230b7dd4dcf19267c17c4871069a1398a3404d817eff9a2f471276"
+    },
+    "commands": [
+      {
+        "command": [
+          "E:\\my projects\\capstone\\tools\\xfoil\\build-toolchain\\extract\\w64devkit\\bin\\addr2line.exe",
+          "-a",
+          "-f",
+          "-C",
+          "-e",
+          "C:\\Users\\thedh\\.codex\\.chatgpt-projects\\g-p-6accfbdb15d08191a57f2cf0c8d8d151\\artifacts\\stability-fpe-probe-001\\build\\xfoil.exe",
+          "0xc8012543",
+          "0xc8009543",
+          "0xc7fe7241",
+          "0xde4cbdae",
+          "0xdf7454fe",
+          "0xdf6abd24",
+          "0xdf744e3d",
+          "0xc7fce813",
+          "0xc7f895ed",
+          "0xc7f8cf9b",
+          "0xc7f25fbc",
+          "0xc7f2c612",
+          "0xc802c1f9",
+          "0xc7f210d9",
+          "0xc7f21455",
+          "0xde15cd86",
+          "0xdf68caeb",
+          "0xffffffff"
+        ],
+        "return_code": 0,
+        "output_file": "C:\\Users\\thedh\\.codex\\.chatgpt-projects\\g-p-6accfbdb15d08191a57f2cf0c8d8d151\\artifacts\\stability-fpe-probe-001\\symbolization\\addr2line.raw.txt",
+        "output_sha256": "f830456e2491abb732628bb2693c16d33a9b782c2e568ba9d900ca1ab194838c"
+      },
+      {
+        "command": [
+          "E:\\my projects\\capstone\\tools\\xfoil\\build-toolchain\\extract\\w64devkit\\bin\\nm.exe",
+          "-n",
+          "C:\\Users\\thedh\\.codex\\.chatgpt-projects\\g-p-6accfbdb15d08191a57f2cf0c8d8d151\\artifacts\\stability-fpe-probe-001\\build\\xfoil.exe"
+        ],
+        "return_code": 0,
+        "output_file": "C:\\Users\\thedh\\.codex\\.chatgpt-projects\\g-p-6accfbdb15d08191a57f2cf0c8d8d151\\artifacts\\stability-fpe-probe-001\\symbolization\\symbols.txt",
+        "output_sha256": "ce5923b54e51aa043338eee37927aadea9746ce7cdabaad35d5d392043806e04"
+      },
+      {
+        "command": [
+          "E:\\my projects\\capstone\\tools\\xfoil\\build-toolchain\\extract\\w64devkit\\bin\\objdump.exe",
+          "-p",
+          "C:\\Users\\thedh\\.codex\\.chatgpt-projects\\g-p-6accfbdb15d08191a57f2cf0c8d8d151\\artifacts\\stability-fpe-probe-001\\build\\xfoil.exe"
+        ],
+        "return_code": 0,
+        "output_file": "C:\\Users\\thedh\\.codex\\.chatgpt-projects\\g-p-6accfbdb15d08191a57f2cf0c8d8d151\\artifacts\\stability-fpe-probe-001\\symbolization\\pe-metadata.txt",
+        "output_sha256": "95e2436c7ee8f543d7c96decab43c55ea8ba41db3d49388fe9a003926429f6b5"
+      },
+      {
+        "command": [
+          "E:\\my projects\\capstone\\tools\\xfoil\\build-toolchain\\extract\\w64devkit\\bin\\objdump.exe",
+          "-d",
+          "-l",
+          "--start-address=0x140001440",
+          "--stop-address=0x140001470",
+          "C:\\Users\\thedh\\.codex\\.chatgpt-projects\\g-p-6accfbdb15d08191a57f2cf0c8d8d151\\artifacts\\stability-fpe-probe-001\\build\\xfoil.exe"
+        ],
+        "return_code": 0,
+        "output_file": "C:\\Users\\thedh\\.codex\\.chatgpt-projects\\g-p-6accfbdb15d08191a57f2cf0c8d8d151\\artifacts\\stability-fpe-probe-001\\symbolization\\mainCRTStartup.txt",
+        "output_sha256": "435d904fa91167a4aec6ded9965a24bc6b3e596a8439f03375e4a7883b209f4e"
+      },
+      {
+        "command": [
+          "E:\\my projects\\capstone\\tools\\xfoil\\build-toolchain\\extract\\w64devkit\\bin\\objdump.exe",
+          "-d",
+          "-l",
+          "--start-address=0x140001020",
+          "--stop-address=0x140001440",
+          "C:\\Users\\thedh\\.codex\\.chatgpt-projects\\g-p-6accfbdb15d08191a57f2cf0c8d8d151\\artifacts\\stability-fpe-probe-001\\build\\xfoil.exe"
+        ],
+        "return_code": 0,
+        "output_file": "C:\\Users\\thedh\\.codex\\.chatgpt-projects\\g-p-6accfbdb15d08191a57f2cf0c8d8d151\\artifacts\\stability-fpe-probe-001\\symbolization\\tmainCRTStartup.txt",
+        "output_sha256": "77618a3a03701a11ef3fe5962b2233ee5bdb796c083a34fc07b93ae4a88494cf"
+      },
+      {
+        "command": [
+          "E:\\my projects\\capstone\\tools\\xfoil\\build-toolchain\\extract\\w64devkit\\bin\\objdump.exe",
+          "-d",
+          "-l",
+          "--start-address=0x14010c1c0",
+          "--stop-address=0x14010c200",
+          "C:\\Users\\thedh\\.codex\\.chatgpt-projects\\g-p-6accfbdb15d08191a57f2cf0c8d8d151\\artifacts\\stability-fpe-probe-001\\build\\xfoil.exe"
+        ],
+        "return_code": 0,
+        "output_file": "C:\\Users\\thedh\\.codex\\.chatgpt-projects\\g-p-6accfbdb15d08191a57f2cf0c8d8d151\\artifacts\\stability-fpe-probe-001\\symbolization\\main.txt",
+        "output_sha256": "7f22363b89a60b1d8b167d8ceb847058a6068433016d461547b54c53a9e576ae"
+      },
+      {
+        "command": [
+          "E:\\my projects\\capstone\\tools\\xfoil\\build-toolchain\\extract\\w64devkit\\bin\\addr2line.exe",
+          "-a",
+          "-f",
+          "-C",
+          "-e",
+          "C:\\Users\\thedh\\.codex\\.chatgpt-projects\\g-p-6accfbdb15d08191a57f2cf0c8d8d151\\artifacts\\stability-fpe-probe-001\\build\\xfoil.exe",
+          "0x1400f2543",
+          "0x1400e9543",
+          "0x1400c7241",
+          "0x1400ae813",
+          "0x1400695ed",
+          "0x14006cf9b",
+          "0x140005fbc",
+          "0x14000c612",
+          "0x14010c1f9",
+          "0x1400010d9",
+          "0x140001455"
+        ],
+        "return_code": 0,
+        "output_file": "C:\\Users\\thedh\\.codex\\.chatgpt-projects\\g-p-6accfbdb15d08191a57f2cf0c8d8d151\\artifacts\\stability-fpe-probe-001\\symbolization\\addr2line.inferred-relocation.txt",
+        "output_sha256": "289bb3ee5b1e0f1b89d57869e351a1b9b4ac9b6b98d214c89ad524859c2437af"
+      },
+      {
+        "command": [
+          "E:\\my projects\\capstone\\tools\\xfoil\\build-toolchain\\extract\\w64devkit\\bin\\objdump.exe",
+          "-d",
+          "-l",
+          "--start-address=0x1400ae800",
+          "--stop-address=0x1400ae834",
+          "C:\\Users\\thedh\\.codex\\.chatgpt-projects\\g-p-6accfbdb15d08191a57f2cf0c8d8d151\\artifacts\\stability-fpe-probe-001\\build\\xfoil.exe"
+        ],
+        "return_code": 0,
+        "output_file": "C:\\Users\\thedh\\.codex\\.chatgpt-projects\\g-p-6accfbdb15d08191a57f2cf0c8d8d151\\artifacts\\stability-fpe-probe-001\\symbolization\\first-trap-inferred.txt",
+        "output_sha256": "dba784b7789891db82a4ebc4715aa0f1f8e445ce2dd31cba914f1ab517359abf"
+      },
+      {
+        "command": [
+          "E:\\my projects\\capstone\\tools\\xfoil\\build-toolchain\\extract\\w64devkit\\bin\\objdump.exe",
+          "-d",
+          "-l",
+          "--start-address=0x140069580",
+          "--stop-address=0x1400695fd",
+          "C:\\Users\\thedh\\.codex\\.chatgpt-projects\\g-p-6accfbdb15d08191a57f2cf0c8d8d151\\artifacts\\stability-fpe-probe-001\\build\\xfoil.exe"
+        ],
+        "return_code": 0,
+        "output_file": "C:\\Users\\thedh\\.codex\\.chatgpt-projects\\g-p-6accfbdb15d08191a57f2cf0c8d8d151\\artifacts\\stability-fpe-probe-001\\symbolization\\caller-frame-8.txt",
+        "output_sha256": "ef236348589b29dee31fc28cd9d5c9cc0f9485ccb95cab084f2ce9a5c1a92c03"
+      },
+      {
+        "command": [
+          "E:\\my projects\\capstone\\tools\\xfoil\\build-toolchain\\extract\\w64devkit\\bin\\objdump.exe",
+          "-d",
+          "-l",
+          "--start-address=0x14006ce20",
+          "--stop-address=0x14006cfab",
+          "C:\\Users\\thedh\\.codex\\.chatgpt-projects\\g-p-6accfbdb15d08191a57f2cf0c8d8d151\\artifacts\\stability-fpe-probe-001\\build\\xfoil.exe"
+        ],
+        "return_code": 0,
+        "output_file": "C:\\Users\\thedh\\.codex\\.chatgpt-projects\\g-p-6accfbdb15d08191a57f2cf0c8d8d151\\artifacts\\stability-fpe-probe-001\\symbolization\\caller-frame-9.txt",
+        "output_sha256": "920c4c3abe665495209673799ce7e0ef744744f979bade500d926d704cf944d5"
+      },
+      {
+        "command": [
+          "E:\\my projects\\capstone\\tools\\xfoil\\build-toolchain\\extract\\w64devkit\\bin\\objdump.exe",
+          "-d",
+          "-l",
+          "--start-address=0x140005f30",
+          "--stop-address=0x140005fcc",
+          "C:\\Users\\thedh\\.codex\\.chatgpt-projects\\g-p-6accfbdb15d08191a57f2cf0c8d8d151\\artifacts\\stability-fpe-probe-001\\build\\xfoil.exe"
+        ],
+        "return_code": 0,
+        "output_file": "C:\\Users\\thedh\\.codex\\.chatgpt-projects\\g-p-6accfbdb15d08191a57f2cf0c8d8d151\\artifacts\\stability-fpe-probe-001\\symbolization\\caller-frame-10.txt",
+        "output_sha256": "f0343540e2687d30dee78fc354ea1647806406d691be84088545a07e53898829"
+      },
+      {
+        "command": [
+          "E:\\my projects\\capstone\\tools\\xfoil\\build-toolchain\\extract\\w64devkit\\bin\\objdump.exe",
+          "-d",
+          "-l",
+          "--start-address=0x14000bb30",
+          "--stop-address=0x14000c622",
+          "C:\\Users\\thedh\\.codex\\.chatgpt-projects\\g-p-6accfbdb15d08191a57f2cf0c8d8d151\\artifacts\\stability-fpe-probe-001\\build\\xfoil.exe"
+        ],
+        "return_code": 0,
+        "output_file": "C:\\Users\\thedh\\.codex\\.chatgpt-projects\\g-p-6accfbdb15d08191a57f2cf0c8d8d151\\artifacts\\stability-fpe-probe-001\\symbolization\\caller-frame-11.txt",
+        "output_sha256": "39187b115b6c6a0a68a277a8e702418d27a1baf028fec792645eca2d4989c7a3"
+      }
+    ]
+  },
+  "interpretation": "One first-trap localization under the exact diagnostic build and preserved input. The inferred location is an earlier plotting/setup division. This does not establish the origin of the original end-of-run IEEE_DIVIDE_BY_ZERO flag; later xsolve candidates remain unproven. No source fix, accuracy claim, label creation, or original-study reclassification.",
+  "evidence_sha256": {
+    "preparation.json": "fc2df4e749bdc5fca5b793e960ce84e6064d9970f385850d04b2775318cd8b28",
+    "baseline_manifest.json": "1efc083d93f8a6f52b11bff8c4894e0164256eba0cddc2b92c96cd36a1833f57",
+    "prebuild-verification.json": "b1dad4d69232c09811ce2af8a2099f5b7c97ffe2c5043e2947d69b91e66904ec",
+    "postbuild-verification.json": "75369b0943d4dfbec08798f85849d074ca7aabb7ff6a242edbdc3f72d58c604c",
+    "execution-provenance.json": "faa5abd97429207d0fe3f95f9b15bc69fbea9c40217eb6ef01e318b9078d0e92",
+    "symbolization.json": "9e76caf37e2724c2267c05e4b05ed5353977dc6dfccb2f4542dd05bfcd9a6e55",
+    "build-driver.first-launch.stderr.txt": "6cdc7df8ccbb73fae195567c90ef762e3e26b3e8fb6517f7c75374fd5cefb7b5",
+    "build-driver.stdout.txt": "136e441419006d9c059bff21ef9874b8ebaa642dd592181a5a1080218fb61fea",
+    "build-driver.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "build/compiler.log": "23e087d307e5ce5f239ca06135d7985db916f8f9a72ea264ad81676fe43d83c9",
+    "build/manifest.json": "8a2a4b09d0992b0e0b225e8ef6d481620a7472bd2afc27c031ec99a424f57747",
+    "verify_probe.py": "5572713b5f5bfce111bba43d1b1d2fa3663b68be74a07b6a7a5da79001a7d4df",
+    "run_probe.py": "53427c405e0e02c710672bdd07bfdf5958da725e93ae4291f1cfae69f77ae84d",
+    "symbolize_probe.py": "f30d87bcdfd5dcb7d6831e15406b62447c74d582adc4a5a31797632ce40b6cdc"
+  }
+}

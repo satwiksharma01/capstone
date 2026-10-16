@@ -1,0 +1,134 @@
+{
+  "created_utc": "2026-10-16T08:49:24.133622+00:00",
+  "method": "Read-only independent evidence review; no subprocesses or project imports.",
+  "checks": 1238,
+  "issue_count": 0,
+  "issues": [],
+  "review_driver_sha256": "11b5ae621cbe74b2fad2bde55d342d510181f36c40cbed6c6ac3418b81d027e5",
+  "probe_result_sha256": "9f859c430b521b254610cb6fcfbe3efef99030ed786f9d5aeb53c04953b2d0f1",
+  "source_files_verified": 125,
+  "toolchain_files_verified": 972,
+  "independently_decoded_calls": [
+    {
+      "frame": 14,
+      "callee": "__tmainCRTStartup",
+      "call_preferred": "0x140001451",
+      "return_preferred": "0x140001456",
+      "inferred_base_low32": "0xc7f20000"
+    },
+    {
+      "frame": 13,
+      "callee": "main",
+      "call_preferred": "0x1400010d5",
+      "return_preferred": "0x1400010da",
+      "inferred_base_low32": "0xc7f20000"
+    },
+    {
+      "frame": 12,
+      "callee": "MAIN__",
+      "call_preferred": "0x14010c1f5",
+      "return_preferred": "0x14010c1fa",
+      "inferred_base_low32": "0xc7f20000"
+    },
+    {
+      "frame": 8,
+      "callee": "getwinsize_",
+      "call_preferred": "0x1400695e9",
+      "return_preferred": "0x1400695ee",
+      "inferred_base_low32": "0xc7f20000"
+    },
+    {
+      "frame": 9,
+      "callee": "pltini_",
+      "call_preferred": "0x14006cf97",
+      "return_preferred": "0x14006cf9c",
+      "inferred_base_low32": "0xc7f20000"
+    },
+    {
+      "frame": 10,
+      "callee": "panplt_",
+      "call_preferred": "0x140005fb8",
+      "return_preferred": "0x140005fbd",
+      "inferred_base_low32": "0xc7f20000"
+    },
+    {
+      "frame": 11,
+      "callee": "getpan_",
+      "call_preferred": "0x14000c60e",
+      "return_preferred": "0x14000c613",
+      "inferred_base_low32": "0xc7f20000"
+    }
+  ],
+  "observed": {
+    "signal": "SIGFPE",
+    "return_code": 3,
+    "elapsed_seconds": 0.37139569999999367,
+    "raw_frame_7": "0xc7fce813",
+    "target_outputs_present": false
+  },
+  "inferred": {
+    "runtime_base_low32": "0xc7f20000",
+    "candidate_preferred_PC": "0x1400ae814",
+    "candidate_instruction": "divsd %xmm1,%xmm0",
+    "source": "plotlib/plt_base.f:681",
+    "formula": "XSIZE = float(GX_SIZ) / G_SCALE",
+    "chain": "GETWINSIZE <- PLTINI <- PANPLT <- GETPAN <- XFOIL",
+    "phase": "PPAR entry / GETPAN plotting setup before panel-settings prompt or ALFA"
+  },
+  "limitations": [
+    "Live module base and exception-context PC were not captured; relocation and frame7 +1 correction remain inferred.",
+    "Runtime operand/register values were not captured; no denominator value is claimed as directly measured.",
+    "First trapping zero exception under this rebuild does not establish all original-run exit-flag origins or exclude later nonlinear exceptions.",
+    "No target aerodynamic solve completed; numerical accuracy remains unresolved, training blocked, and all original-study accept/reject decisions unchanged."
+  ],
+  "evidence_sha256": {
+    "baseline_manifest.json": "1efc083d93f8a6f52b11bff8c4894e0164256eba0cddc2b92c96cd36a1833f57",
+    "build-driver.first-launch.stderr.txt": "6cdc7df8ccbb73fae195567c90ef762e3e26b3e8fb6517f7c75374fd5cefb7b5",
+    "build-driver.first-launch.stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "build-driver.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "build-driver.stdout.txt": "136e441419006d9c059bff21ef9874b8ebaa642dd592181a5a1080218fb61fea",
+    "build_xfoil.original.py": "dca93ad3496cdab323f6596c6e99a62547b971b4306b85d0d70f80c3c12e6aa8",
+    "driver.diff": "e0aa554127f396022440c2608220ae339e7027950b75a5e1948ceef4d8ff4689",
+    "execution-provenance.json": "faa5abd97429207d0fe3f95f9b15bc69fbea9c40217eb6ef01e318b9078d0e92",
+    "postbuild-verification.json": "75369b0943d4dfbec08798f85849d074ca7aabb7ff6a242edbdc3f72d58c604c",
+    "prebuild-verification.json": "b1dad4d69232c09811ce2af8a2099f5b7c97ffe2c5043e2947d69b91e66904ec",
+    "preparation.json": "fc2df4e749bdc5fca5b793e960ce84e6064d9970f385850d04b2775318cd8b28",
+    "prepare.py": "c5e2432977959b5722ecf48be7e1aa844c2b15592f391e2035b4a2a99862b66c",
+    "README.md": "59df34857e7b633fc3d8af44da96b9945d59acf2d725a65bbb722675c2265f17",
+    "result.json": "9f859c430b521b254610cb6fcfbe3efef99030ed786f9d5aeb53c04953b2d0f1",
+    "result.md": "cab6fa4e604d9a1e7e2cc507ff96aa3fa93c1f020103e649c6886c5cbd7a6a3d",
+    "run_probe.py": "53427c405e0e02c710672bdd07bfdf5958da725e93ae4291f1cfae69f77ae84d",
+    "symbolization/addr2line.inferred-relocation.txt": "289bb3ee5b1e0f1b89d57869e351a1b9b4ac9b6b98d214c89ad524859c2437af",
+    "symbolization/addr2line.raw.txt": "f830456e2491abb732628bb2693c16d33a9b782c2e568ba9d900ca1ab194838c",
+    "symbolization/caller-frame-10.txt": "f0343540e2687d30dee78fc354ea1647806406d691be84088545a07e53898829",
+    "symbolization/caller-frame-11.txt": "39187b115b6c6a0a68a277a8e702418d27a1baf028fec792645eca2d4989c7a3",
+    "symbolization/caller-frame-8.txt": "ef236348589b29dee31fc28cd9d5c9cc0f9485ccb95cab084f2ce9a5c1a92c03",
+    "symbolization/caller-frame-9.txt": "920c4c3abe665495209673799ce7e0ef744744f979bade500d926d704cf944d5",
+    "symbolization/first-trap-inferred.txt": "dba784b7789891db82a4ebc4715aa0f1f8e445ce2dd31cba914f1ab517359abf",
+    "symbolization/main.txt": "7f22363b89a60b1d8b167d8ceb847058a6068433016d461547b54c53a9e576ae",
+    "symbolization/mainCRTStartup.txt": "435d904fa91167a4aec6ded9965a24bc6b3e596a8439f03375e4a7883b209f4e",
+    "symbolization/pe-metadata.txt": "95e2436c7ee8f543d7c96decab43c55ea8ba41db3d49388fe9a003926429f6b5",
+    "symbolization/symbols.txt": "ce5923b54e51aa043338eee37927aadea9746ce7cdabaad35d5d392043806e04",
+    "symbolization/tmainCRTStartup.txt": "77618a3a03701a11ef3fe5962b2233ee5bdb796c083a34fc07b93ae4a88494cf",
+    "symbolization.json": "9e76caf37e2724c2267c05e4b05ed5353977dc6dfccb2f4542dd05bfcd9a6e55",
+    "symbolize_probe.py": "f30d87bcdfd5dcb7d6831e15406b62447c74d582adc4a5a31797632ce40b6cdc",
+    "verify_probe.py": "5572713b5f5bfce111bba43d1b1d2fa3663b68be74a07b6a7a5da79001a7d4df",
+    "write_result.py": "7b3b594c770b746606e19cc30759ba0cadfbd1f0c9a8fb65a70057af7d31ed77"
+  },
+  "initial_review_check_count": 1236,
+  "initial_review_issue_count": 1,
+  "review_assumption_corrections": [
+    {
+      "superseded_assertion": "Saved compiler-log command sequence matches manifest",
+      "reason": "The compiler log covers commands[:-1]; the final precision executable is run separately and its captured stdout is logged. Expecting all 40 manifest command lines in this log was an invalid review assumption.",
+      "initial_review_sha256": "781acda22a30600fa86620c89eccd8bda00b4616c05f2c33c1b8dfadf37b406b",
+      "initial_review_path": "C:\\Users\\thedh\\.codex\\.chatgpt-projects\\g-p-6accfbdb15d08191a57f2cf0c8d8d151\\artifacts\\stability-audit-001\\probe-review-initial.json",
+      "replacement_checks": [
+        "All 39 compiler/link commands exactly match the manifest prefix",
+        "The separately captured precision output appears at the log end",
+        "Preserved driver intentionally logs the precision execution output instead of its command"
+      ]
+    }
+  ],
+  "log_review_resolution_driver_sha256": "e940949a6036f65180f4ad661ba95d98147d5e0ccc5d670e0b59665e1cd17370"
+}

@@ -1,0 +1,803 @@
+{
+  "protocol_version": 1,
+  "created_utc": "2026-10-16T06:46:45.782330+00:00",
+  "method": "Separate narrow appendix audit; original full factorial audit not rerun; no project imports, solves, compiler runs or tests.",
+  "original_audit_sha256": "4ea58a23df05fa5ab4c23039806f4737a63d28e9d4c0419225de6793dd44cf0a",
+  "appendix_manifest_sha256": "90d90b325a30de5131974fb17718cf305f54b261515e85717452f37ac0f95ea4",
+  "audit_script_sha256": "1906c50a98e4d1aaf701ea8f1b60364d4c7887b0aedfd56bda79ab6b4c5ee1c0",
+  "checks": 16904,
+  "issue_count": 0,
+  "issues": [],
+  "selected_cells": 3,
+  "comparisons": [
+    {
+      "original_directory": "E:\\my projects\\capstone\\data\\raw\\stability-study-001\\case_0002",
+      "new_directory": "E:\\my projects\\capstone\\data\\raw\\stability-export-isolation-001\\case_0001",
+      "original_target_id": "8f5a033aab8c6314c0dcf82f32bcd2e5a62467c92287b3e38bd17a427eaa4dd8",
+      "new_target_id": "9b3bff629131fb21d46fe582538802e0723c274392c1644dd213d0045c980d00",
+      "exact_output_checks": {
+        "polar.txt": true,
+        "step_001.txt": true,
+        "surface.txt": true,
+        "pressure.txt": true
+      },
+      "exit_notes": [
+        " XFOIL   c>  Note: The following floating-point exceptions are signalling: IEEE_DIVIDE_BY_ZERO"
+      ],
+      "accepted": false,
+      "target_state": "invalid",
+      "interpretation": "exit_note_persists_without_dump",
+      "procedure": {
+        "directory": "case_0001",
+        "target_id": "9b3bff629131fb21d46fe582538802e0723c274392c1644dd213d0045c980d00",
+        "designation": "0008",
+        "panels": 1600,
+        "wake_token": "256",
+        "initialization": "cold",
+        "vacc": 0,
+        "effective_vacc": 0.0,
+        "target_state": "invalid",
+        "accepted": false,
+        "target_attempted": true,
+        "setup_state": "valid",
+        "finalization_state": "valid",
+        "return_code": 0,
+        "right_censored": false,
+        "elapsed_s": 67.58443439999246,
+        "saved_target_step": true,
+        "saved_target_step_rejected_as_procedure": true,
+        "observed_finalization_ieee_flags": [
+          "IEEE_DIVIDE_BY_ZERO"
+        ],
+        "ieee_flag_origin": "Unresolved: an exit note does not identify the earlier raising operation.",
+        "total_logged_iterations": 11,
+        "target_elapsed_s": 67.36668669999926,
+        "target_logged_iterations": 11,
+        "high_precision_coefficients": null,
+        "steps": [
+          {
+            "step_id": "step_001",
+            "role": "target",
+            "alpha_deg": 10,
+            "state": "saved",
+            "accepted": true,
+            "right_censored": false,
+            "rejection_reason": null,
+            "last_logged_iteration": 11,
+            "last_logged_rms": 2.925e-05,
+            "last_logged_rms_token": "0.2925E-04",
+            "iteration_budget_completed": false,
+            "elapsed_s": 67.36668669999926,
+            "raw_export_parse_error": null,
+            "raw_current_export_flags": {
+              "ready": true,
+              "viscous": true,
+              "wake": true,
+              "pointers": true,
+              "initialized": true,
+              "raw_converged": true,
+              "converged": true,
+              "flow_available": true
+            },
+            "raw_export_residual": {
+              "rms": 2.92463986469126e-05,
+              "maximum": -0.00037303013064704516,
+              "relaxation": 1.0
+            },
+            "raw_missing_flow_counts": {
+              "SFLOW": 0,
+              "WFLOW": 0
+            },
+            "raw_coefficients_present": true,
+            "measurement": {
+              "wake": {
+                "requested_span": 0.9999999987922505,
+                "measured_span": 0.9999999991858535,
+                "span_residual": 3.9360292802825825e-10,
+                "first_spacing_s": 0.0005784465499223401,
+                "endpoint": {
+                  "s": 3.0200182025226963,
+                  "x": 1.9957525735916468,
+                  "y": 0.08927956248137701,
+                  "x_over_chord": 1.9957525747942666,
+                  "y_over_chord": 0.08927956258920436,
+                  "index": 256
+                }
+              },
+              "transition_windows": {
+                "upper": {
+                  "transition_x_over_chord": 0.008872244170327673,
+                  "transition_ibl": 244,
+                  "trailing_edge_ibl": 960,
+                  "range": [
+                    0.008872244170327673,
+                    0.03887224417032767
+                  ],
+                  "nodes": 100,
+                  "adjacent_pair_count": 99,
+                  "max_velocity_step": 0.03582057612416767,
+                  "velocity_step_indices": [
+                    717,
+                    716
+                  ],
+                  "max_hk_drop": 1.6292743304340007,
+                  "hk_drop_indices": [
+                    717,
+                    716
+                  ]
+                },
+                "lower": {
+                  "transition_x_over_chord": 1.0,
+                  "transition_ibl": 642,
+                  "trailing_edge_ibl": 642,
+                  "range": [
+                    1.0,
+                    1.03
+                  ],
+                  "nodes": 1,
+                  "adjacent_pair_count": 0,
+                  "max_velocity_step": null,
+                  "velocity_step_indices": null,
+                  "max_hk_drop": null,
+                  "hk_drop_indices": null
+                }
+              },
+              "cp_identity_check": true,
+              "surface_flow_count": 1600,
+              "missing_surface_flow_count": 0,
+              "wake_flow_count": 256,
+              "missing_wake_flow_count": 0,
+              "max_cp_identity_residual": 0.0,
+              "theta_nonpositive_count": 0,
+              "flags": {
+                "ready": true,
+                "viscous": true,
+                "wake": true,
+                "pointers": true,
+                "initialized": true,
+                "raw_converged": true,
+                "converged": true,
+                "flow_available": true
+              },
+              "counts": [
+                1600,
+                256,
+                256
+              ],
+              "geometry": {
+                "xle": 1.2077494669079956e-09,
+                "yle": 1.0842021724855044e-19,
+                "xte": 1.0,
+                "yte": 0.0,
+                "chord": 0.9999999987922505,
+                "wake_length": 1.0,
+                "target_span": 0.9999999987922505
+              },
+              "residual": {
+                "rms": 2.92463986469126e-05,
+                "maximum": -0.00037303013064704516,
+                "relaxation": 1.0
+              },
+              "metadata_print_rounding_radii": {
+                "GEOMETRY": [
+                  "5E-26",
+                  "5E-36",
+                  "5E-17",
+                  "5E-17",
+                  "5E-18",
+                  "5E-17",
+                  "5E-18"
+                ],
+                "REQUESTED": [
+                  "5E-11",
+                  "5E-17",
+                  "5E-17",
+                  "5E-17",
+                  "5E-17",
+                  "5E-17"
+                ],
+                "SOLVED": [
+                  "5E-16",
+                  "5E-11",
+                  "5E-17",
+                  "5E-17",
+                  "5E-18"
+                ],
+                "RESIDUAL": [
+                  "5E-22",
+                  "5E-21",
+                  "5E-17"
+                ],
+                "COEFFICIENTS": [
+                  "5E-17",
+                  "5E-19",
+                  "5E-19",
+                  "5E-20",
+                  "5E-20",
+                  "5E-17"
+                ]
+              },
+              "array_max_print_rounding_radii": {
+                "PANEL": [
+                  "5E-17",
+                  "5E-17",
+                  "5E-19",
+                  "5E-17",
+                  "5E-19"
+                ],
+                "WAKE": [
+                  "5E-17",
+                  "5E-17",
+                  "5E-19",
+                  "5E-17",
+                  "5E-19"
+                ],
+                "SFLOW": [
+                  "5E-17",
+                  "5E-19",
+                  "5E-19",
+                  "5E-19",
+                  "5E-17"
+                ],
+                "WFLOW": [
+                  "5E-17",
+                  "5E-19",
+                  "5E-19"
+                ]
+              }
+            },
+            "high_precision_coefficients": {
+              "CL": 1.049200003159315,
+              "CD": 0.019869532867108148,
+              "CDp": 0.014793407916857772,
+              "CM": 0.008215761397160374,
+              "top_xtr": 0.008872244170327673,
+              "bot_xtr": 1.0
+            }
+          }
+        ],
+        "geometry_sha256": "5960571d7de8e8d17467eeeabde2913df700f78a34595a4c6c758d265d5a125e",
+        "surface_sha256": "dbda7859dfdcf53a268723ef1b0ce19651ab675b3f57b157a7ce442f4c67d51d",
+        "operative_geometry": {
+          "xle": 1.2077494669079956e-09,
+          "yle": 1.0842021724855044e-19,
+          "xte": 1.0,
+          "yte": 0.0,
+          "chord": 0.9999999987922505,
+          "wake_length": 1.0,
+          "target_span": 0.9999999987922505
+        },
+        "operative_panels_sha256": "8067de97237c26fed604233a9dab967e591b55ec0a05a6c709403e444a721b46"
+      }
+    },
+    {
+      "original_directory": "E:\\my projects\\capstone\\data\\raw\\stability-study-001\\case_0006",
+      "new_directory": "E:\\my projects\\capstone\\data\\raw\\stability-export-isolation-001\\case_0002",
+      "original_target_id": "d538f6b99b6712a23da1947fa144771a4ec53cfeffa5c333f61acb32d1b5da54",
+      "new_target_id": "35c0067e4f191f1398b496d4c2bf7f150457b4b6b0b4791a567e9f28f1c51657",
+      "exact_output_checks": {
+        "polar.txt": true,
+        "step_001.txt": true,
+        "surface.txt": true,
+        "pressure.txt": true
+      },
+      "exit_notes": [
+        " XFOIL   c>  Note: The following floating-point exceptions are signalling: IEEE_DIVIDE_BY_ZERO"
+      ],
+      "accepted": false,
+      "target_state": "invalid",
+      "interpretation": "exit_note_persists_without_dump",
+      "procedure": {
+        "directory": "case_0002",
+        "target_id": "35c0067e4f191f1398b496d4c2bf7f150457b4b6b0b4791a567e9f28f1c51657",
+        "designation": "6208",
+        "panels": 800,
+        "wake_token": "256",
+        "initialization": "cold",
+        "vacc": 0,
+        "effective_vacc": 0.0,
+        "target_state": "invalid",
+        "accepted": false,
+        "target_attempted": true,
+        "setup_state": "valid",
+        "finalization_state": "valid",
+        "return_code": 0,
+        "right_censored": false,
+        "elapsed_s": 71.31419500001357,
+        "saved_target_step": true,
+        "saved_target_step_rejected_as_procedure": true,
+        "observed_finalization_ieee_flags": [
+          "IEEE_DIVIDE_BY_ZERO"
+        ],
+        "ieee_flag_origin": "Unresolved: an exit note does not identify the earlier raising operation.",
+        "total_logged_iterations": 86,
+        "target_elapsed_s": 71.14041679998627,
+        "target_logged_iterations": 86,
+        "high_precision_coefficients": null,
+        "steps": [
+          {
+            "step_id": "step_001",
+            "role": "target",
+            "alpha_deg": -4,
+            "state": "saved",
+            "accepted": true,
+            "right_censored": false,
+            "rejection_reason": null,
+            "last_logged_iteration": 86,
+            "last_logged_rms": 1.373e-06,
+            "last_logged_rms_token": "0.1373E-05",
+            "iteration_budget_completed": false,
+            "elapsed_s": 71.14041679998627,
+            "raw_export_parse_error": null,
+            "raw_current_export_flags": {
+              "ready": true,
+              "viscous": true,
+              "wake": true,
+              "pointers": true,
+              "initialized": true,
+              "raw_converged": true,
+              "converged": true,
+              "flow_available": true
+            },
+            "raw_export_residual": {
+              "rms": 1.3725836913893184e-06,
+              "maximum": -4.547087095538659e-05,
+              "relaxation": 1.0
+            },
+            "raw_missing_flow_counts": {
+              "SFLOW": 0,
+              "WFLOW": 0
+            },
+            "raw_coefficients_present": true,
+            "measurement": {
+              "wake": {
+                "requested_span": 1.0009107852879986,
+                "measured_span": 1.000910785288692,
+                "span_residual": 6.934453011808728e-13,
+                "first_spacing_s": 0.001192612691578887,
+                "endpoint": {
+                  "s": 3.048406147378482,
+                  "x": 1.9965978116132261,
+                  "y": -0.09308013462833155,
+                  "x_over_chord": 1.99601138242253,
+                  "y_over_chord": -0.08949830695022923,
+                  "index": 256
+                }
+              },
+              "transition_windows": {
+                "upper": {
+                  "transition_x_over_chord": 0.8183820870187699,
+                  "transition_ibl": 336,
+                  "trailing_edge_ibl": 394,
+                  "range": [
+                    0.8183820870187699,
+                    0.8483820870187699
+                  ],
+                  "nodes": 9,
+                  "adjacent_pair_count": 8,
+                  "max_velocity_step": 0.0037775687482888287,
+                  "velocity_step_indices": [
+                    54,
+                    53
+                  ],
+                  "max_hk_drop": 0.09824646025075845,
+                  "hk_drop_indices": [
+                    55,
+                    54
+                  ]
+                },
+                "lower": {
+                  "transition_x_over_chord": 0.01807055949458081,
+                  "transition_ibl": 89,
+                  "trailing_edge_ibl": 408,
+                  "range": [
+                    0.01807055949458081,
+                    0.048070559494580806
+                  ],
+                  "nodes": 31,
+                  "adjacent_pair_count": 30,
+                  "max_velocity_step": 0.010118089278970066,
+                  "velocity_step_indices": [
+                    481,
+                    482
+                  ],
+                  "max_hk_drop": 33.858486562793715,
+                  "hk_drop_indices": [
+                    481,
+                    482
+                  ]
+                }
+              },
+              "cp_identity_check": true,
+              "surface_flow_count": 800,
+              "missing_surface_flow_count": 0,
+              "wake_flow_count": 256,
+              "missing_wake_flow_count": 0,
+              "max_cp_identity_residual": 0.0,
+              "theta_nonpositive_count": 0,
+              "flags": {
+                "ready": true,
+                "viscous": true,
+                "wake": true,
+                "pointers": true,
+                "initialized": true,
+                "raw_converged": true,
+                "converged": true,
+                "flow_available": true
+              },
+              "counts": [
+                800,
+                256,
+                256
+              ],
+              "geometry": {
+                "xle": -0.0009046136787984693,
+                "yle": 0.0035148858207733583,
+                "xte": 1.0,
+                "yte": 0.0,
+                "chord": 1.0009107852879986,
+                "wake_length": 1.0,
+                "target_span": 1.0009107852879986
+              },
+              "residual": {
+                "rms": 1.3725836913893184e-06,
+                "maximum": -4.547087095538659e-05,
+                "relaxation": 1.0
+              },
+              "metadata_print_rounding_radii": {
+                "GEOMETRY": [
+                  "5E-21",
+                  "5E-20",
+                  "5E-17",
+                  "5E-17",
+                  "5E-17",
+                  "5E-17",
+                  "5E-17"
+                ],
+                "REQUESTED": [
+                  "5E-12",
+                  "5E-17",
+                  "5E-17",
+                  "5E-17",
+                  "5E-17",
+                  "5E-17"
+                ],
+                "SOLVED": [
+                  "5E-17",
+                  "5E-12",
+                  "5E-17",
+                  "5E-17",
+                  "5E-18"
+                ],
+                "RESIDUAL": [
+                  "5E-23",
+                  "5E-22",
+                  "5E-17"
+                ],
+                "COEFFICIENTS": [
+                  "5E-18",
+                  "5E-19",
+                  "5E-19",
+                  "5E-19",
+                  "5E-18",
+                  "5E-19"
+                ]
+              },
+              "array_max_print_rounding_radii": {
+                "PANEL": [
+                  "5E-17",
+                  "5E-17",
+                  "5E-19",
+                  "5E-17",
+                  "5E-19"
+                ],
+                "WAKE": [
+                  "5E-17",
+                  "5E-17",
+                  "5E-19",
+                  "5E-17",
+                  "5E-19"
+                ],
+                "SFLOW": [
+                  "5E-17",
+                  "5E-19",
+                  "5E-19",
+                  "5E-19",
+                  "5E-17"
+                ],
+                "WFLOW": [
+                  "5E-18",
+                  "5E-19",
+                  "5E-19"
+                ]
+              }
+            },
+            "high_precision_coefficients": {
+              "CL": 0.1441206712976755,
+              "CD": 0.041538350161332026,
+              "CDp": 0.03863657761232851,
+              "CM": -0.09433840196020199,
+              "top_xtr": 0.8183820870187699,
+              "bot_xtr": 0.01807055949458081
+            }
+          }
+        ],
+        "geometry_sha256": "922ede2d2e40fd679d7cea3d84e50f661e35b04cb8159d5028711617a84e41c1",
+        "surface_sha256": "3300ffc8ef53eceff0d320ef61b989f0d9e89ee2e6ef42a4f43f9f7f8811152d",
+        "operative_geometry": {
+          "xle": -0.0009046136787984693,
+          "yle": 0.0035148858207733583,
+          "xte": 1.0,
+          "yte": 0.0,
+          "chord": 1.0009107852879986,
+          "wake_length": 1.0,
+          "target_span": 1.0009107852879986
+        },
+        "operative_panels_sha256": "5dd76ae10fbe7e8516d3894433350dc0f92b36a3d3a940028d7f99d9b7e5a3df"
+      }
+    },
+    {
+      "original_directory": "E:\\my projects\\capstone\\data\\raw\\stability-study-001\\case_0013",
+      "new_directory": "E:\\my projects\\capstone\\data\\raw\\stability-export-isolation-001\\case_0003",
+      "original_target_id": "676afeee9b8987ff84ac03a8ef854dc9cb30d118b4c9ebf06b606dcba5908d08",
+      "new_target_id": "2333eeac882a2be57d0c8fb20df842a8ec83cb387a6c91d07371b9ba657853ba",
+      "exact_output_checks": {
+        "polar.txt": true,
+        "step_001.txt": true,
+        "surface.txt": true,
+        "pressure.txt": true
+      },
+      "exit_notes": [
+        " XFOIL   c>  Note: The following floating-point exceptions are signalling: IEEE_DIVIDE_BY_ZERO"
+      ],
+      "accepted": false,
+      "target_state": "invalid",
+      "interpretation": "exit_note_persists_without_dump",
+      "procedure": {
+        "directory": "case_0003",
+        "target_id": "2333eeac882a2be57d0c8fb20df842a8ec83cb387a6c91d07371b9ba657853ba",
+        "designation": "2412",
+        "panels": 1600,
+        "wake_token": "512",
+        "initialization": "cold",
+        "vacc": 0.01,
+        "effective_vacc": 0.01,
+        "target_state": "invalid",
+        "accepted": false,
+        "target_attempted": true,
+        "setup_state": "valid",
+        "finalization_state": "valid",
+        "return_code": 0,
+        "right_censored": false,
+        "elapsed_s": 19.278911800007336,
+        "saved_target_step": true,
+        "saved_target_step_rejected_as_procedure": true,
+        "observed_finalization_ieee_flags": [
+          "IEEE_DIVIDE_BY_ZERO"
+        ],
+        "ieee_flag_origin": "Unresolved: an exit note does not identify the earlier raising operation.",
+        "total_logged_iterations": 9,
+        "target_elapsed_s": 19.07622899999842,
+        "target_logged_iterations": 9,
+        "high_precision_coefficients": null,
+        "steps": [
+          {
+            "step_id": "step_001",
+            "role": "target",
+            "alpha_deg": 4,
+            "state": "saved",
+            "accepted": true,
+            "right_censored": false,
+            "rejection_reason": null,
+            "last_logged_iteration": 9,
+            "last_logged_rms": 3.613e-05,
+            "last_logged_rms_token": "0.3613E-04",
+            "iteration_budget_completed": false,
+            "elapsed_s": 19.07622899999842,
+            "raw_export_parse_error": null,
+            "raw_current_export_flags": {
+              "ready": true,
+              "viscous": true,
+              "wake": true,
+              "pointers": true,
+              "initialized": true,
+              "raw_converged": true,
+              "converged": true,
+              "flow_available": true
+            },
+            "raw_export_residual": {
+              "rms": 3.613271893958543e-05,
+              "maximum": 0.000248050332427168,
+              "relaxation": 1.0
+            },
+            "raw_missing_flow_counts": {
+              "SFLOW": 0,
+              "WFLOW": 0
+            },
+            "raw_coefficients_present": true,
+            "measurement": {
+              "wake": {
+                "requested_span": 1.0000787214253615,
+                "measured_span": 1.0000787214254525,
+                "span_residual": 9.103828801926284e-14,
+                "first_spacing_s": 0.0006701398564490368,
+                "endpoint": {
+                  "s": 3.041480167018446,
+                  "x": 1.9999039128142342,
+                  "y": 0.01073243070906781,
+                  "x_over_chord": 1.9998069633001991,
+                  "y_over_chord": 0.01231437873464072,
+                  "index": 512
+                }
+              },
+              "transition_windows": {
+                "upper": {
+                  "transition_x_over_chord": 0.3868603777626626,
+                  "transition_ibl": 533,
+                  "trailing_edge_ibl": 878,
+                  "range": [
+                    0.3868603777626626,
+                    0.4168603777626626
+                  ],
+                  "nodes": 17,
+                  "adjacent_pair_count": 16,
+                  "max_velocity_step": 0.0036030133971796108,
+                  "velocity_step_indices": [
+                    341,
+                    340
+                  ],
+                  "max_hk_drop": 0.08881884215952596,
+                  "hk_drop_indices": [
+                    341,
+                    340
+                  ]
+                },
+                "lower": {
+                  "transition_x_over_chord": 0.9999181828124533,
+                  "transition_ibl": 724,
+                  "trailing_edge_ibl": 724,
+                  "range": [
+                    0.9999181828124533,
+                    1.0299181828124533
+                  ],
+                  "nodes": 1,
+                  "adjacent_pair_count": 0,
+                  "max_velocity_step": null,
+                  "velocity_step_indices": null,
+                  "max_hk_drop": null,
+                  "hk_drop_indices": null
+                }
+              },
+              "cp_identity_check": true,
+              "surface_flow_count": 1600,
+              "missing_surface_flow_count": 0,
+              "wake_flow_count": 512,
+              "missing_wake_flow_count": 0,
+              "max_cp_identity_residual": 0.0,
+              "theta_nonpositive_count": 0,
+              "flags": {
+                "ready": true,
+                "viscous": true,
+                "wake": true,
+                "pointers": true,
+                "initialized": true,
+                "raw_converged": true,
+                "converged": true,
+                "flow_available": true
+              },
+              "counts": [
+                1600,
+                512,
+                512
+              ],
+              "geometry": {
+                "xle": -7.746825005012095e-05,
+                "yle": 0.0015832076161172539,
+                "xte": 1.0,
+                "yte": 0.0,
+                "chord": 1.0000787214253615,
+                "wake_length": 1.0,
+                "target_span": 1.0000787214253615
+              },
+              "residual": {
+                "rms": 3.613271893958543e-05,
+                "maximum": 0.000248050332427168,
+                "relaxation": 1.0
+              },
+              "metadata_print_rounding_radii": {
+                "GEOMETRY": [
+                  "5E-22",
+                  "5E-20",
+                  "5E-17",
+                  "5E-17",
+                  "5E-17",
+                  "5E-17",
+                  "5E-17"
+                ],
+                "REQUESTED": [
+                  "5E-11",
+                  "5E-17",
+                  "5E-17",
+                  "5E-17",
+                  "5E-17",
+                  "5E-17"
+                ],
+                "SOLVED": [
+                  "5E-17",
+                  "5E-11",
+                  "5E-17",
+                  "5E-17",
+                  "5E-18"
+                ],
+                "RESIDUAL": [
+                  "5E-22",
+                  "5E-21",
+                  "5E-17"
+                ],
+                "COEFFICIENTS": [
+                  "5E-18",
+                  "5E-20",
+                  "5E-20",
+                  "5E-19",
+                  "5E-18",
+                  "5E-18"
+                ]
+              },
+              "array_max_print_rounding_radii": {
+                "PANEL": [
+                  "5E-17",
+                  "5E-17",
+                  "5E-19",
+                  "5E-17",
+                  "5E-19"
+                ],
+                "WAKE": [
+                  "5E-17",
+                  "5E-17",
+                  "5E-19",
+                  "5E-17",
+                  "5E-19"
+                ],
+                "SFLOW": [
+                  "5E-17",
+                  "5E-20",
+                  "5E-20",
+                  "5E-19",
+                  "5E-17"
+                ],
+                "WFLOW": [
+                  "5E-18",
+                  "5E-19",
+                  "5E-20"
+                ]
+              }
+            },
+            "high_precision_coefficients": {
+              "CL": 0.7171053791884571,
+              "CD": 0.007028612194049729,
+              "CDp": 0.0023565732218638552,
+              "CM": -0.0567115445690847,
+              "top_xtr": 0.3868603777626626,
+              "bot_xtr": 0.9999181828124533
+            }
+          }
+        ],
+        "geometry_sha256": "0745ca75e13d743922fc342e9017924eb5fce46b98878cec77acd81f2836783e",
+        "surface_sha256": "a28dcfeb66a33948560f9d7d1f774616a68a4917dec2df5785cb06833053c56b",
+        "operative_geometry": {
+          "xle": -7.746825005012095e-05,
+          "yle": 0.0015832076161172539,
+          "xte": 1.0,
+          "yte": 0.0,
+          "chord": 1.0000787214253615,
+          "wake_length": 1.0,
+          "target_span": 1.0000787214253615
+        },
+        "operative_panels_sha256": "8b661503b2153ee205ee579bc247d69884b34cad4e9a290da86f79037ca211ce"
+      }
+    }
+  ],
+  "numerical_error_bound": null,
+  "numerical_accuracy_gate": "unresolved",
+  "training_gate": "blocked"
+}

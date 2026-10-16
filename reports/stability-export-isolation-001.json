@@ -1,0 +1,150 @@
+{
+  "study": "stability-export-isolation-001",
+  "date": "2026-10-16",
+  "raw_directory": "E:\\my projects\\capstone\\data\\raw\\stability-export-isolation-001",
+  "original_raw_directory": "E:\\my projects\\capstone\\data\\raw\\stability-study-001",
+  "selected_cells": 3,
+  "association_states": {
+    "exit_note_persists_without_dump": 3
+  },
+  "selection_rule": "Cold cells only, all steps saved/current, clean finalization and return0; only fatal match is exit IEEE note. Omit DUMP only.",
+  "scope": "Representative eligible cold cells only; untested warm-cell exception origins remain unresolved.",
+  "summary": {
+    "selected_cells": 3,
+    "comparisons": [
+      {
+        "original_directory": "E:\\my projects\\capstone\\data\\raw\\stability-study-001\\case_0002",
+        "new_directory": "E:\\my projects\\capstone\\data\\raw\\stability-export-isolation-001\\case_0001",
+        "original_target_id": "8f5a033aab8c6314c0dcf82f32bcd2e5a62467c92287b3e38bd17a427eaa4dd8",
+        "new_target_id": "9b3bff629131fb21d46fe582538802e0723c274392c1644dd213d0045c980d00",
+        "target_state": "invalid",
+        "accepted": false,
+        "exact_output_checks": {
+          "polar.txt": true,
+          "step_001.txt": true,
+          "surface.txt": true,
+          "pressure.txt": true
+        },
+        "exit_notes": [
+          " XFOIL   c>  Note: The following floating-point exceptions are signalling: IEEE_DIVIDE_BY_ZERO"
+        ],
+        "interpretation": "exit_note_persists_without_dump"
+      },
+      {
+        "original_directory": "E:\\my projects\\capstone\\data\\raw\\stability-study-001\\case_0006",
+        "new_directory": "E:\\my projects\\capstone\\data\\raw\\stability-export-isolation-001\\case_0002",
+        "original_target_id": "d538f6b99b6712a23da1947fa144771a4ec53cfeffa5c333f61acb32d1b5da54",
+        "new_target_id": "35c0067e4f191f1398b496d4c2bf7f150457b4b6b0b4791a567e9f28f1c51657",
+        "target_state": "invalid",
+        "accepted": false,
+        "exact_output_checks": {
+          "polar.txt": true,
+          "step_001.txt": true,
+          "surface.txt": true,
+          "pressure.txt": true
+        },
+        "exit_notes": [
+          " XFOIL   c>  Note: The following floating-point exceptions are signalling: IEEE_DIVIDE_BY_ZERO"
+        ],
+        "interpretation": "exit_note_persists_without_dump"
+      },
+      {
+        "original_directory": "E:\\my projects\\capstone\\data\\raw\\stability-study-001\\case_0013",
+        "new_directory": "E:\\my projects\\capstone\\data\\raw\\stability-export-isolation-001\\case_0003",
+        "original_target_id": "676afeee9b8987ff84ac03a8ef854dc9cb30d118b4c9ebf06b606dcba5908d08",
+        "new_target_id": "2333eeac882a2be57d0c8fb20df842a8ec83cb387a6c91d07371b9ba657853ba",
+        "target_state": "invalid",
+        "accepted": false,
+        "exact_output_checks": {
+          "polar.txt": true,
+          "step_001.txt": true,
+          "surface.txt": true,
+          "pressure.txt": true
+        },
+        "exit_notes": [
+          " XFOIL   c>  Note: The following floating-point exceptions are signalling: IEEE_DIVIDE_BY_ZERO"
+        ],
+        "interpretation": "exit_note_persists_without_dump"
+      }
+    ],
+    "interpretation": "No original-study reclassification or pooled success count. Warning association does not identify the raising instruction.",
+    "numerical_error_bound": null,
+    "numerical_accuracy_gate": "unresolved",
+    "training_gate": "blocked"
+  },
+  "manifest": {
+    "build": {
+      "path": "E:\\my projects\\capstone\\tools\\xfoil\\source-builds\\diagnostic-dp-a-002\\xfoil.exe",
+      "sha256": "382d156d02b48928e748af2bfccb5b2fbef1839306cf004267f98a12599d4489",
+      "build_manifest_sha256": "1efc083d93f8a6f52b11bff8c4894e0164256eba0cddc2b92c96cd36a1833f57"
+    },
+    "original_attempts_sha256": "084f3926c4ebbb6a6f129e60623cada146f633ac1915936e0afd045d5cd1a554",
+    "plan_sha256": "263ce2309e7de5d88c85725ce2d8415c40d07c0f34b11dc5f62dfb5b4034b450",
+    "driver_sha256": "4aead49ba5102bca27cdf8df90aa969cb4c4ca71ccb5af263435d6fde2621723",
+    "source_sha256": {
+      "capstone/__init__.py": "76ae7e08710f87309fa09834e0ac252eb8b637a27a119bcea49c5ecec0de9608",
+      "capstone/__main__.py": "e8702b9c0e68ec89807e9705677c580394b389e9efe79934a64fcf04afe63a2a",
+      "capstone/diagnostics.py": "8939efe0c419b10741053edd7259933d4b32cdc44cb87ae3c190c3e8c6ce158f",
+      "capstone/flow.py": "395490b8f7352700b402a49b2dd37a8981c6f7133045436b0d994028cd61f424",
+      "capstone/geometry.py": "1b7fea8f01ef6a93d31c26976944472c295c820cec9819147d46d17568b873f1",
+      "capstone/panelstudy.py": "82a34b9344b8d4c0f9fdde87a9f9854217dca1e6eb1f7e905d9d63e03176fe15",
+      "capstone/pilot.py": "0f88e9891cd2fe81276260282b38e3b4572846f1df9ce721bc7a37995a83b625",
+      "capstone/solver.py": "6012adeb9c12354a45708253d1464953d354b774d88dbc8b131c53a1d8c73586",
+      "capstone/study.py": "fb0e71f369ed3267efe011e630376610b06e11485543b44812da2785a926c615",
+      "tools/build_xfoil.py": "dca93ad3496cdab323f6596c6e99a62547b971b4306b85d0d70f80c3c12e6aa8",
+      "tools/diagnostic_exports.py": "fdf8b6db39226465290e46d0593daca51aeef3625901fc5bcdadfe1360cf7441",
+      "tools/generate_geometry_reference.py": "c18cc3b05a0d1b5f27acf7328fda2c783c9504100db9eb118bb4532b4b1ab79f",
+      "tools/patch_diagnostics.py": "e556b33b5656f03da8c54748bcc0ef7051ec1e48464458d6dc40a0fe497f90ce",
+      "tools/patch_resolution.py": "61f790805144ae2e8ab19b747cede4e004a245861184aad26e47d4b20e1b65ff",
+      "tools/resolution_metrics.py": "aafb08e98f77ae25bdbd876002413fd4c48f7f6de61277721881a8b638a2e68d",
+      "tools/run_dense_mesh_followup.py": "2d0085a0016429ca8d48afc9bc593550553b024ad3594196ae3261551d1b415e",
+      "tools/run_dense_mesh_study.py": "6d7cd33736018904c086eba73682d00052b44c5598fbfe62667800aab81dc6c4",
+      "tools/run_diagnostic_study.py": "d7fd30e49bebcccb0e5d8d5adfb347e3f26b2355ff3dbd3c48740350dac1e40e",
+      "tools/run_high_resolution_followup.py": "0029d776f471c1051bd531a0490647fc44704c2d6681167c39e7074ef58dc41e",
+      "tools/run_high_resolution_study.py": "7207caf9fcef6a066f95f2ac5919686b067f756874b030d949f508c8dc331d0e",
+      "tools/run_panel_followup.py": "1337efb79d021add9c6a209a82517da6230d89dc6436bde3ed36e885cd12da5d",
+      "tools/run_resolution_study.py": "ddc32a24c8c79ac052dcfad5056f5512f48b3daaacfd42098084e5cbf1ce7863",
+      "tools/run_solver_build_verification.py": "1ac7c3c8b8a50ddc8a44b93d19adf5d29e2d08e66c6ed3476efc56b7c8f69978",
+      "tools/run_stability_study.py": "af8d3179b0c6d0945200df078d690b13eb57e7e229bd34d7c1aedebb560a58d4",
+      "tools/run_transition_window_study.py": "df0b1d5a32f9fe98c625134b2afa22b1f681dddb5bbb227543ae730c3e567e22"
+    }
+  },
+  "source_summary_sha256": "c6c44d21a0a9955689da4609a072fe1ac6ea6e92d6ef8d129658f15e53592fe3",
+  "attempts_sha256": "699982e764c6ba635751b77e6cc2b891127307fc691c36a82a4f3d888424dc0a",
+  "independent_narrow_audit": {
+    "path": "C:\\Users\\thedh\\.codex\\.chatgpt-projects\\g-p-6accfbdb15d08191a57f2cf0c8d8d151\\artifacts\\stability-audit-001\\export-isolation-audit.md",
+    "sha256": "67a92e59f3d1d138e5fc8b9ad25dff148d7be8f95229358e81bc73a43036dc82"
+  },
+  "original_reclassification": false,
+  "pooled_success_count": null,
+  "raising_instruction": null,
+  "numerical_error_bound": null,
+  "numerical_accuracy_gate": "unresolved",
+  "training_gate": "blocked",
+  "separate_source_localization_probe": {
+    "result_sha256": "9f859c430b521b254610cb6fcfbe3efef99030ed786f9d5aeb53c04953b2d0f1",
+    "review_sha256": "5d232e5379c30e831fafed4e2c4702d6ddb9f9187d9ea2cb2db0007b3a4a63bf",
+    "report": "stability-fpe-probe-001.md",
+    "solver_launches": 1,
+    "return_code": 3,
+    "target_operating_point_reached": false,
+    "confirmed_runtime_source_location": null,
+    "conditional_source_localization": {
+      "frame": 7,
+      "raw_address": "0xc7fce813",
+      "inferred_preferred_address": "0x00000001400ae813",
+      "function": "getwinsize_",
+      "source_location": "C:\\Users\\thedh\\.codex\\.chatgpt-projects\\g-p-6accfbdb15d08191a57f2cf0c8d8d151\\artifacts\\stability-fpe-probe-001\\build/source/Xfoil699src/plotlib/plt_base.f:681",
+      "status": "inferred relocation, internally cross-checked",
+      "source_relative_path": "plotlib/plt_base.f",
+      "source_line": 681,
+      "source_formula": "XSIZE = float(GX_SIZ) / G_SCALE",
+      "source_sha256": "86e3cb017f26a1afc61ded7a130092abc5f4cf040a459ffa7d5f6cdeead96455",
+      "inferred_instruction_preferred_address": "0x1400ae814",
+      "instruction": "divsd %xmm1,%xmm0",
+      "operand_values_captured": false,
+      "call_chain": "GETWINSIZE <- PLTINI <- PANPLT <- GETPAN <- XFOIL"
+    },
+    "interpretation": "One first-trap localization under the exact diagnostic build and preserved input. The inferred location is an earlier plotting/setup division. This does not establish the origin of the original end-of-run IEEE_DIVIDE_BY_ZERO flag; later xsolve candidates remain unproven. No source fix, accuracy claim, label creation, or original-study reclassification."
+  }
+}
