@@ -1,58 +1,38 @@
-# Plan: confirm and correct the headless plotting setup fault
+# Goal plan: reach and demonstrate numerical accuracy
 
-Date: 2026-10-16. Request: confirm and fix the suspected setup division before further accuracy work.
+Recorded 2026-10-16. The user has made numerical accuracy the active goal. No training, bulk labels, surrogate optimization or accuracy-gate release before this goal is demonstrated. This plan preserves the full objective across continuation turns.
 
-## Scope and evidence
+## Required result
 
-The prior trap run stopped before the requested panel/VACC/ALFA settings. Its address mapping points to GETWINSIZE, but live operand values were not observed. This plan treats the division's cause as a hypothesis until measured. Preserve the pinned source archive, A002 executable, old results, and failed probes. No training or numerical-accuracy release is authorized by a setup fix.
+Demonstrate defensible numerical accuracy of reference lift/drag under explicitly recorded geometry, chord/angle, Reynolds/Mach/transition and precision conventions. Distinguish numerical verification, solver/reference agreement and physical validation. A convergence count, passing software tests, identical output, or small adjacent mesh change is insufficient.
 
-Ponytail and Karpathy guide surgical changes and explicit assumptions. Relevant agent-skills cover planning, debugging, TDD, Git, and review. Graphify is navigation evidence; its currently stale map cannot establish new source behavior. No dependency installation or graphical backend replacement is needed.
+Preserve the currently proposed scope: NACA four-digit 2D airfoils, camber0–6%, camber position20–60% for cambered sections, thickness8–18%, Re0.5–2million, alpha−4°..10°, Mach0, Ncrit9, XTR1/1. The existing explicit verification grid is9designations ×3Re ×5angles =135conditions: 0012/2412/4415/0008/0018/2208/2618/6208/6618; Re500000/1000000/2000000; alpha−4/0/4/8/10. The continuous envelope is still proposed, and a finite grid cannot prove every intermediate state. Do not silently narrow it or exclude difficult cases to obtain a pass. Record intermediate/boundary and geometry-parameter coverage before any broader claim.
 
-## Ordered tasks and verification
+Proposed total per-case numerical budgets remain |error(CL)|≤0.005 and |error(CD)|≤0.00010. These are engineering allocations, not measured bounds or certified aircraft requirements. Before final acceptance, freeze a reviewed protocol that accounts for input/spline, surface/wake discretization, iteration, initialization/branch ambiguity, output rounding and floating-point/conditioning. Unresolved components prevent a pass. Physical/model/experimental and later surrogate errors remain separate.
 
-### 1. Confirm the runtime cause (small)
-- Read PLINITIALIZE/PLOPEN/gw_setup/gw_init/GETWINSIZE and their callers.
-- Add temporary observation immediately before the suspected divide in a separate source/build copy. Capture device flags, pixel dimensions, scale, and initialized page/window dimensions with zero trapping enabled.
-- Replay the original setup input and geometry, then retain source/object/build/input/log hashes.
-- Acceptance: an observed state and trapped phase explain the failure; source-location inference alone is insufficient. If the observation disagrees, revise the hypothesis before patching.
-- Depends on: none. Evidence under a fresh data/raw/setup-fix-001 directory; original evidence remains unchanged.
+## Ordered work
 
-### 2. Reproduce and fix the shared query (medium)
-- Write a compiled regression that exercises actual archived plotting routines in output-disabled mode and checks finite dimensions against the initialized page dimensions. Show it failing before the fix.
-- Verify a separate initialized graphical-state case keeps the existing pixel/scale conversion.
-- If confirmed, handle the absence of a graphics window explicitly in the shared window-size query. Do not insert an arbitrary denominator, suppress warnings, change aerodynamic equations, or weaken acceptance.
-- Keep the correction as an exact-source guarded optional research-build patch, recorded in the manifest; preserve baseline reproduction.
-- Acceptance: regression fails before and passes after; graphical-path behavior preserved; unexpected source is rejected before writes.
-- Likely files: tools/patch_plotting.py, tests/test_plotting_patch.py, tools/build_xfoil.py, tests/test_solver_build.py.
-- Depends on: task 1.
+1. **Full corrected-build controlled stability study.** Reuse the original16 frozen physical/mesh/procedure cells, ITER200 and120s perALFA, with setup-dp-a-001 explicitly pinned and its complete correction/manifest verified. Use a new immutable stability-study-002 directory. Preserve every stopped seed, absent target, nonconvergence and timeout. Verify: matching plan/settings/source/geometry, current-call diagnostics, complete-process acceptance, and independent recomputation. No numerical error bound is inferred from this study.
+2. **Resolve instability and right censoring.** Examine the corrected data. Separately preregister minimal follow-ups to distinguish insufficient resource allowance from nonlinear failure; a larger watchdog is a different resource experiment, not a weaker numerical criterion. Investigate initialization/angle steps/VACC and relevant local transition resolution without changing several factors simultaneously. Include NACA6208/Re1M/alpha−4, which the16-cell comparison does not cover. Preserve all original outcomes; no recovery retries silently replace them.
+3. **Independent equation and convention checks.** Audit existing selected-point geometry and diagnostic checks, then fill remaining force/moment/drag, Reynolds/chord, angle, normalization, serialization and precision checks using independently worked values or justified analytic limiting cases. Check conditioning separately from print rounding. Software implementation-mirroring tests do not satisfy this requirement.
+4. **Systematic stable refinement families.** Choose fixed geometry and parameterized surface/wake families with at least3levels plus an independent finer confirmation where feasible. Measure actual spacing distributions and local transition/bubble resolution; changing node counts alone does not establish a valid refinement ratio. Analyze surface/wake coupling and coordinate/spline sampling separately. Preserve irregular or incomplete families. A larger capacity or numerical-method change needs its own verification, not an unrecorded shortcut.
+5. **Construct and review local numerical intervals.** Use a justified error method appropriate to the observed family. Richardson/GCI is conditional on resolved differences, positive well-conditioned observed order, systematic refinement and asymptotic behavior; monotonicity or count ratios alone are insufficient. Independently reproduce the mathematics and validate estimated intervals against a finer withheld level. Input, iteration, branch and rounding effects must also have defensible intervals; adding sensitivities does not automatically make a bound. Keep proposed limits unchanged unless an independently justified user-visible requirement change is authorized.
+6. **Freeze and execute acceptance over the original scope.** After the local strategy is reviewed, preregister supported scope, per-case criteria, failure disposition, validation matrices, method and all numerical allowances before the acceptance campaign/model selection. Apply to the135point grid and planned intermediate/boundary/geometry coverage. Each required case needs adequate complete evidence; unavailable or failed cases remain unresolved. Any proposed scope change must be explicit and cannot count as achieving the original goal by itself.
+7. **Demonstrate and audit completion.** Produce a reproducible final report, machine-readable per-case ledger and plots, exact source/build/config identities, independent checks and an Obsidian evidence trail. Audit every objective/contract requirement against current authoritative evidence. Mark the goal achieved only when the full required result is supported. Otherwise keep working, with training blocked and the unresolved work stated precisely.
 
-### Checkpoint: confirmed cause and focused regression
-- Cause supported by measured runtime state and archived source.
-- Minimal source delta reviewed; no tolerance or rejection rule changed.
+## Workflow and checkpoints
 
-### 3. Build and verify reproducibility (small)
-- Build the corrected REAL64/DOUBLE64, bounds-checked diagnostic solver from the same pinned archive/toolchain and unchanged numerical flags.
-- Independently repeat the corrected build and compare executable hashes. Build a separately identified zero-trap probe for fault checks.
-- Acceptance: manifests identify the plotting patch and driver; precision/capacities preserved; original numerical source hashes unchanged apart from the one plotting query; repeated corrected executable hashes match.
-- Depends on: task 2. Compiler/build scripts and logs are retained as evidence.
+- Ponytail and Karpathy: minimal complete changes, explicit hypotheses, targeted reads, no speculative abstractions.
+- Relevant agent-skills: incremental/TDD/debugging, source verification, planning, Git, documentation and adversarial review. Independent reviewers receive scoped artifacts and contracts. Cross-model CLI calls are skipped during this autonomous goal execution; no external-model cost is incurred.
+- Graphify is a navigation aid. Its code map was refreshed; document semantics and raw reference warnings remain visible limitations. No graph edge is scientific proof.
+- Preserve all failed studies and exact raw inputs/outputs. Use fresh directories. Run solver cases serially to avoid contention-induced watchdog differences; parallelize read-only analysis/review instead.
+- Appropriate focused tests before changes; the required full suite after final behavioral changes, then no unchanged repeats. Retain full logs and print compact summaries.
+- Keep tasks/todo.md updated at verifiable checkpoints and preserve prior completed plans in Git/raw evidence. No push or external publication.
 
-### 4. Check matching solver paths (medium)
-- First verify setup-only input succeeds with zero trapping. Then replay the exact previous cold export-isolation representative under the corrected trap build to check for later exceptions.
-- Compare corrected untrapped procedures against the six previously saved target-call procedures using unchanged geometry, settings, per-call watchdogs, and validation rules. Retain all stages and failures. Include one previously nonconverged difficult case as a failure-path control.
-- Acceptance: setup fault no longer occurs, every further exception stays visible and rejected, and saved polar/current diagnostics/operative geometry/pressure comparisons are reported exactly. Unknown or missing outputs remain unknown. Do not pool these additive checks into the original study.
-- If a later trap is found, preserve and localize it; do not claim all solver arithmetic has been fixed or automatically broaden the source patch.
-- Depends on: task 3. No new production API or acceptance rule is required.
+## Current state at plan creation
 
-### 5. Review and record (small)
-- Run focused tests after behavior edits and the full existing suite once after final edits.
-- Review source diff, build identities, paired evidence, and limits. Update a dedicated report, HANDOFF, and Obsidian status/milestone/finding; record a local checkpoint without push.
-- Refresh the code map only after final code changes, preserving its integrity guards; report any remaining stale coverage honestly.
-- Acceptance: tests and checks recorded, all original failures preserved, setup-fix scope distinguished from unresolved aerodynamic accuracy and physical validation.
-- Depends on: task 4.
+Headless setup correction verified; corrected repeated build SHA25695be5ecad18cc99e92977ee0f024cd4776b77f74a840adc0579635030e8d2efc.109tests pass. Original16-cell stability campaign remains unchanged with0accepted targets. Separate7paired setup checks have5accepted identical targets,1unattempted target after a120s seed timeout, and1nonconverged control. These facts do not pass the numerical gate. Source scope and mathematical-error-method audits are in progress.
 
-## Risks and decisions
+## Verified checkpoint2026-10-17
 
-- G_SCALE may be unset because graphical initialization is intentionally skipped when output is disabled; this is a hypothesis requiring direct measurement.
-- Changing compiler flags can expose an earlier or different exception. Trap and ordinary builds remain separate and fully identified.
-- Finite plotting dimensions do not establish lift/drag accuracy. Stable mesh/iteration families, geometry sensitivity, justified local uncertainty, and frozen numerical criteria remain outstanding.
-- User already authorized confirmation and the fix; implementation follows this recorded plan without another permission round.
+Step1 is complete: corrected study002 retains3 accepted targets,2 completed nonconvergences,5 target timeouts and6 unattempted targets;41 actual ALFA calls include31 seeds. Independent audit182282checks/0issues; reports and inspected residual figures retained. This does not complete step2 or pass accuracy. Additional unchanged-routine probes pass49 selected assertions; the deliberately omitted moment term fails exactly3 new assertions, and the repaired independent evidence audit passes69checks/0issues. Degree/Re input paths, formatting boundaries and conditioning remain step3 work. A reviewed window-only experiment reproduces its baseline exactly but censors the widened candidate at99iterations. A separate1800s-watchdog experiment retains ITER200 and all original commands/physics. Full scope and budgets above remain intact; no training.

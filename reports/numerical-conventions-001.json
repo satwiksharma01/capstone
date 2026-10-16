@@ -1,0 +1,17 @@
+{
+  "checked_utc": "2026-10-16T18:22:35.743231+00:00",
+  "checks": 65,
+  "issues": [],
+  "status": "PASS",
+  "hash_covered_files": 31,
+  "analytic_assertions": 33,
+  "maximum_absolute_residual": 5.551115123125783e-17,
+  "negative_controls": 3,
+  "scope": "Independent stdlib audit of saved local force/convention evidence; no solver or compiler rerun.",
+  "accuracy_gate": "unresolved",
+  "training_gate": "blocked",
+  "raw_evidence": "E:\\my projects\\capstone\\data\\raw\\numerical-conventions-001",
+  "coverage_gap": "Baseline moment-gradient terms cancel; separate fixture required.",
+  "source_executable_sha256": "cf922b81d0cb4be63bb63b2098c8cfb3bfe5f75fbc3e61a53cb6315717707fe6",
+  "archive_manifest_sha256": "83ef5604fa0a55b69db721fdf95e59fcde78d09283dc49f350470a9cea736dd8"
+}

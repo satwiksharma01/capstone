@@ -1,0 +1,303 @@
+{
+  "summary": {
+    "cells": 16,
+    "saved_targets": 3,
+    "target_states": {
+      "timeout": 5,
+      "not_attempted": 6,
+      "saved_target": 3,
+      "nonconverged": 2
+    },
+    "step_states": {
+      "timeout": 11,
+      "saved": 28,
+      "nonconverged": 2
+    },
+    "comparisons": [
+      {
+        "designation": "0008",
+        "panels": 1600,
+        "wake_token": "256",
+        "factor": "vacc",
+        "fixed": "cold",
+        "from": 0.01,
+        "to": 0,
+        "state": "unresolved",
+        "CL_delta": null,
+        "CD_delta": null,
+        "target_states": [
+          "timeout",
+          "timeout"
+        ],
+        "interpretation": "Whole numerical procedures; continuation VACC contrasts also include VACC-dependent seeds."
+      },
+      {
+        "designation": "0008",
+        "panels": 1600,
+        "wake_token": "256",
+        "factor": "vacc",
+        "fixed": "angle_continuation",
+        "from": 0.01,
+        "to": 0,
+        "state": "unresolved",
+        "CL_delta": null,
+        "CD_delta": null,
+        "target_states": [
+          "not_attempted",
+          "saved_target"
+        ],
+        "interpretation": "Whole numerical procedures; continuation VACC contrasts also include VACC-dependent seeds."
+      },
+      {
+        "designation": "0008",
+        "panels": 1600,
+        "wake_token": "256",
+        "factor": "initialization",
+        "fixed": 0.01,
+        "from": "cold",
+        "to": "angle_continuation",
+        "state": "unresolved",
+        "CL_delta": null,
+        "CD_delta": null,
+        "target_states": [
+          "timeout",
+          "not_attempted"
+        ],
+        "interpretation": "Whole numerical procedures; continuation VACC contrasts also include VACC-dependent seeds."
+      },
+      {
+        "designation": "0008",
+        "panels": 1600,
+        "wake_token": "256",
+        "factor": "initialization",
+        "fixed": 0,
+        "from": "cold",
+        "to": "angle_continuation",
+        "state": "unresolved",
+        "CL_delta": null,
+        "CD_delta": null,
+        "target_states": [
+          "timeout",
+          "saved_target"
+        ],
+        "interpretation": "Whole numerical procedures; continuation VACC contrasts also include VACC-dependent seeds."
+      },
+      {
+        "designation": "2412",
+        "panels": 1600,
+        "wake_token": "512",
+        "factor": "vacc",
+        "fixed": "cold",
+        "from": 0.01,
+        "to": 0,
+        "state": "unresolved",
+        "CL_delta": null,
+        "CD_delta": null,
+        "target_states": [
+          "saved_target",
+          "timeout"
+        ],
+        "interpretation": "Whole numerical procedures; continuation VACC contrasts also include VACC-dependent seeds."
+      },
+      {
+        "designation": "2412",
+        "panels": 1600,
+        "wake_token": "512",
+        "factor": "vacc",
+        "fixed": "angle_continuation",
+        "from": 0.01,
+        "to": 0,
+        "state": "unresolved",
+        "CL_delta": null,
+        "CD_delta": null,
+        "target_states": [
+          "saved_target",
+          "not_attempted"
+        ],
+        "interpretation": "Whole numerical procedures; continuation VACC contrasts also include VACC-dependent seeds."
+      },
+      {
+        "designation": "2412",
+        "panels": 1600,
+        "wake_token": "512",
+        "factor": "initialization",
+        "fixed": 0.01,
+        "from": "cold",
+        "to": "angle_continuation",
+        "state": "measured_procedure_difference",
+        "CL_delta": 1.5645525428e-06,
+        "CD_delta": 2.13328319788e-07,
+        "target_states": [
+          "saved_target",
+          "saved_target"
+        ],
+        "interpretation": "Whole numerical procedures; continuation VACC contrasts also include VACC-dependent seeds."
+      },
+      {
+        "designation": "2412",
+        "panels": 1600,
+        "wake_token": "512",
+        "factor": "initialization",
+        "fixed": 0,
+        "from": "cold",
+        "to": "angle_continuation",
+        "state": "unresolved",
+        "CL_delta": null,
+        "CD_delta": null,
+        "target_states": [
+          "timeout",
+          "not_attempted"
+        ],
+        "interpretation": "Whole numerical procedures; continuation VACC contrasts also include VACC-dependent seeds."
+      },
+      {
+        "designation": "6208",
+        "panels": 800,
+        "wake_token": "256",
+        "factor": "vacc",
+        "fixed": "cold",
+        "from": 0.01,
+        "to": 0,
+        "state": "unresolved",
+        "CL_delta": null,
+        "CD_delta": null,
+        "target_states": [
+          "nonconverged",
+          "timeout"
+        ],
+        "interpretation": "Whole numerical procedures; continuation VACC contrasts also include VACC-dependent seeds."
+      },
+      {
+        "designation": "6208",
+        "panels": 800,
+        "wake_token": "256",
+        "factor": "vacc",
+        "fixed": "angle_continuation",
+        "from": 0.01,
+        "to": 0,
+        "state": "unresolved",
+        "CL_delta": null,
+        "CD_delta": null,
+        "target_states": [
+          "not_attempted",
+          "not_attempted"
+        ],
+        "interpretation": "Whole numerical procedures; continuation VACC contrasts also include VACC-dependent seeds."
+      },
+      {
+        "designation": "6208",
+        "panels": 800,
+        "wake_token": "256",
+        "factor": "initialization",
+        "fixed": 0.01,
+        "from": "cold",
+        "to": "angle_continuation",
+        "state": "unresolved",
+        "CL_delta": null,
+        "CD_delta": null,
+        "target_states": [
+          "nonconverged",
+          "not_attempted"
+        ],
+        "interpretation": "Whole numerical procedures; continuation VACC contrasts also include VACC-dependent seeds."
+      },
+      {
+        "designation": "6208",
+        "panels": 800,
+        "wake_token": "256",
+        "factor": "initialization",
+        "fixed": 0,
+        "from": "cold",
+        "to": "angle_continuation",
+        "state": "unresolved",
+        "CL_delta": null,
+        "CD_delta": null,
+        "target_states": [
+          "timeout",
+          "not_attempted"
+        ],
+        "interpretation": "Whole numerical procedures; continuation VACC contrasts also include VACC-dependent seeds."
+      },
+      {
+        "designation": "6208",
+        "panels": 1600,
+        "wake_token": "128",
+        "factor": "vacc",
+        "fixed": "cold",
+        "from": 0.01,
+        "to": 0,
+        "state": "unresolved",
+        "CL_delta": null,
+        "CD_delta": null,
+        "target_states": [
+          "nonconverged",
+          "timeout"
+        ],
+        "interpretation": "Whole numerical procedures; continuation VACC contrasts also include VACC-dependent seeds."
+      },
+      {
+        "designation": "6208",
+        "panels": 1600,
+        "wake_token": "128",
+        "factor": "vacc",
+        "fixed": "angle_continuation",
+        "from": 0.01,
+        "to": 0,
+        "state": "unresolved",
+        "CL_delta": null,
+        "CD_delta": null,
+        "target_states": [
+          "not_attempted",
+          "not_attempted"
+        ],
+        "interpretation": "Whole numerical procedures; continuation VACC contrasts also include VACC-dependent seeds."
+      },
+      {
+        "designation": "6208",
+        "panels": 1600,
+        "wake_token": "128",
+        "factor": "initialization",
+        "fixed": 0.01,
+        "from": "cold",
+        "to": "angle_continuation",
+        "state": "unresolved",
+        "CL_delta": null,
+        "CD_delta": null,
+        "target_states": [
+          "nonconverged",
+          "not_attempted"
+        ],
+        "interpretation": "Whole numerical procedures; continuation VACC contrasts also include VACC-dependent seeds."
+      },
+      {
+        "designation": "6208",
+        "panels": 1600,
+        "wake_token": "128",
+        "factor": "initialization",
+        "fixed": 0,
+        "from": "cold",
+        "to": "angle_continuation",
+        "state": "unresolved",
+        "CL_delta": null,
+        "CD_delta": null,
+        "target_states": [
+          "timeout",
+          "not_attempted"
+        ],
+        "interpretation": "Whole numerical procedures; continuation VACC contrasts also include VACC-dependent seeds."
+      }
+    ],
+    "numerical_error_bound": null,
+    "numerical_accuracy_gate": "unresolved",
+    "training_gate": "blocked"
+  },
+  "independent_audit_checks": 182282,
+  "independent_audit_issues": 0,
+  "raw_manifest_sha256": "5263881770427426916bf78c4fedebc00e35c12141d7a9c78ce16ff13bab4915",
+  "initialization_contrast_2412_precise": {
+    "CL": 1.5645525428542584e-06,
+    "CD": 2.133283197886665e-07
+  },
+  "numerical_accuracy_gate": "unresolved",
+  "training_gate": "blocked"
+}

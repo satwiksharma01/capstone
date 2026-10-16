@@ -1,0 +1,17 @@
+case,designation,panels,wake_token,initialization,vacc,target_state,last_actual_alpha,last_logged_iteration,CL,CD
+1,0008,1600,256,cold,0.01,timeout,10,176,,
+2,0008,1600,256,cold,0,timeout,10,5,,
+3,0008,1600,256,angle_continuation,0.01,not_attempted,7,190,,
+4,0008,1600,256,angle_continuation,0,saved_target,10,6,1.0489,0.01994
+5,6208,800,256,cold,0.01,nonconverged,-4,200,,
+6,6208,800,256,cold,0,timeout,-4,15,,
+7,6208,800,256,angle_continuation,0.01,not_attempted,0,4,,
+8,6208,800,256,angle_continuation,0,not_attempted,-1,115,,
+9,6208,1600,128,cold,0.01,nonconverged,-4,200,,
+10,6208,1600,128,cold,0,timeout,-4,16,,
+11,6208,1600,128,angle_continuation,0.01,not_attempted,-1,197,,
+12,6208,1600,128,angle_continuation,0,not_attempted,-1,21,,
+13,2412,1600,512,cold,0.01,saved_target,4,9,0.7171,0.00703
+14,2412,1600,512,cold,0,timeout,4,9,,
+15,2412,1600,512,angle_continuation,0.01,saved_target,4,7,0.7171,0.00703
+16,2412,1600,512,angle_continuation,0,not_attempted,1,9,,

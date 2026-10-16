@@ -1,0 +1,170 @@
+{
+  "checks": 3902,
+  "issues": [],
+  "details": [
+    {
+      "directory": "E:\\my projects\\capstone\\data\\raw\\transition-coverage-001\\case_0001",
+      "target_state": "saved_target",
+      "high_precision_coefficients": {
+        "CL": 0.1441206712976755,
+        "CD": 0.041538350161332026,
+        "CDp": 0.03863657761232851,
+        "CM": -0.09433840196020199,
+        "top_xtr": 0.8183820870187699,
+        "bot_xtr": 0.01807055949458081
+      },
+      "setup_geometry": {
+        "xle": -0.0009046136787984693,
+        "yle": 0.0035148858207733583,
+        "xte": 1.0,
+        "yte": 0.0,
+        "chord": 1.0009107852879986,
+        "wake_length": 1.0,
+        "target_span": 1.0009107852879986
+      },
+      "setup_spacing": {
+        "geometric_upper_fixed_baseline_band": {
+          "nodes": 37,
+          "pairs": 36,
+          "ds_over_chord_min": 0.0003959617318679267,
+          "ds_over_chord_max": 0.0021712366461704795,
+          "dx_over_chord_min": 0.00029062037089173237,
+          "dx_over_chord_max": 0.001821419785225327
+        },
+        "geometric_upper_window_005_050": {
+          "nodes": 90,
+          "pairs": 89,
+          "ds_over_chord_min": 0.0003628512490990298,
+          "ds_over_chord_max": 0.0022497028646316203,
+          "dx_over_chord_min": 0.00023820609270506013,
+          "dx_over_chord_max": 0.0018977315415294113
+        },
+        "geometric_lower_fixed_baseline_band": {
+          "nodes": 31,
+          "pairs": 30,
+          "ds_over_chord_min": 0.000426055279255885,
+          "ds_over_chord_max": 0.0021384064683834933,
+          "dx_over_chord_min": 0.0004239870591097143,
+          "dx_over_chord_max": 0.002083189739314595
+        },
+        "geometric_lower_window_005_050": {
+          "nodes": 67,
+          "pairs": 66,
+          "ds_over_chord_min": 0.00036533222536636175,
+          "ds_over_chord_max": 0.00228922785241734,
+          "dx_over_chord_min": 0.000355322231081724,
+          "dx_over_chord_max": 0.002228978750427893
+        }
+      },
+      "last_logged_iteration": 86,
+      "last_logged_rms": 1.373e-06,
+      "current_flow_available": true
+    },
+    {
+      "directory": "E:\\my projects\\capstone\\data\\raw\\transition-coverage-001\\case_0002",
+      "target_state": "timeout",
+      "high_precision_coefficients": null,
+      "setup_geometry": {
+        "xle": -0.0009046138340883608,
+        "yle": 0.0035148746463522606,
+        "xte": 1.0,
+        "yte": 0.0,
+        "chord": 1.0009107854040464,
+        "wake_length": 1.0,
+        "target_span": 1.0009107854040464
+      },
+      "setup_spacing": {
+        "geometric_upper_fixed_baseline_band": {
+          "nodes": 34,
+          "pairs": 33,
+          "ds_over_chord_min": 0.0004361136525476955,
+          "ds_over_chord_max": 0.0024080816572175892,
+          "dx_over_chord_min": 0.00032024798731920476,
+          "dx_over_chord_max": 0.0020234990604345443
+        },
+        "geometric_upper_window_005_050": {
+          "nodes": 82,
+          "pairs": 81,
+          "ds_over_chord_min": 0.00039802905712110314,
+          "ds_over_chord_max": 0.002501540520846206,
+          "dx_over_chord_min": 0.0002613422470158083,
+          "dx_over_chord_max": 0.0021148582111799458
+        },
+        "geometric_lower_fixed_baseline_band": {
+          "nodes": 75,
+          "pairs": 74,
+          "ds_over_chord_min": 0.00039390314344429347,
+          "ds_over_chord_max": 0.0004135597391086073,
+          "dx_over_chord_min": 0.00038380330502113535,
+          "dx_over_chord_max": 0.0004076068354935819
+        },
+        "geometric_lower_window_005_050": {
+          "nodes": 112,
+          "pairs": 111,
+          "ds_over_chord_min": 0.00039390314344429347,
+          "ds_over_chord_max": 0.00043912874609867096,
+          "dx_over_chord_min": 0.00038380330502113535,
+          "dx_over_chord_max": 0.00042744601639229524
+        }
+      },
+      "last_logged_iteration": 99,
+      "last_logged_rms": 1.235,
+      "current_flow_available": null
+    },
+    {
+      "directory": "E:\\my projects\\capstone\\data\\raw\\transition-resource-001\\case_0001",
+      "target_state": "nonconverged",
+      "high_precision_coefficients": null,
+      "setup_geometry": {
+        "xle": -0.0009046138340883608,
+        "yle": 0.0035148746463522606,
+        "xte": 1.0,
+        "yte": 0.0,
+        "chord": 1.0009107854040464,
+        "wake_length": 1.0,
+        "target_span": 1.0009107854040464
+      },
+      "setup_spacing": {
+        "geometric_upper_fixed_baseline_band": {
+          "nodes": 34,
+          "pairs": 33,
+          "ds_over_chord_min": 0.0004361136525476955,
+          "ds_over_chord_max": 0.0024080816572175892,
+          "dx_over_chord_min": 0.00032024798731920476,
+          "dx_over_chord_max": 0.0020234990604345443
+        },
+        "geometric_upper_window_005_050": {
+          "nodes": 82,
+          "pairs": 81,
+          "ds_over_chord_min": 0.00039802905712110314,
+          "ds_over_chord_max": 0.002501540520846206,
+          "dx_over_chord_min": 0.0002613422470158083,
+          "dx_over_chord_max": 0.0021148582111799458
+        },
+        "geometric_lower_fixed_baseline_band": {
+          "nodes": 75,
+          "pairs": 74,
+          "ds_over_chord_min": 0.00039390314344429347,
+          "ds_over_chord_max": 0.0004135597391086073,
+          "dx_over_chord_min": 0.00038380330502113535,
+          "dx_over_chord_max": 0.0004076068354935819
+        },
+        "geometric_lower_window_005_050": {
+          "nodes": 112,
+          "pairs": 111,
+          "ds_over_chord_min": 0.00039390314344429347,
+          "ds_over_chord_max": 0.00043912874609867096,
+          "dx_over_chord_min": 0.00038380330502113535,
+          "dx_over_chord_max": 0.00042744601639229524
+        }
+      },
+      "last_logged_iteration": 200,
+      "last_logged_rms": 1.814,
+      "current_flow_available": false
+    }
+  ],
+  "scope": "Independent frozen stdlib cell-audit core plus exact window/resource contracts and setup-contour spacing. Geometric sides use contour order around minimum operative projected x; no unavailable flow is inferred.",
+  "numerical_error_bound": null,
+  "numerical_accuracy_gate": "unresolved",
+  "training_gate": "blocked"
+}

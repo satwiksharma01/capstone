@@ -1,0 +1,17 @@
+{
+  "checked_utc": "2026-10-16T23:29:27.584674+00:00",
+  "checks": 69,
+  "issues": [],
+  "status": "PASS",
+  "hash_covered_files": 32,
+  "analytic_assertions": 49,
+  "maximum_absolute_residual": 5.551115123125783e-17,
+  "negative_controls": 3,
+  "scope": "Independent stdlib audit of saved local force/convention evidence; no solver or compiler rerun.",
+  "accuracy_gate": "unresolved",
+  "training_gate": "blocked",
+  "raw_directory": "E:\\my projects\\capstone\\data\\raw\\numerical-conventions-002",
+  "mutation_expected_failures": 3,
+  "unchanged_routine_assertions": 49,
+  "archive_manifest_sha256": "0bcb509ba132c266b69c75573f66920f9f5e7d997225eb79326e91b09aa24171"
+}
