@@ -73,7 +73,7 @@ def headless_backend(root):
 
 
 def build_solver(toolchain, source_archive, output, precision="double", resolution_controls=False, bounds_check=False,
-                 diagnostics=False):
+                 diagnostics=False, headless_plot_fix=False):
     if diagnostics and (precision != "double" or not bounds_check or not resolution_controls):
         raise ValueError("diagnostics require double precision, bounds checking, and resolution controls.")
     output = Path(output).resolve()
@@ -125,6 +125,11 @@ def build_solver(toolchain, source_archive, output, precision="double", resoluti
             manifest["diagnostic_schema_version"] = SCHEMA_VERSION
             manifest["diagnostic_patch"] = patch_sources(root)
             manifest["diagnostic_patch_driver_sha256"] = sha256(Path(__file__).with_name("patch_diagnostics.py"))
+        if headless_plot_fix:
+            from tools.patch_plotting import patch_sources
+            manifest["headless_plot_fix"] = True
+            manifest["plotting_patch"] = patch_sources(root)
+            manifest["plotting_patch_driver_sha256"] = sha256(Path(__file__).with_name("patch_plotting.py"))
         manifest["source_patched_sha256"] = source_hashes(root)
         manifest["build_driver_sha256"] = sha256(__file__)
         manifest["capacity_declarations"] = [line.strip() for line in (root / "src/XFOIL.INC").read_text().splitlines()
@@ -206,9 +211,10 @@ def main():
     parser.add_argument("--resolution-controls", action="store_true")
     parser.add_argument("--bounds-check", action="store_true")
     parser.add_argument("--diagnostics", action="store_true")
+    parser.add_argument("--headless-plot-fix", action="store_true")
     args = parser.parse_args()
     result = build_solver(args.toolchain, args.source_archive, args.output, args.precision, args.resolution_controls,
-                          args.bounds_check, args.diagnostics)
+                          args.bounds_check, args.diagnostics, args.headless_plot_fix)
     print(json.dumps({key: result[key] for key in ("state", "precision", "resolution_controls", "executable_sha256")}, indent=2))
 
 

@@ -21,7 +21,18 @@ class SolverBuildTests(unittest.TestCase):
                 patch("tools.build_xfoil.build_solver", return_value=result) as build, \
                 patch("sys.stdout", new_callable=io.StringIO):
             main()
-        self.assertEqual(build.call_args.args[-3:], (True, True, True))
+        self.assertEqual(build.call_args.args[4:7], (True, True, True))
+        self.assertFalse(build.call_args.args[7])
+
+    def test_headless_plot_fix_is_explicit_and_forwarded_by_cli(self):
+        result = {"state": "success", "precision": "double", "resolution_controls": False,
+                  "executable_sha256": "fixture"}
+        with patch("sys.argv", ["build_xfoil", "--toolchain", "compiler", "--output", "output",
+                                 "--headless-plot-fix"]), \
+                patch("tools.build_xfoil.build_solver", return_value=result) as build, \
+                patch("sys.stdout", new_callable=io.StringIO):
+            main()
+        self.assertTrue(build.call_args.args[7])
 
     def test_diagnostics_require_double_bounds_and_resolution_before_writes(self):
         with tempfile.TemporaryDirectory() as directory:
@@ -44,8 +55,12 @@ class SolverBuildTests(unittest.TestCase):
             archive.writestr("Xfoil699src/src/XFOIL.INC", "      PARAMETER (IQX=500, IWX=36, IPX=5, ISX=2)\n")
             from tools.build_xfoil import FORTRAN_SOURCES
             for name in FORTRAN_SOURCES:
+                text = "      CALL GWXREVFLAG(I)\n      CALL GWXCLEAR\n      END\n"
+                if name == "plotlib/plt_base.f":
+                    from tools.patch_plotting import ORIGINAL_ROUTINE
+                    text += ORIGINAL_ROUTINE
                 archive.writestr("Xfoil699src/" + name,
-                                 "      CALL GWXREVFLAG(I)\n      CALL GWXCLEAR\n      END\n")
+                                 text)
         return path
 
     def toolchain(self, root):
@@ -172,6 +187,36 @@ class SolverBuildTests(unittest.TestCase):
                              ["after_sha256"], sha256(source))
             self.assertIn("CALL DXDUMP(COMARG,LDXREADY)", source.read_text())
             self.assertIn("-fcheck=bounds", manifest["fortran_flags"])
+
+    def test_headless_fix_is_recorded_before_compile_and_only_changes_plot_source(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            archive = self.archive(root)
+            compiler = self.toolchain(root)
+            output = root / "fixed"
+            with ZipFile(archive) as source:
+                original = source.read("Xfoil699src/plotlib/plt_base.f")
+
+            def run(command, **kwargs):
+                if "-o" in command:
+                    pending = json.loads((output / "manifest.json").read_text())
+                    self.assertTrue(pending["headless_plot_fix"])
+                    self.assertIn("plotting_patch_driver_sha256", pending)
+                    (output / command[command.index("-o") + 1]).write_bytes(b"fake output")
+                text = "64 64\n" if command[0].endswith("precision_probe.exe") else "fake compiler\n"
+                return subprocess.CompletedProcess(command, 0, text)
+
+            with patch("tools.build_xfoil.SOURCE_ARCHIVE_SHA256", sha256(archive)), \
+                    patch("tools.patch_plotting.ORIGINAL_SHA256", hashlib.sha256(original).hexdigest()), \
+                    patch("tools.build_xfoil.subprocess.run", run):
+                manifest = build_solver(compiler, archive, output, headless_plot_fix=True)
+            changed = [name for name, before in manifest["source_original_sha256"].items()
+                       if before != manifest["source_patched_sha256"][name]]
+            self.assertEqual(changed, ["plotlib/plt_base.f"])
+            self.assertEqual(manifest["plotting_patch_driver_sha256"],
+                             sha256(Path(__file__).parents[1] / "tools/patch_plotting.py"))
+            self.assertEqual(manifest["fortran_flags"],
+                             ["-O2", "-std=legacy", "-ffp-contract=off", "-fdefault-real-8", "-fdefault-double-8"])
 
     def test_failed_compile_keeps_sources_log_and_error_manifest(self):
         with tempfile.TemporaryDirectory() as directory:
