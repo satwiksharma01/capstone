@@ -89,3 +89,15 @@ A [separate cold-cell export check](reports/stability-export-isolation-001.md) o
 A [separate source-localization probe](reports/stability-fpe-probe-001.md) traps before the planned target solve. Inferred address relocation points to a plotting-scale division in GETWINSIZE; live operands were not captured. Correct and verify setup arithmetic before a new stability campaign. Original outcomes stay unchanged.
 
 Every ALFA has ITER200 and a 120 s watchdog; continuation advances only after a valid seed. Target-not-attempted, timeout and nonconvergence stay distinct. All 104 tests pass. [Independent audit](reports/stability-study-audit-001.md) checks frozen evidence and per-call diagnostics. Research reproduction: `python -m tools.run_stability_study --output data/raw/stability-new` with a fresh path. Numerical accuracy remains unresolved; training stays blocked. [Current handoff](HANDOFF.md).
+
+## Confirmed headless plotting setup correction
+
+[Measured cause, fix and paired evidence](reports/setup-fix-001.md). 5/7 additive matching procedures have accepted targets; 5 accepted procedures preserve the core saved aerodynamic files byte for byte. Unresolved originally saved-target comparisons: [4]. The seventh selected procedure is the previously nonconverged NACA6208/N1600 cold failure control. Cell 0004 stopped at seed alpha 7° after the 120-second cap: its 16 logged iterations match the original prefix, which previously finished at iteration 17. Its target remains unattempted; the timing cause is unmeasured. All 109 software tests pass. Corrected research builds repeat byte for byte and preserve the pinned numerical sources/flags apart from the shared plotting window query. Numerical accuracy remains unresolved; training stays blocked.
+
+Reproduce in a fresh output directory with the pinned local toolchain:
+
+```powershell
+python -m tools.build_xfoil --toolchain "tools/xfoil/build-toolchain/extract/w64devkit" --output "tools/xfoil/source-builds/setup-new" --resolution-controls --bounds-check --diagnostics --headless-plot-fix
+```
+
+The explicit correction option and exact source/driver hashes are recorded in the manifest. Frozen studies retain their original executable pins. Use the corrected research build explicitly for the next stability campaign. See [plan](tasks/plan.md) and [checklist](tasks/todo.md).

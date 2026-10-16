@@ -1,0 +1,656 @@
+{
+  "observed_runtime_cause": "With output disabled, I_DEV=0, LGW_GEN=false, LPS_GEN=false, GX_SIZ=GY_SIZ=1 and G_SCALE=0 were directly printed immediately before the division. X_PAGE/X_WIND=11 and Y_PAGE/Y_WIND=8.5 were already finite. The separate observation run then trapped. PLOPEN skips gw_init when graphics are disabled; GETWINSIZE nevertheless divided the pixel dimensions by that unset scale.",
+  "source_correction": "The exact-source guarded patch changes only GETWINSIZE in plotlib/plt_base.f: when LGW_GEN is false, it returns the page dimensions already initialized by PLOPEN. The active-graphics pixel/scale expressions remain intact. No denominator is invented, warning suppressed, aerodynamic equation changed, or acceptance tolerance relaxed.",
+  "builds": {
+    "repeat_executable_byte_identical": true,
+    "builds": [
+      {
+        "directory": "E:\\my projects\\capstone\\tools\\xfoil\\source-builds\\setup-dp-a-001",
+        "executable_sha256": "95be5ecad18cc99e92977ee0f024cd4776b77f74a840adc0579635030e8d2efc",
+        "manifest_sha256": "17bc9d4a301b7e65c31766a7193ed28b16cf886ac7cbf2c62b69b11ed5bdf4a9",
+        "changed_source_files": [
+          "plotlib/plt_base.f"
+        ],
+        "source_files_verified": 125,
+        "fortran_flags": [
+          "-O2",
+          "-std=legacy",
+          "-ffp-contract=off",
+          "-fdefault-real-8",
+          "-fdefault-double-8",
+          "-fcheck=bounds"
+        ],
+        "precision_bits": [
+          64,
+          64
+        ]
+      },
+      {
+        "directory": "E:\\my projects\\capstone\\tools\\xfoil\\source-builds\\setup-dp-b-001",
+        "executable_sha256": "95be5ecad18cc99e92977ee0f024cd4776b77f74a840adc0579635030e8d2efc",
+        "manifest_sha256": "94a048ae64b45a2e72201fc7f68309fe19b78623b9c04044fe568242cb995632",
+        "changed_source_files": [
+          "plotlib/plt_base.f"
+        ],
+        "source_files_verified": 125,
+        "fortran_flags": [
+          "-O2",
+          "-std=legacy",
+          "-ffp-contract=off",
+          "-fdefault-real-8",
+          "-fdefault-double-8",
+          "-fcheck=bounds"
+        ],
+        "precision_bits": [
+          64,
+          64
+        ]
+      },
+      {
+        "directory": "E:\\my projects\\capstone\\tools\\xfoil\\source-builds\\setup-trap-001",
+        "executable_sha256": "bcec217878d342f9202c9b879405dcc53bfa447e4b939a9af9f40fc6fc3d13ab",
+        "manifest_sha256": "e705ff6cc015398fad6f48546414248aa27512cd0a610c61dc8b9c3395720a25",
+        "changed_source_files": [
+          "plotlib/plt_base.f"
+        ],
+        "source_files_verified": 125,
+        "fortran_flags": [
+          "-O2",
+          "-std=legacy",
+          "-ffp-contract=off",
+          "-g",
+          "-ffpe-trap=zero",
+          "-fdefault-real-8",
+          "-fdefault-double-8",
+          "-fcheck=bounds"
+        ],
+        "precision_bits": [
+          64,
+          64
+        ]
+      }
+    ],
+    "training_gate": "blocked"
+  },
+  "trap_checks": [
+    {
+      "case": "setup",
+      "return_code": 0,
+      "timed_out": false,
+      "elapsed_s": 0.3608379000070272,
+      "solver_launches": 1,
+      "executable_sha256": "bcec217878d342f9202c9b879405dcc53bfa447e4b939a9af9f40fc6fc3d13ab",
+      "input_sha256": "32cf90dd9a37293a4aeb78367c0effda7bcbd1af459196267fef0f1d3d582c2f",
+      "artifacts_sha256": {
+        "airfoil.dat": "5960571d7de8e8d17467eeeabde2913df700f78a34595a4c6c758d265d5a125e",
+        "sent.in": "32cf90dd9a37293a4aeb78367c0effda7bcbd1af459196267fef0f1d3d582c2f",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.txt": "a8fb807e0102c342ef0c426df457c030bbef02a6e6fb637b3aa8000d0adf9d96"
+      }
+    },
+    {
+      "case": "representative",
+      "return_code": 0,
+      "timed_out": false,
+      "elapsed_s": 94.44062720000511,
+      "solver_launches": 1,
+      "executable_sha256": "bcec217878d342f9202c9b879405dcc53bfa447e4b939a9af9f40fc6fc3d13ab",
+      "input_sha256": "801bf4fce9723629e2e1498bc4822dd4fcd09106bffc3b5f10e2a0eb7e183419",
+      "artifacts_sha256": {
+        "airfoil.dat": "5960571d7de8e8d17467eeeabde2913df700f78a34595a4c6c758d265d5a125e",
+        "before.txt": "1303497f839258b25c7ad44f08610c3a6d17c829f5e470d3063cbb6f776356b9",
+        "cleared.txt": "604a92389ec554f8bbe338c8c36e8f2b45f39bc3c352ef38dfa5046445e6cfb5",
+        "effective.def": "b619b45629d429aa570b12896068a73ff8918a66eaeb3ab65b345883a7d40331",
+        "polar.txt": "990ff6aca954458bf453dd9e1fcf8f66a193ce2da1f30dac7a8aab6a6f0f8f8e",
+        "pressure.txt": "e5802ef3247e00fd52752bb52723683ef40346d2f6c932da63be5a6f2fbdd1ff",
+        "sent.in": "801bf4fce9723629e2e1498bc4822dd4fcd09106bffc3b5f10e2a0eb7e183419",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.txt": "4affe1cf1f1a5b06729ee6c84ec987c1a5f0aeae497f796e8d109089b0adad91",
+        "step_001.txt": "5ee1cd3552592bac62e9f795e3f9051db6cc6373bce0555524743c46a627d715",
+        "surface.txt": "dbda7859dfdcf53a268723ef1b0ce19651ab675b3f57b157a7ce442f4c67d51d"
+      },
+      "source_case": "E:\\my projects\\capstone\\data\\raw\\stability-export-isolation-001\\case_0001",
+      "byte_matches": {
+        "polar.txt": true,
+        "step_001.txt": true,
+        "surface.txt": true,
+        "pressure.txt": true
+      }
+    }
+  ],
+  "paired_checks": {
+    "protocol_version": 1,
+    "purpose": "additive setup-fix output/noninterference checks only",
+    "selection": "all six originally saved target calls, plus previously nonconverged N1600/6208 cold control",
+    "original_case_indices": [
+      2,
+      4,
+      6,
+      7,
+      13,
+      15,
+      9
+    ],
+    "build": {
+      "directory": "E:\\my projects\\capstone\\tools\\xfoil\\source-builds\\setup-dp-a-001",
+      "executable_sha256": "95be5ecad18cc99e92977ee0f024cd4776b77f74a840adc0579635030e8d2efc",
+      "manifest_sha256": "17bc9d4a301b7e65c31766a7193ed28b16cf886ac7cbf2c62b69b11ed5bdf4a9",
+      "changed_source_files": [
+        "plotlib/plt_base.f"
+      ],
+      "source_files_verified": 125,
+      "fortran_flags": [
+        "-O2",
+        "-std=legacy",
+        "-ffp-contract=off",
+        "-fdefault-real-8",
+        "-fdefault-double-8",
+        "-fcheck=bounds"
+      ],
+      "precision_bits": [
+        64,
+        64
+      ]
+    },
+    "training_gate": "blocked",
+    "runner_sha256": "af8d3179b0c6d0945200df078d690b13eb57e7e229bd34d7c1aedebb560a58d4",
+    "driver_sha256": "96f034ecf90f7b582b688f24b626afb10070687fb3ca8f36707bda4d6878246b",
+    "original_study_summary_sha256": "33190c451a452acd1d05229c763ba6849e415a8c5c25b4642e8349a9069ff873",
+    "pairs": [
+      {
+        "original_case_index": 2,
+        "target_id": "8f5a033aab8c6314c0dcf82f32bcd2e5a62467c92287b3e38bd17a427eaa4dd8",
+        "original_result_sha256": "6fced12a549c056a3e6e13dca897a4f1b5ef5a6e17c0bc53bb16a683a1486c09",
+        "new_result_sha256": "a5707ff63602b0c9393c7a86807b07bf092498580cc4c63d2f8bd23d97cfd567",
+        "original_settings_sha256": "9b1c0289e0f4133751f5f222be556e3d965b66bacb20f12116ccd1ab6d2d3176",
+        "original_state": "invalid",
+        "new_state": "saved_target",
+        "original_accepted": false,
+        "new_accepted": true,
+        "original_target_call_saved": true,
+        "new_target_call_saved": true,
+        "original_flags": [
+          "IEEE_DIVIDE_BY_ZERO"
+        ],
+        "new_flags": [],
+        "byte_matches": {
+          "sent.in": true,
+          "surface.txt": true,
+          "before.txt": true,
+          "effective.def": true,
+          "step_001.txt": true,
+          "polar.txt": true,
+          "pressure.txt": true,
+          "cleared.txt": true,
+          "boundary_layer.txt": true
+        },
+        "elapsed_s": 120.60460500000045
+      },
+      {
+        "original_case_index": 4,
+        "target_id": "aa891774f7055e461f52ce46c7a41e4e5737dd46d71a0189b6a2c848235a9581",
+        "original_result_sha256": "19a6d2320eb780ef3d1879acbec7a76c8ec102d43e5edf4cccb07a26d9547b89",
+        "new_result_sha256": "5dc600fb49283488959b1df9b18430a4844bfaa4836f517398071273c8a5b928",
+        "original_settings_sha256": "1b1159b7fcdbdb435342f78f286184090a43c7d29ef0f1a6c62b9ab9480d3c46",
+        "original_state": "invalid",
+        "new_state": "not_attempted",
+        "original_accepted": false,
+        "new_accepted": false,
+        "original_target_call_saved": true,
+        "new_target_call_saved": false,
+        "original_flags": [
+          "IEEE_DIVIDE_BY_ZERO"
+        ],
+        "new_flags": [],
+        "byte_matches": {
+          "sent.in": false,
+          "surface.txt": true,
+          "before.txt": true,
+          "effective.def": true,
+          "step_001.txt": true,
+          "step_002.txt": true,
+          "step_003.txt": true,
+          "step_004.txt": true,
+          "step_005.txt": true,
+          "step_006.txt": true,
+          "step_007.txt": true,
+          "step_008.txt": null,
+          "step_009.txt": null,
+          "step_010.txt": null,
+          "step_011.txt": null,
+          "polar.txt": false,
+          "pressure.txt": null,
+          "cleared.txt": null,
+          "boundary_layer.txt": null
+        },
+        "elapsed_s": 652.9717636999994
+      },
+      {
+        "original_case_index": 6,
+        "target_id": "d538f6b99b6712a23da1947fa144771a4ec53cfeffa5c333f61acb32d1b5da54",
+        "original_result_sha256": "9181b8f9e800e4d33b79a3637b7d56fdf9753cc26501e520be36011d33281684",
+        "new_result_sha256": "a97ad08953e65b7f82b0464ad41b3f2394e2341f0740df063f58f1f0664df2f4",
+        "original_settings_sha256": "1400b63bc62ba1710e77e8d486885ab7b313a4399872495acf7d0c5d851811dc",
+        "original_state": "invalid",
+        "new_state": "saved_target",
+        "original_accepted": false,
+        "new_accepted": true,
+        "original_target_call_saved": true,
+        "new_target_call_saved": true,
+        "original_flags": [
+          "IEEE_DIVIDE_BY_ZERO"
+        ],
+        "new_flags": [],
+        "byte_matches": {
+          "sent.in": true,
+          "surface.txt": true,
+          "before.txt": true,
+          "effective.def": true,
+          "step_001.txt": true,
+          "polar.txt": true,
+          "pressure.txt": true,
+          "cleared.txt": true,
+          "boundary_layer.txt": true
+        },
+        "elapsed_s": 96.958822399989
+      },
+      {
+        "original_case_index": 7,
+        "target_id": "cbc3f48f32ba5a17aab77e29e8ed28f0b958a4e2b6ff19c9408de8f92f1643f5",
+        "original_result_sha256": "a104a6d121f581ca00a484b9a134ed790de77e9b832889b20bf4cb9108288c0b",
+        "new_result_sha256": "086c0c7d9002596c9a832d5bfd34cdd70fdab99ccddb72546819de0b758ba1e5",
+        "original_settings_sha256": "274365ec32afde956f0d5d9a8d78de4cbe4340978b742e3382561c7c68b4cc5f",
+        "original_state": "invalid",
+        "new_state": "saved_target",
+        "original_accepted": false,
+        "new_accepted": true,
+        "original_target_call_saved": true,
+        "new_target_call_saved": true,
+        "original_flags": [
+          "IEEE_DIVIDE_BY_ZERO"
+        ],
+        "new_flags": [],
+        "byte_matches": {
+          "sent.in": true,
+          "surface.txt": true,
+          "before.txt": true,
+          "effective.def": true,
+          "step_001.txt": true,
+          "step_002.txt": true,
+          "step_003.txt": true,
+          "step_004.txt": true,
+          "step_005.txt": true,
+          "polar.txt": true,
+          "pressure.txt": true,
+          "cleared.txt": true,
+          "boundary_layer.txt": true
+        },
+        "elapsed_s": 21.522391799997422
+      },
+      {
+        "original_case_index": 13,
+        "target_id": "676afeee9b8987ff84ac03a8ef854dc9cb30d118b4c9ebf06b606dcba5908d08",
+        "original_result_sha256": "fd0736ee04da971292b5a814c7ca53bf150dbf0d4f6b9765495a92aaa9694e20",
+        "new_result_sha256": "c08e38ed91d8c519e9f5cab59425e6b81aae8e4e13fb094a1704d5d735de624f",
+        "original_settings_sha256": "a903ee89567f7335f2dc9cfc0566a82c995059894afd8237e1f8c617a3d8a178",
+        "original_state": "invalid",
+        "new_state": "saved_target",
+        "original_accepted": false,
+        "new_accepted": true,
+        "original_target_call_saved": true,
+        "new_target_call_saved": true,
+        "original_flags": [
+          "IEEE_DIVIDE_BY_ZERO"
+        ],
+        "new_flags": [],
+        "byte_matches": {
+          "sent.in": true,
+          "surface.txt": true,
+          "before.txt": true,
+          "effective.def": true,
+          "step_001.txt": true,
+          "polar.txt": true,
+          "pressure.txt": true,
+          "cleared.txt": true,
+          "boundary_layer.txt": true
+        },
+        "elapsed_s": 23.206565500004217
+      },
+      {
+        "original_case_index": 15,
+        "target_id": "de03005860b363dd67b44e3ddf89d7fa2c467cf9733434678ff28a37862dff9a",
+        "original_result_sha256": "7f055eadd5139224f0f8f6e8f7cea0e7f819cb4816be30f4ed69fc526c183caf",
+        "new_result_sha256": "0daf4ab6fa9f711026021ae2bf1a6992cfbe7c30099c78d26ca93d570ce5f7fb",
+        "original_settings_sha256": "ef59aeb9a5156e2ac7c2b8e288ecaf6fcd2cc6b86b50ada381f719be2588a503",
+        "original_state": "invalid",
+        "new_state": "saved_target",
+        "original_accepted": false,
+        "new_accepted": true,
+        "original_target_call_saved": true,
+        "new_target_call_saved": true,
+        "original_flags": [
+          "IEEE_DIVIDE_BY_ZERO"
+        ],
+        "new_flags": [],
+        "byte_matches": {
+          "sent.in": true,
+          "surface.txt": true,
+          "before.txt": true,
+          "effective.def": true,
+          "step_001.txt": true,
+          "step_002.txt": true,
+          "step_003.txt": true,
+          "step_004.txt": true,
+          "step_005.txt": true,
+          "polar.txt": true,
+          "pressure.txt": true,
+          "cleared.txt": true,
+          "boundary_layer.txt": true
+        },
+        "elapsed_s": 92.74383829999715
+      },
+      {
+        "original_case_index": 9,
+        "target_id": "e0a7d51a054f241e9a09756a1bc13eda9f096f13f5c70326f7cc2f2f4c353ec9",
+        "original_result_sha256": "d8073da99d9cdf2c5c64df2319a5e1802330109a8425e076c1ed95dbe08b26ef",
+        "new_result_sha256": "c40a21c99fc8d18440c557387298e826a6ccf11560126739b01d92470fd231aa",
+        "original_settings_sha256": "5f8b710e6dee06417f936f0a87a610e8758599d1356804f23d96f51f00977690",
+        "original_state": "nonconverged",
+        "new_state": "nonconverged",
+        "original_accepted": false,
+        "new_accepted": false,
+        "original_target_call_saved": false,
+        "new_target_call_saved": false,
+        "original_flags": [
+          "IEEE_DIVIDE_BY_ZERO"
+        ],
+        "new_flags": [],
+        "byte_matches": {
+          "sent.in": true,
+          "surface.txt": true,
+          "before.txt": true,
+          "effective.def": true,
+          "step_001.txt": true,
+          "polar.txt": true,
+          "pressure.txt": null,
+          "cleared.txt": null,
+          "boundary_layer.txt": null
+        },
+        "elapsed_s": 109.00589010000112
+      }
+    ],
+    "complete": true,
+    "accepted_targets": 5,
+    "source_build_repeatable": true
+  },
+  "independent_evidence_check": {
+    "checks": 395,
+    "issue_count": 0,
+    "issues": [],
+    "accepted_targets": 5,
+    "unresolved_saved_target_comparisons": [
+      4
+    ],
+    "training_gate": "blocked",
+    "stage_comparisons": [
+      {
+        "original_case_index": 2,
+        "alpha_deg": 10,
+        "role": "target",
+        "new_state": "saved",
+        "original_elapsed_s": 64.83672940000542,
+        "new_elapsed_s": 119.99204599999939,
+        "original_last_iteration": 11,
+        "new_last_iteration": 11,
+        "logged_residual_prefix_equal": true
+      },
+      {
+        "original_case_index": 4,
+        "alpha_deg": 0,
+        "role": "seed",
+        "new_state": "saved",
+        "original_elapsed_s": 51.999633400002494,
+        "new_elapsed_s": 91.25059660000261,
+        "original_last_iteration": 8,
+        "new_last_iteration": 8,
+        "logged_residual_prefix_equal": true
+      },
+      {
+        "original_case_index": 4,
+        "alpha_deg": 1,
+        "role": "seed",
+        "new_state": "saved",
+        "original_elapsed_s": 65.04652040000656,
+        "new_elapsed_s": 96.88575529999798,
+        "original_last_iteration": 12,
+        "new_last_iteration": 12,
+        "logged_residual_prefix_equal": true
+      },
+      {
+        "original_case_index": 4,
+        "alpha_deg": 2,
+        "role": "seed",
+        "new_state": "saved",
+        "original_elapsed_s": 65.07200850002118,
+        "new_elapsed_s": 76.35274510001182,
+        "original_last_iteration": 12,
+        "new_last_iteration": 12,
+        "logged_residual_prefix_equal": true
+      },
+      {
+        "original_case_index": 4,
+        "alpha_deg": 3,
+        "role": "seed",
+        "new_state": "saved",
+        "original_elapsed_s": 49.37681139999768,
+        "new_elapsed_s": 60.993773200010764,
+        "original_last_iteration": 9,
+        "new_last_iteration": 9,
+        "logged_residual_prefix_equal": true
+      },
+      {
+        "original_case_index": 4,
+        "alpha_deg": 4,
+        "role": "seed",
+        "new_state": "saved",
+        "original_elapsed_s": 54.21982329999446,
+        "new_elapsed_s": 85.2908948000113,
+        "original_last_iteration": 10,
+        "new_last_iteration": 10,
+        "logged_residual_prefix_equal": true
+      },
+      {
+        "original_case_index": 4,
+        "alpha_deg": 5,
+        "role": "seed",
+        "new_state": "saved",
+        "original_elapsed_s": 48.53934979997575,
+        "new_elapsed_s": 65.14125739999872,
+        "original_last_iteration": 9,
+        "new_last_iteration": 9,
+        "logged_residual_prefix_equal": true
+      },
+      {
+        "original_case_index": 4,
+        "alpha_deg": 6,
+        "role": "seed",
+        "new_state": "saved",
+        "original_elapsed_s": 43.32937209997908,
+        "new_elapsed_s": 56.59033690000069,
+        "original_last_iteration": 8,
+        "new_last_iteration": 8,
+        "logged_residual_prefix_equal": true
+      },
+      {
+        "original_case_index": 4,
+        "alpha_deg": 7,
+        "role": "seed",
+        "new_state": "timeout",
+        "original_elapsed_s": 88.55525079998188,
+        "new_elapsed_s": 120.07749929999409,
+        "original_last_iteration": 17,
+        "new_last_iteration": 16,
+        "logged_residual_prefix_equal": true
+      },
+      {
+        "original_case_index": 6,
+        "alpha_deg": -4,
+        "role": "target",
+        "new_state": "saved",
+        "original_elapsed_s": 72.5211444000015,
+        "new_elapsed_s": 96.71614340000087,
+        "original_last_iteration": 86,
+        "new_last_iteration": 86,
+        "logged_residual_prefix_equal": true
+      },
+      {
+        "original_case_index": 7,
+        "alpha_deg": 0,
+        "role": "seed",
+        "new_state": "saved",
+        "original_elapsed_s": 2.5627756000030786,
+        "new_elapsed_s": 2.4773176000016974,
+        "original_last_iteration": 14,
+        "new_last_iteration": 14,
+        "logged_residual_prefix_equal": true
+      },
+      {
+        "original_case_index": 7,
+        "alpha_deg": -1,
+        "role": "seed",
+        "new_state": "saved",
+        "original_elapsed_s": 2.547714799991809,
+        "new_elapsed_s": 3.692621499998495,
+        "original_last_iteration": 19,
+        "new_last_iteration": 19,
+        "logged_residual_prefix_equal": true
+      },
+      {
+        "original_case_index": 7,
+        "alpha_deg": -2,
+        "role": "seed",
+        "new_state": "saved",
+        "original_elapsed_s": 2.9715899000002537,
+        "new_elapsed_s": 4.060607799998252,
+        "original_last_iteration": 23,
+        "new_last_iteration": 23,
+        "logged_residual_prefix_equal": true
+      },
+      {
+        "original_case_index": 7,
+        "alpha_deg": -3,
+        "role": "seed",
+        "new_state": "saved",
+        "original_elapsed_s": 2.6326595000282396,
+        "new_elapsed_s": 3.7109687000047415,
+        "original_last_iteration": 19,
+        "new_last_iteration": 19,
+        "logged_residual_prefix_equal": true
+      },
+      {
+        "original_case_index": 7,
+        "alpha_deg": -4,
+        "role": "target",
+        "new_state": "saved",
+        "original_elapsed_s": 4.939645600010408,
+        "new_elapsed_s": 7.313508199993521,
+        "original_last_iteration": 44,
+        "new_last_iteration": 44,
+        "logged_residual_prefix_equal": true
+      },
+      {
+        "original_case_index": 13,
+        "alpha_deg": 4,
+        "role": "target",
+        "new_state": "saved",
+        "original_elapsed_s": 25.937799999985145,
+        "new_elapsed_s": 22.967587400009506,
+        "original_last_iteration": 9,
+        "new_last_iteration": 9,
+        "logged_residual_prefix_equal": true
+      },
+      {
+        "original_case_index": 15,
+        "alpha_deg": 0,
+        "role": "seed",
+        "new_state": "saved",
+        "original_elapsed_s": 28.086894099978963,
+        "new_elapsed_s": 26.964583900000434,
+        "original_last_iteration": 12,
+        "new_last_iteration": 12,
+        "logged_residual_prefix_equal": true
+      },
+      {
+        "original_case_index": 15,
+        "alpha_deg": 1,
+        "role": "seed",
+        "new_state": "saved",
+        "original_elapsed_s": 16.690373000019463,
+        "new_elapsed_s": 16.673862700001337,
+        "original_last_iteration": 10,
+        "new_last_iteration": 10,
+        "logged_residual_prefix_equal": true
+      },
+      {
+        "original_case_index": 15,
+        "alpha_deg": 2,
+        "role": "seed",
+        "new_state": "saved",
+        "original_elapsed_s": 18.906920699984767,
+        "new_elapsed_s": 18.74021289999655,
+        "original_last_iteration": 12,
+        "new_last_iteration": 12,
+        "logged_residual_prefix_equal": true
+      },
+      {
+        "original_case_index": 15,
+        "alpha_deg": 3,
+        "role": "seed",
+        "new_state": "saved",
+        "original_elapsed_s": 14.721155199978966,
+        "new_elapsed_s": 14.91727579999133,
+        "original_last_iteration": 8,
+        "new_last_iteration": 8,
+        "logged_residual_prefix_equal": true
+      },
+      {
+        "original_case_index": 15,
+        "alpha_deg": 4,
+        "role": "target",
+        "new_state": "saved",
+        "original_elapsed_s": 14.56490009999834,
+        "new_elapsed_s": 15.050078299987945,
+        "original_last_iteration": 7,
+        "new_last_iteration": 7,
+        "logged_residual_prefix_equal": true
+      },
+      {
+        "original_case_index": 9,
+        "alpha_deg": -4,
+        "role": "target",
+        "new_state": "nonconverged",
+        "original_elapsed_s": 73.07813909999095,
+        "new_elapsed_s": 108.74303370001144,
+        "original_last_iteration": 200,
+        "new_last_iteration": 200,
+        "logged_residual_prefix_equal": true
+      }
+    ],
+    "scope": "Independent stdlib integrity and exact saved-output comparisons; not an aerodynamic error bound",
+    "paired_summary_sha256": "1251628f0e1e3d631784c81e64a938567c664cd5dcbfc452a4f56719a4b557e2"
+  },
+  "tests_passed": 109,
+  "training_gate": "blocked",
+  "numerical_accuracy": "unresolved",
+  "original_study_reclassified": false,
+  "graph_scope": {
+    "python_files": 42,
+    "nodes_before": 244,
+    "nodes_after": 495,
+    "edges_after": 1413,
+    "code_structure_refreshed": true,
+    "documentation_semantics_current": false,
+    "semantic_llm_tokens": 0,
+    "graph_sha256": "36c5cef5d1f48f371e6a35f2575dba0d8fc9df0fb078ad86fed8a80103b1f454"
+  }
+}
