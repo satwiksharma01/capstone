@@ -153,7 +153,7 @@ def run_cell(case, executable, output):
     (output/'input.in').write_text(case['input_script'], encoding='ascii', newline='\n')
     write_json(output/'settings.json', case | {'geometry_sha256': digest(geometry), 'training_gate': 'blocked',
                'mach': 0, 'ncrit': 9, 'xtr': [1, 1], 'points_per_side': 81, 'wake_length_chords': 1,
-               'reynolds_type': 1, 'mach_type': 1, 'refined_area_density_ratio': 1,
+               'reynolds_type': 1, 'mach_type': 1, 'refined_area_density_ratio': case.get('refined_area_density_ratio', 1),
                'timing_interpretation': 'Includes unbuffered I/O and watchdog polling; not a speed benchmark.'})
     result = {key: case[key] for key in ('target_id', 'designation', 'reynolds', 'alpha_deg', 'panels',
                                        'wake_token', 'initialization', 'vacc', 'iterations', 'stage_timeout_s')}
