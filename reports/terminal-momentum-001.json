@@ -1,0 +1,50 @@
+{
+  "source_sha256": "4be4366370565ddc52745cef53c2ec8149cce22dc4ffb7f7451c4c62fcbebd6d",
+  "cases": [
+    {
+      "label": "N800_R2",
+      "source_sha256": "5d9b45dc1e346e6b588969e7dc4183b1e90a32c9cbf381a10bbde05b5d36488f",
+      "terminal_momentum_residual": -8.838992905657594e-13,
+      "final_mass_slope": 0.0018893053268935096,
+      "endpoint_ue": 0.9922444026649989,
+      "endpoint_theta": 0.02125637524121973,
+      "previous_ue": 0.9928138682091509,
+      "previous_theta": 0.02121863108365599
+    },
+    {
+      "label": "N1600_R2",
+      "source_sha256": "43b7777d11fe98a76e9886c7f718ac071e12efd42c127bcd388161e281f6491d",
+      "terminal_momentum_residual": -1.1594925020119717e-10,
+      "final_mass_slope": -0.7093664409875423,
+      "endpoint_ue": 1.4779968084309418,
+      "endpoint_theta": 0.006290564213213535,
+      "previous_ue": 1.1257162101635019,
+      "previous_theta": 0.014437693045649189
+    },
+    {
+      "label": "N1600_R4",
+      "source_sha256": "72f3e1834d7da6654cc8ca3abd8a4bd441abcbbd5e5ccca9a3fc2d74532c1af8",
+      "terminal_momentum_residual": -1.1969591984239969e-15,
+      "final_mass_slope": 0.002966311433464839,
+      "endpoint_ue": 0.9916415148143907,
+      "endpoint_theta": 0.021295236661198067,
+      "previous_ue": 0.9926042989001926,
+      "previous_theta": 0.021231316065720023
+    },
+    {
+      "label": "N1600_R8",
+      "source_sha256": "9906885901890d42ba5eed07f86d16b90fa859be20e2b15ccfd5432b32578fae",
+      "terminal_momentum_residual": 1.671340843500957e-11,
+      "final_mass_slope": -0.8551728012002119,
+      "endpoint_ue": 1.5919515135609,
+      "endpoint_theta": 0.005022640175597616,
+      "previous_ue": 1.150519623054299,
+      "previous_theta": 0.013507033525186219
+    }
+  ],
+  "analytic_constant_shape_controls": 2,
+  "scope": "Selected terminal momentum residual at Mach0 and wake wall-friction zero, using full displacement-shape ratio; no assertion about global residual, unique branch or numerical accuracy.",
+  "numerical_error_bound": null,
+  "numerical_accuracy_gate": "unresolved",
+  "training_gate": "blocked"
+}
