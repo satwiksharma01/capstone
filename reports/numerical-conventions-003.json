@@ -1,0 +1,126 @@
+{
+  "checks": 185,
+  "issues": [],
+  "results": [
+    {
+      "path": "E:\\my projects\\capstone\\data\\raw\\stability-study-002\\case_0004\\step_001.txt",
+      "source_sha256": "0f1e80afce6f73e1108cefb46eca6baf816970e555118fd515fe2414967d0b00",
+      "requested_alpha_deg": 0,
+      "CL_integral": -1.3594992980789237e-13,
+      "CM_integral": 3.34426767445399e-14,
+      "observed_CL": -1.360809522791412e-13,
+      "observed_CM": 3.343823360467735e-14,
+      "absolute_residuals": {
+        "CL": 1.3102247124881952e-16,
+        "CM": 4.4431398625535655e-18
+      },
+      "arithmetic_allowance": 1.136868377229085e-11,
+      "surface_pressure_drag_integral": 0.0005274392300951155,
+      "reported_viscous_CDp": 0.0008757958847957141,
+      "absolute_lift_term_sum": 0.3055629275619487,
+      "relative_pressure_sum_condition_indicator": 2247613720681.816,
+      "conditioning_scope": "Selected exported pressure integration only; not panel-matrix or nonlinear-solver conditioning."
+    },
+    {
+      "path": "E:\\my projects\\capstone\\data\\raw\\stability-study-002\\case_0004\\step_011.txt",
+      "source_sha256": "9daf810886158410d115b051b164b529ae25129aef94971bcfa3a02f26b79b7f",
+      "requested_alpha_deg": 10,
+      "CL_integral": 1.048872541517116,
+      "CM_integral": 0.00823981587233674,
+      "observed_CL": 1.0488725415171172,
+      "observed_CM": 0.008239815872336697,
+      "absolute_residuals": {
+        "CL": 1.1102230246251565e-15,
+        "CM": 4.336808689942018e-17
+      },
+      "arithmetic_allowance": 1.4768082849288516e-11,
+      "surface_pressure_drag_integral": 0.009886541423247242,
+      "reported_viscous_CDp": 0.014864864942245362,
+      "absolute_lift_term_sum": 1.0690686490276136,
+      "relative_pressure_sum_condition_indicator": 1.0192550636145792,
+      "conditioning_scope": "Selected exported pressure integration only; not panel-matrix or nonlinear-solver conditioning."
+    },
+    {
+      "path": "E:\\my projects\\capstone\\data\\raw\\stability-study-002\\case_0013\\step_001.txt",
+      "source_sha256": "5fbee37c983b91e7fb7016263dfc0c9a9ba030eaa36215bee51a591431a6e4a6",
+      "requested_alpha_deg": 4,
+      "CL_integral": 0.7171053791884556,
+      "CM_integral": -0.056711544569084706,
+      "observed_CL": 0.7171053791884571,
+      "observed_CM": -0.0567115445690847,
+      "absolute_residuals": {
+        "CL": 1.4432899320127035e-15,
+        "CM": 6.938893903907228e-18
+      },
+      "arithmetic_allowance": 1.136868377229085e-11,
+      "surface_pressure_drag_integral": 0.0012151274958156835,
+      "reported_viscous_CDp": 0.0023565732218638552,
+      "absolute_lift_term_sum": 0.7280023084094421,
+      "relative_pressure_sum_condition_indicator": 1.015195715354023,
+      "conditioning_scope": "Selected exported pressure integration only; not panel-matrix or nonlinear-solver conditioning."
+    },
+    {
+      "path": "E:\\my projects\\capstone\\data\\raw\\stability-study-002\\case_0015\\step_005.txt",
+      "source_sha256": "59b463bd49e7a4e13fec5487374ef7f489015d35a27de67bf2b25875b7b70200",
+      "requested_alpha_deg": 4,
+      "CL_integral": 0.7171069437409999,
+      "CM_integral": -0.05671186545025776,
+      "observed_CL": 0.7171069437409999,
+      "observed_CM": -0.056711865450257644,
+      "absolute_residuals": {
+        "CL": 0.0,
+        "CM": 1.1796119636642288e-16
+      },
+      "arithmetic_allowance": 1.136868377229085e-11,
+      "surface_pressure_drag_integral": 0.0012151201995055233,
+      "reported_viscous_CDp": 0.002356823631462804,
+      "absolute_lift_term_sum": 0.728003738600968,
+      "relative_pressure_sum_condition_indicator": 1.0151954948352915,
+      "conditioning_scope": "Selected exported pressure integration only; not panel-matrix or nonlinear-solver conditioning."
+    },
+    {
+      "path": "E:\\my projects\\capstone\\data\\raw\\transition-coverage-001\\case_0001\\step_001.txt",
+      "source_sha256": "532caf518ba6a15f4e442e472be2af0d5e66b4c43121f4d60beeffb8e3e27575",
+      "requested_alpha_deg": -4,
+      "CL_integral": 0.14412067129767572,
+      "CM_integral": -0.09433840196020205,
+      "observed_CL": 0.1441206712976755,
+      "observed_CM": -0.09433840196020199,
+      "absolute_residuals": {
+        "CL": 2.220446049250313e-16,
+        "CM": 5.551115123125783e-17
+      },
+      "arithmetic_allowance": 5.684341886113113e-12,
+      "surface_pressure_drag_integral": 0.038112810885724255,
+      "reported_viscous_CDp": 0.03863657761232851,
+      "absolute_lift_term_sum": 0.5443860564906836,
+      "relative_pressure_sum_condition_indicator": 3.7772933722066493,
+      "conditioning_scope": "Selected exported pressure integration only; not panel-matrix or nonlinear-solver conditioning."
+    },
+    {
+      "path": "E:\\my projects\\capstone\\data\\raw\\density-stability-001\\case_0002\\step_001.txt",
+      "source_sha256": "5d9b45dc1e346e6b588969e7dc4183b1e90a32c9cbf381a10bbde05b5d36488f",
+      "requested_alpha_deg": -4,
+      "CL_integral": 0.14429697638852287,
+      "CM_integral": -0.09437050148447153,
+      "observed_CL": 0.14429697638852296,
+      "observed_CM": -0.09437050148447149,
+      "absolute_residuals": {
+        "CL": 8.326672684688674e-17,
+        "CM": 4.163336342344337e-17
+      },
+      "arithmetic_allowance": 5.684341886113113e-12,
+      "surface_pressure_drag_integral": 0.03805364368553795,
+      "reported_viscous_CDp": 0.038610865115918776,
+      "absolute_lift_term_sum": 0.544212155514102,
+      "relative_pressure_sum_condition_indicator": 3.771473035227006,
+      "conditioning_scope": "Selected exported pressure integration only; not panel-matrix or nonlinear-solver conditioning."
+    }
+  ],
+  "method": "Independent body-axis pressure integration of saved current-call fields.\n\nFor a CCW contour, dF=(-Cp dy,Cp dx). Integrate body forces first,\nthen rotate once using the requested angle in degrees. Two-point Gaussian\nquadrature integrates linear-panel Cp times linear moment arms exactly.\nThis differs from the solver's per-panel wind-axis/DG moment formulation.\nSelected arithmetic agreement is not a flow-solution error bound.\n",
+  "limits": "Selected exported-pressure force/moment agreement and rotation at stated angles. Does not independently validate ALFA degree conversion inside the flow solution. The selected arithmetic tolerance does not establish coverage of printed-node perturbations. No numerical-flow, matrix-conditioning bound or physical-validation claim.",
+  "numerical_error_bound": null,
+  "numerical_accuracy_gate": "unresolved",
+  "training_gate": "blocked",
+  "independent_review": "Signs, axes, Gaussian weights and cancellation indicator checked. Input-boundary and print-propagation claims explicitly limited."
+}

@@ -1,0 +1,15 @@
+# Independent pressure-field integration checks003
+
+Recorded 2026-10-17. **Six selected current fields pass185 checks with0 issues. Numerical accuracy remains unresolved; training stays blocked.**
+
+The standard-library checker independently reconstructs body forces from dF=(-Cp dy,Cp dx) on the counterclockwise contour, then rotates the total force once using the stated requested angle. Two-point Gaussian quadrature integrates linear-panel Cp times linear moment arms exactly in exact arithmetic, with clockwise moment about(0.25,0). This differs from the archived solver's per-panel wind-axis and DG moment formulation.
+
+Selected fields span NACA0008 at0/10 degrees,2412 at4 degrees under two initializations, and6208 at−4 degrees under two mesh procedures. Only complete current converged schema1 fields are used. Original node identities, projected geometry, raw Cp/flow correspondence, missing values and current-call flags are independently checked; no solver or compiler is run. All source field hashes are retained.
+
+Maximum absolute CL/CM agreement residual is1.4432899320127035e-15. Five deliberately interpreting degrees as radians force rotations fail the selected agreement test. The arithmetic tolerance is gamma_(32N) times the stated absolute summand scale, where gamma_k=k*epsilon/(1-k*epsilon). It is a selected test tolerance, **not a certified bound or a propagation calculation for printed-node perturbations**. No aerodynamic acceptance budget is used to make these checks pass.
+
+The near-zero-lift0008 field integrates to CL−1.3594992980789237e-13, with an absolute pressure-lift summand sum whose ratio to |CL| is about2.25e12. This observed cancellation indicator explains why relative lift error near zero is ill-conditioned; the project uses an absolute CL target. It describes this exported pressure sum, not the panel matrix, nonlinear solver or prediction uncertainty.
+
+A focused independent review confirmed signs, axes, Gaussian weights and cancellation interpretation. It required limiting the conclusion: these checks verify the **exported-pressure force rotation at the stated angles** and do not independently establish ALFA degree conversion inside the flow solution. That input-boundary requirement remains open. Printed-node propagation, actual format boundaries, Reynolds-input/length invariance and matrix/nonlinear conditioning also need their own evidence. Local synthetic nonunit force/moment scaling was verified separately in[numerical-conventions-002.md](numerical-conventions-002.md).
+
+Direct surface-pressure drag is recorded separately from reported viscous polar CDp, which is CD−CDF in the archived reporting path. They are not required to agree or combined into a numerical bound. Raw initial and reviewed narrative records, checker and independent primitive helper are in`data/raw/numerical-conventions-003/audit-workspace`; original numerical rows remain unchanged. These checks support local equation/convention verification without releasing the training or full-scope accuracy gate.

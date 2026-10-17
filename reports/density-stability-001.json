@@ -1,0 +1,441 @@
+{
+  "checks": 3743,
+  "issues": [],
+  "details": [
+    {
+      "directory": "case_0001",
+      "target_id": "d9bff47c20bc3d15a67b0e635f4461f6a93497e764a01cd3d2caaedcba5910b9",
+      "designation": "6208",
+      "panels": 800,
+      "wake_token": "256",
+      "initialization": "cold",
+      "vacc": 0,
+      "effective_vacc": 0.0,
+      "target_state": "nonconverged",
+      "accepted": false,
+      "target_attempted": true,
+      "setup_state": "valid",
+      "finalization_state": "valid",
+      "return_code": 0,
+      "right_censored": false,
+      "elapsed_s": 246.37447690000045,
+      "saved_target_step": false,
+      "saved_target_step_rejected_as_procedure": false,
+      "observed_finalization_ieee_flags": [],
+      "ieee_flag_origin": null,
+      "total_logged_iterations": 200,
+      "target_elapsed_s": 246.14472749999914,
+      "target_logged_iterations": 200,
+      "high_precision_coefficients": null,
+      "steps": [
+        {
+          "step_id": "step_001",
+          "role": "target",
+          "alpha_deg": -4,
+          "state": "nonconverged",
+          "accepted": false,
+          "right_censored": false,
+          "rejection_reason": null,
+          "last_logged_iteration": 200,
+          "last_logged_rms": 0.9965,
+          "last_logged_rms_token": "0.9965E+00",
+          "iteration_budget_completed": true,
+          "elapsed_s": 246.14472749999914,
+          "raw_export_parse_error": null,
+          "raw_current_export_flags": {
+            "ready": true,
+            "viscous": true,
+            "wake": true,
+            "pointers": true,
+            "initialized": true,
+            "raw_converged": false,
+            "converged": false,
+            "flow_available": false
+          },
+          "raw_export_residual": {
+            "rms": 0.9965129804328939,
+            "maximum": -0.8378522769546968,
+            "relaxation": 0.23336877099038336
+          },
+          "raw_missing_flow_counts": {
+            "SFLOW": 0,
+            "WFLOW": 0
+          },
+          "raw_coefficients_present": false,
+          "measurement": {
+            "wake": {
+              "requested_span": 1.0009107861247954,
+              "measured_span": 1.0009107861248308,
+              "span_residual": 3.530509218307998e-14,
+              "first_spacing_s": 0.0015242773223520523,
+              "endpoint": {
+                "s": 3.048404854533342,
+                "x": 1.9965980938044652,
+                "y": -0.09307557342016383,
+                "x_over_chord": 1.9960116565569308,
+                "y_over_chord": -0.0894936482754991,
+                "index": 256
+              }
+            },
+            "transition_windows": null,
+            "cp_identity_check": null,
+            "surface_flow_count": 0,
+            "missing_surface_flow_count": 0,
+            "wake_flow_count": 0,
+            "missing_wake_flow_count": 0,
+            "max_cp_identity_residual": null,
+            "theta_nonpositive_count": 0,
+            "flags": {
+              "ready": true,
+              "viscous": true,
+              "wake": true,
+              "pointers": true,
+              "initialized": true,
+              "raw_converged": false,
+              "converged": false,
+              "flow_available": false
+            },
+            "counts": [
+              800,
+              256,
+              256
+            ],
+            "geometry": {
+              "xle": -0.0009046141606412246,
+              "yle": 0.0035149868980947304,
+              "xte": 1.0,
+              "yte": 0.0,
+              "chord": 1.0009107861247954,
+              "wake_length": 1.0,
+              "target_span": 1.0009107861247954
+            },
+            "residual": {
+              "rms": 0.9965129804328939,
+              "maximum": -0.8378522769546968,
+              "relaxation": 0.23336877099038336
+            },
+            "metadata_print_rounding_radii": {
+              "GEOMETRY": [
+                "5E-21",
+                "5E-20",
+                "5E-17",
+                "5E-17",
+                "5E-17",
+                "5E-17",
+                "5E-17"
+              ],
+              "REQUESTED": [
+                "5E-12",
+                "5E-17",
+                "5E-17",
+                "5E-17",
+                "5E-17",
+                "5E-17"
+              ],
+              "SOLVED": [
+                "5E-17",
+                "5E-12",
+                "5E-17",
+                "5E-17",
+                "5E-18"
+              ],
+              "RESIDUAL": [
+                "5E-18",
+                "5E-18",
+                "5E-18"
+              ]
+            },
+            "array_max_print_rounding_radii": {
+              "PANEL": [
+                "5E-17",
+                "5E-17",
+                "5E-19",
+                "5E-17",
+                "5E-19"
+              ],
+              "WAKE": [
+                "5E-17",
+                "5E-17",
+                "5E-19",
+                "5E-17",
+                "5E-19"
+              ]
+            }
+          },
+          "high_precision_coefficients": null
+        }
+      ],
+      "geometry_sha256": "922ede2d2e40fd679d7cea3d84e50f661e35b04cb8159d5028711617a84e41c1",
+      "surface_sha256": "db8031b9541c7be484df5f2ddabcde9d181a1ae0419058ae28278414f0fd61ae",
+      "operative_geometry": {
+        "xle": -0.0009046141606412246,
+        "yle": 0.0035149868980947304,
+        "xte": 1.0,
+        "yte": 0.0,
+        "chord": 1.0009107861247954,
+        "wake_length": 1.0,
+        "target_span": 1.0009107861247954
+      },
+      "operative_panels_sha256": "8d52c44d25dd8e7c68f078f8d5c42ac3f7c16defb6c394a3ebd4e24e49457802",
+      "R": 1.5
+    },
+    {
+      "directory": "case_0002",
+      "target_id": "8998881bc7d72912e6d3a0546e6449a68804f5517f23178ead7e0f295382a4b8",
+      "designation": "6208",
+      "panels": 800,
+      "wake_token": "256",
+      "initialization": "cold",
+      "vacc": 0,
+      "effective_vacc": 0.0,
+      "target_state": "saved_target",
+      "accepted": true,
+      "target_attempted": true,
+      "setup_state": "valid",
+      "finalization_state": "valid",
+      "return_code": 0,
+      "right_censored": false,
+      "elapsed_s": 151.78741440000158,
+      "saved_target_step": true,
+      "saved_target_step_rejected_as_procedure": false,
+      "observed_finalization_ieee_flags": [],
+      "ieee_flag_origin": null,
+      "total_logged_iterations": 123,
+      "target_elapsed_s": 151.46270600000207,
+      "target_logged_iterations": 123,
+      "high_precision_coefficients": {
+        "CL": 0.14429697638852296,
+        "CD": 0.041515544996208506,
+        "CDp": 0.038610865115918776,
+        "CM": -0.09437050148447149,
+        "top_xtr": 0.8183741341239579,
+        "bot_xtr": 0.017996981865206048
+      },
+      "steps": [
+        {
+          "step_id": "step_001",
+          "role": "target",
+          "alpha_deg": -4,
+          "state": "saved",
+          "accepted": true,
+          "right_censored": false,
+          "rejection_reason": null,
+          "last_logged_iteration": 123,
+          "last_logged_rms": 7.321e-05,
+          "last_logged_rms_token": "0.7321E-04",
+          "iteration_budget_completed": false,
+          "elapsed_s": 151.46270600000207,
+          "raw_export_parse_error": null,
+          "raw_current_export_flags": {
+            "ready": true,
+            "viscous": true,
+            "wake": true,
+            "pointers": true,
+            "initialized": true,
+            "raw_converged": true,
+            "converged": true,
+            "flow_available": true
+          },
+          "raw_export_residual": {
+            "rms": 7.320973077708702e-05,
+            "maximum": -0.0012288803930137627,
+            "relaxation": 1.0
+          },
+          "raw_missing_flow_counts": {
+            "SFLOW": 0,
+            "WFLOW": 0
+          },
+          "raw_coefficients_present": true,
+          "measurement": {
+            "wake": {
+              "requested_span": 1.000910784601166,
+              "measured_span": 1.000910959546227,
+              "span_residual": 1.7494506110438124e-07,
+              "first_spacing_s": 0.0016680817187668673,
+              "endpoint": {
+                "s": 3.0484041821818497,
+                "x": 1.9965983434413879,
+                "y": -0.09307409362670237,
+                "x_over_chord": 1.9960118994018394,
+                "y_over_chord": -0.08949220123473103,
+                "index": 256
+              }
+            },
+            "transition_windows": {
+              "upper": {
+                "transition_x_over_chord": 0.8183741341239579,
+                "transition_ibl": 309,
+                "trailing_edge_ibl": 361,
+                "range": [
+                  0.8183741341239579,
+                  0.8483741341239579
+                ],
+                "nodes": 8,
+                "adjacent_pair_count": 7,
+                "max_velocity_step": 0.00406115928146189,
+                "velocity_step_indices": [
+                  49,
+                  48
+                ],
+                "max_hk_drop": 0.10568550842796753,
+                "hk_drop_indices": [
+                  50,
+                  49
+                ]
+              },
+              "lower": {
+                "transition_x_over_chord": 0.017996981865206048,
+                "transition_ibl": 70,
+                "trailing_edge_ibl": 441,
+                "range": [
+                  0.017996981865206048,
+                  0.04799698186520605
+                ],
+                "nodes": 80,
+                "adjacent_pair_count": 79,
+                "max_velocity_step": 0.010599608982872377,
+                "velocity_step_indices": [
+                  429,
+                  430
+                ],
+                "max_hk_drop": 42.972356743960766,
+                "hk_drop_indices": [
+                  429,
+                  430
+                ]
+              }
+            },
+            "cp_identity_check": true,
+            "surface_flow_count": 800,
+            "missing_surface_flow_count": 0,
+            "wake_flow_count": 256,
+            "missing_wake_flow_count": 0,
+            "max_cp_identity_residual": 0.0,
+            "theta_nonpositive_count": 0,
+            "flags": {
+              "ready": true,
+              "viscous": true,
+              "wake": true,
+              "pointers": true,
+              "initialized": true,
+              "raw_converged": true,
+              "converged": true,
+              "flow_available": true
+            },
+            "counts": [
+              800,
+              256,
+              256
+            ],
+            "geometry": {
+              "xle": -0.0009046127504331275,
+              "yle": 0.0035149545982056936,
+              "xte": 1.0,
+              "yte": 0.0,
+              "chord": 1.000910784601166,
+              "wake_length": 1.0,
+              "target_span": 1.000910784601166
+            },
+            "residual": {
+              "rms": 7.320973077708702e-05,
+              "maximum": -0.0012288803930137627,
+              "relaxation": 1.0
+            },
+            "metadata_print_rounding_radii": {
+              "GEOMETRY": [
+                "5E-21",
+                "5E-20",
+                "5E-17",
+                "5E-17",
+                "5E-17",
+                "5E-17",
+                "5E-17"
+              ],
+              "REQUESTED": [
+                "5E-12",
+                "5E-17",
+                "5E-17",
+                "5E-17",
+                "5E-17",
+                "5E-17"
+              ],
+              "SOLVED": [
+                "5E-17",
+                "5E-12",
+                "5E-17",
+                "5E-17",
+                "5E-18"
+              ],
+              "RESIDUAL": [
+                "5E-22",
+                "5E-20",
+                "5E-17"
+              ],
+              "COEFFICIENTS": [
+                "5E-18",
+                "5E-19",
+                "5E-19",
+                "5E-19",
+                "5E-18",
+                "5E-19"
+              ]
+            },
+            "array_max_print_rounding_radii": {
+              "PANEL": [
+                "5E-17",
+                "5E-17",
+                "5E-19",
+                "5E-17",
+                "5E-19"
+              ],
+              "WAKE": [
+                "5E-17",
+                "5E-17",
+                "5E-19",
+                "5E-17",
+                "5E-19"
+              ],
+              "SFLOW": [
+                "5E-17",
+                "5E-19",
+                "5E-19",
+                "5E-19",
+                "5E-17"
+              ],
+              "WFLOW": [
+                "5E-18",
+                "5E-19",
+                "5E-19"
+              ]
+            }
+          },
+          "high_precision_coefficients": {
+            "CL": 0.14429697638852296,
+            "CD": 0.041515544996208506,
+            "CDp": 0.038610865115918776,
+            "CM": -0.09437050148447149,
+            "top_xtr": 0.8183741341239579,
+            "bot_xtr": 0.017996981865206048
+          }
+        }
+      ],
+      "geometry_sha256": "922ede2d2e40fd679d7cea3d84e50f661e35b04cb8159d5028711617a84e41c1",
+      "surface_sha256": "0ba86cb4ff7a1d96176ff416422fda6b8a36d23f6e919dc980cd0208d3980af5",
+      "operative_geometry": {
+        "xle": -0.0009046127504331275,
+        "yle": 0.0035149545982056936,
+        "xte": 1.0,
+        "yte": 0.0,
+        "chord": 1.000910784601166,
+        "wake_length": 1.0,
+        "target_span": 1.000910784601166
+      },
+      "operative_panels_sha256": "36446e10ef8de39b5d3b41d5aebeab45ecb4aefc1d23e3f136ff203913bc4ba8",
+      "R": 2
+    }
+  ],
+  "numerical_error_bound": null,
+  "numerical_accuracy_gate": "unresolved",
+  "training_gate": "blocked",
+  "method": "Independent frozen stdlib diagnostic/cell core, adapted only for declared R metadata,1800s cap and wrapper artifact; no project imports or solver/compiler runs."
+}
