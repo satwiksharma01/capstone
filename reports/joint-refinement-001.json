@@ -1,0 +1,1004 @@
+{
+  "checks": 30616,
+  "issues": [],
+  "calibration": [
+    {
+      "label": "N400_WN128",
+      "panels": 400,
+      "wake_nodes": 128,
+      "accepted": true,
+      "target_state": "saved_target",
+      "high_precision_coefficients": {
+        "CL": 0.14386255289295452,
+        "CD": 0.04127901742830614,
+        "CDp": 0.038374041757179525,
+        "CM": -0.09444743309456419,
+        "top_xtr": 0.8186661537626754,
+        "bot_xtr": 0.017615375721412824
+      }
+    },
+    {
+      "label": "N600_WN192",
+      "panels": 600,
+      "wake_nodes": 192,
+      "accepted": true,
+      "target_state": "saved_target",
+      "high_precision_coefficients": {
+        "CL": 0.14372973030181235,
+        "CD": 0.041602078861770496,
+        "CDp": 0.03870161312933507,
+        "CM": -0.09423984066264564,
+        "top_xtr": 0.8179815973579395,
+        "bot_xtr": 0.017861142254360324
+      }
+    },
+    {
+      "label": "N800_WN256",
+      "panels": 800,
+      "wake_nodes": 256,
+      "accepted": true,
+      "target_state": "saved_target",
+      "high_precision_coefficients": {
+        "CL": 0.14429697638852296,
+        "CD": 0.041515544996208506,
+        "CDp": 0.038610865115918776,
+        "CM": -0.09437050148447149,
+        "top_xtr": 0.8183741341239579,
+        "bot_xtr": 0.017996981865206048
+      }
+    },
+    {
+      "label": "N1000_WN320",
+      "panels": 1000,
+      "wake_nodes": 320,
+      "accepted": true,
+      "target_state": "saved_target",
+      "high_precision_coefficients": {
+        "CL": 0.14432578150140676,
+        "CD": 0.041500457570733555,
+        "CDp": 0.03859662829404451,
+        "CM": -0.09438813881015098,
+        "top_xtr": 0.8185693119247548,
+        "bot_xtr": 0.01802911006918449
+      }
+    },
+    {
+      "label": "N1200_WN384",
+      "panels": 1200,
+      "wake_nodes": 384,
+      "accepted": true,
+      "target_state": "saved_target",
+      "high_precision_coefficients": {
+        "CL": 0.14414818664309537,
+        "CD": 0.04152383442433759,
+        "CDp": 0.03862250620242724,
+        "CM": -0.09435424356792917,
+        "top_xtr": 0.8186317223079415,
+        "bot_xtr": 0.018048837280613263
+      }
+    }
+  ],
+  "all_calibration_targets_accepted": true,
+  "withheld_confirmation_launched": false,
+  "numerical_error_bound": null,
+  "numerical_accuracy_gate": "unresolved",
+  "training_gate": "blocked",
+  "interpretation": "Whole original outcomes plus separately labelled local current-field checks. All regional h ratios are measured summaries; no scalar h, order, GCI, interval or numerical-accuracy pass is assigned. N1600/512 remains seen pilot and Re1M separate. No project imports, solver/compiler or full-suite run.",
+  "controls": [
+    {
+      "directory": "case_0002",
+      "target_id": "8998881bc7d72912e6d3a0546e6449a68804f5517f23178ead7e0f295382a4b8",
+      "label": "N800_WN256",
+      "role": "reused_calibration",
+      "designation": "6208",
+      "reynolds": 500000,
+      "panels": 800,
+      "wake_token": "256",
+      "initialization": "cold",
+      "vacc": 0,
+      "accepted": true,
+      "target_state": "saved_target",
+      "right_censored": false,
+      "target_logged_iterations": 123,
+      "elapsed_s": 151.78741440000158,
+      "high_precision_coefficients": {
+        "CL": 0.14429697638852296,
+        "CD": 0.041515544996208506,
+        "CDp": 0.038610865115918776,
+        "CM": -0.09437050148447149,
+        "top_xtr": 0.8183741341239579,
+        "bot_xtr": 0.017996981865206048
+      },
+      "effective_settings": {
+        "state": "valid",
+        "independently_valid": true,
+        "parse_error": null
+      },
+      "spacing": {
+        "geometry": {
+          "xle": -0.0009046127504331275,
+          "yle": 0.0035149545982056936,
+          "xte": 1.0,
+          "yte": 0.0,
+          "chord": 1.000910784601166,
+          "wake_length": 1.0,
+          "target_span": 1.000910784601166
+        },
+        "trailing_edge_gap": 0.0016799999337836213,
+        "actual_first_wake_point_offset": 9.999999999995047e-05,
+        "actual_first_wake_point_offset_over_chord": 9.990900441720945e-05,
+        "wake_endpoint": {
+          "s": 3.0484041821818497,
+          "x": 1.9965983434413879,
+          "y": -0.09307409362670237,
+          "x_over_chord": 1.9960118994018394,
+          "y_over_chord": -0.08949220123473103,
+          "index": 256
+        },
+        "selected_regions": {
+          "lower_trailing_edge": {
+            "adjacent_pairs": 29,
+            "ds_over_chord_min": 0.0016668900161321608,
+            "ds_over_chord_max": 0.0036608473735130383,
+            "ds_over_chord_mean": 0.003431952539745468,
+            "ds_over_chord_median": 0.0036361970728589705
+          },
+          "lower_sharp_lower_feature": {
+            "adjacent_pairs": 7,
+            "ds_over_chord_min": 0.0003865275962265812,
+            "ds_over_chord_max": 0.00038698878143976733,
+            "ds_over_chord_mean": 0.00038669397631582194,
+            "ds_over_chord_median": 0.00038664087547747795
+          },
+          "wake_initial_wake": {
+            "adjacent_pairs": 5,
+            "ds_over_chord_min": 0.0016665638380862781,
+            "ds_over_chord_max": 0.0017069600890116557,
+            "ds_over_chord_mean": 0.0016867014956766743,
+            "ds_over_chord_median": 0.0016866410280212546
+          },
+          "wake_terminal_wake": {
+            "adjacent_pairs": 13,
+            "ds_over_chord_min": 0.007097533125204266,
+            "ds_over_chord_max": 0.0076262610365213776,
+            "ds_over_chord_mean": 0.007358995370356513,
+            "ds_over_chord_median": 0.007357148926599675
+          }
+        }
+      },
+      "local_equation_checks": {
+        "state": "complete_current_saved_field",
+        "whole_procedure_accepted": true,
+        "pressure": {
+          "integrated": {
+            "CL": 0.14429697638852287,
+            "CM": -0.09437050148447153
+          },
+          "absolute_residuals": {
+            "CL": 8.326672684688674e-17,
+            "CM": 4.163336342344337e-17
+          },
+          "selected_arithmetic_tolerance": 5.684341886113113e-12,
+          "surface_pressure_drag_integral": 0.03805364368553795,
+          "scope": "Exported pressure integration and force rotation only; selected test tolerance is not a flow, format or conditioning bound. Viscous CDp is separate."
+        },
+        "tail": {
+          "actual_endpoint": {
+            "index": 256,
+            "s": 3.0484041821818497,
+            "s_over_chord": 1.000000174785869,
+            "ue": 0.9922444026649989,
+            "theta": 0.02125637524121973,
+            "dstar": 0.023323753737407752,
+            "H": 1.097259220950288,
+            "mass": 0.02314286409507969,
+            "extrapolated_drag": 0.041515544996208506
+          },
+          "reported_CD": 0.041515544996208506,
+          "recomputed_CD": 0.041515544996208506,
+          "CD_residual": 0.0,
+          "reported_CDF": 0.0029046798802897303,
+          "recomputed_CDF": 0.0029046798802897338,
+          "CDF_residual": 3.469446951953614e-18,
+          "selected_arithmetic_tolerance": 2.842170943040401e-14,
+          "first_ds_over_chord": 0.0016665638380862781,
+          "last_ds_over_chord": 0.0076262610365213776,
+          "terminal_mass_slope": 0.0018893053268935096,
+          "terminal_momentum_residual": -8.838992905657594e-13,
+          "max_absolute_momentum_residual": 7.996457315750938e-11,
+          "momentum_scope": "Mach0 wake wall-friction zero; total Dstar/theta incorporates the wake-gap term. Residuals are measured consistency diagnostics, not a global residual or coefficient-error bound."
+        }
+      }
+    },
+    {
+      "directory": "case_0001",
+      "target_id": "13853147d6f829e28cefb48167113409568ed3ff1563a992f4b5fffc494324a3",
+      "label": "N1600_WN512",
+      "role": "seen_fine_pilot",
+      "designation": "6208",
+      "reynolds": 500000,
+      "panels": 1600,
+      "wake_token": "512",
+      "initialization": "cold",
+      "vacc": 0,
+      "accepted": true,
+      "target_state": "saved_target",
+      "right_censored": false,
+      "target_logged_iterations": 112,
+      "elapsed_s": 1201.886551399999,
+      "high_precision_coefficients": {
+        "CL": 0.14427350062248884,
+        "CD": 0.04150217238568811,
+        "CDp": 0.038600146097794025,
+        "CM": -0.09438440385420369,
+        "top_xtr": 0.8187392297815163,
+        "bot_xtr": 0.018086973192442863
+      },
+      "effective_settings": {
+        "state": "valid",
+        "independently_valid": true,
+        "parse_error": null
+      },
+      "spacing": {
+        "geometry": {
+          "xle": -0.000904613689601601,
+          "yle": 0.003514874667177635,
+          "xte": 1.0,
+          "yte": 0.0,
+          "chord": 1.0009107852596337,
+          "wake_length": 1.0,
+          "target_span": 1.0009107852596337
+        },
+        "trailing_edge_gap": 0.0016799999337836213,
+        "actual_first_wake_point_offset": 9.99999999999256e-05,
+        "actual_first_wake_point_offset_over_chord": 9.990900435145761e-05,
+        "wake_endpoint": {
+          "s": 3.04840752127434,
+          "x": 1.99660133241769,
+          "y": -0.09304652482970956,
+          "x_over_chord": 1.9960147811131015,
+          "y_over_chord": -0.08946472669093956,
+          "index": 512
+        },
+        "selected_regions": {
+          "lower_trailing_edge": {
+            "adjacent_pairs": 57,
+            "ds_over_chord_min": 0.0008225908477926128,
+            "ds_over_chord_max": 0.001828485392388582,
+            "ds_over_chord_mean": 0.0017228582747517368,
+            "ds_over_chord_median": 0.0018158257194970705
+          },
+          "lower_sharp_lower_feature": {
+            "adjacent_pairs": 15,
+            "ds_over_chord_min": 0.00019305663761937883,
+            "ds_over_chord_max": 0.0001933199069673871,
+            "ds_over_chord_mean": 0.00019314516666833065,
+            "ds_over_chord_median": 0.00019311396314070423
+          },
+          "wake_initial_wake": {
+            "adjacent_pairs": 11,
+            "ds_over_chord_min": 0.0008225100791088647,
+            "ds_over_chord_max": 0.0008477114149116049,
+            "ds_over_chord_mean": 0.0008350537055524311,
+            "ds_over_chord_median": 0.0008350156782600637
+          },
+          "wake_terminal_wake": {
+            "adjacent_pairs": 27,
+            "ds_over_chord_min": 0.003544136811411031,
+            "ds_over_chord_max": 0.003833435542804167,
+            "ds_over_chord_mean": 0.0036869674266565336,
+            "ds_over_chord_median": 0.0036859489987552674
+          }
+        }
+      },
+      "local_equation_checks": {
+        "state": "complete_current_saved_field",
+        "whole_procedure_accepted": true,
+        "pressure": {
+          "integrated": {
+            "CL": 0.14427350062248884,
+            "CM": -0.0943844038542036
+          },
+          "absolute_residuals": {
+            "CL": 0.0,
+            "CM": 8.326672684688674e-17
+          },
+          "selected_arithmetic_tolerance": 1.136868377229085e-11,
+          "surface_pressure_drag_integral": 0.03808604814455049,
+          "scope": "Exported pressure integration and force rotation only; selected test tolerance is not a flow, format or conditioning bound. Viscous CDp is separate."
+        },
+        "tail": {
+          "actual_endpoint": {
+            "index": 512,
+            "s": 3.04840752127434,
+            "s_over_chord": 1.0000002035716435,
+            "ue": 0.9927809941103568,
+            "theta": 0.021214517140048038,
+            "dstar": 0.023273306045847555,
+            "H": 1.0970462298155732,
+            "mass": 0.023105295912431115,
+            "extrapolated_drag": 0.04150217238568811
+          },
+          "reported_CD": 0.04150217238568811,
+          "recomputed_CD": 0.04150217238568811,
+          "CD_residual": 0.0,
+          "reported_CDF": 0.0029020262878940856,
+          "recomputed_CDF": 0.002902026287894089,
+          "CDF_residual": 3.469446951953614e-18,
+          "selected_arithmetic_tolerance": 2.842170943040401e-14,
+          "first_ds_over_chord": 0.0008225100791088647,
+          "last_ds_over_chord": 0.003833435542804167,
+          "terminal_mass_slope": 0.0008592702645162629,
+          "terminal_momentum_residual": 1.808340803488573e-15,
+          "max_absolute_momentum_residual": 2.9193119276127444e-14,
+          "momentum_scope": "Mach0 wake wall-friction zero; total Dstar/theta incorporates the wake-gap term. Residuals are measured consistency diagnostics, not a global residual or coefficient-error bound."
+        }
+      }
+    }
+  ],
+  "details": [
+    {
+      "directory": "case_0001",
+      "target_id": "f607278830c0fa6ff5d88674ad236665e8320a4054a3e81fd51b8de434b0a585",
+      "label": "N400_WN128",
+      "role": "calibration",
+      "designation": "6208",
+      "reynolds": 500000,
+      "panels": 400,
+      "wake_token": "128",
+      "initialization": "cold",
+      "vacc": 0,
+      "accepted": true,
+      "target_state": "saved_target",
+      "right_censored": false,
+      "target_logged_iterations": 42,
+      "elapsed_s": 4.079662500000268,
+      "high_precision_coefficients": {
+        "CL": 0.14386255289295452,
+        "CD": 0.04127901742830614,
+        "CDp": 0.038374041757179525,
+        "CM": -0.09444743309456419,
+        "top_xtr": 0.8186661537626754,
+        "bot_xtr": 0.017615375721412824
+      },
+      "effective_settings": {
+        "state": "valid",
+        "independently_valid": true,
+        "parse_error": null
+      },
+      "spacing": {
+        "geometry": {
+          "xle": -0.0009046435772729902,
+          "yle": 0.003517550213541286,
+          "xte": 1.0,
+          "yte": 0.0,
+          "chord": 1.0009108245463494,
+          "wake_length": 1.0,
+          "target_span": 1.0009108245463494
+        },
+        "trailing_edge_gap": 0.0016799999337836213,
+        "actual_first_wake_point_offset": 9.99999999999534e-05,
+        "actual_first_wake_point_offset_over_chord": 9.990900042996056e-05,
+        "wake_endpoint": {
+          "s": 3.0483907748056405,
+          "x": 1.9965924863316302,
+          "y": -0.09312709680332319,
+          "x_over_chord": 1.9960064260721393,
+          "y_over_chord": -0.08954259005761663,
+          "index": 128
+        },
+        "selected_regions": {
+          "lower_trailing_edge": {
+            "adjacent_pairs": 14,
+            "ds_over_chord_min": 0.003418466281766469,
+            "ds_over_chord_max": 0.007337291945919977,
+            "ds_over_chord_mean": 0.006773894934966129,
+            "ds_over_chord_median": 0.007267431275211709
+          },
+          "lower_sharp_lower_feature": {
+            "adjacent_pairs": 2,
+            "ds_over_chord_min": 0.0007748168152974096,
+            "ds_over_chord_max": 0.0007751701580080684,
+            "ds_over_chord_mean": 0.000774993486652739,
+            "ds_over_chord_median": 0.000774993486652739
+          },
+          "wake_initial_wake": {
+            "adjacent_pairs": 2,
+            "ds_over_chord_min": 0.003417147662769085,
+            "ds_over_chord_max": 0.0034576860599102835,
+            "ds_over_chord_mean": 0.003437416861339684,
+            "ds_over_chord_median": 0.003437416861339684
+          },
+          "wake_terminal_wake": {
+            "adjacent_pairs": 6,
+            "ds_over_chord_min": 0.014236496134995105,
+            "ds_over_chord_max": 0.015101225034696953,
+            "ds_over_chord_mean": 0.014665461422173403,
+            "ds_over_chord_median": 0.014662742148765364
+          }
+        }
+      },
+      "local_equation_checks": {
+        "state": "complete_current_saved_field",
+        "whole_procedure_accepted": true,
+        "pressure": {
+          "integrated": {
+            "CL": 0.14386255289295463,
+            "CM": -0.09444743309456417
+          },
+          "absolute_residuals": {
+            "CL": 1.1102230246251565e-16,
+            "CM": 1.3877787807814457e-17
+          },
+          "selected_arithmetic_tolerance": 2.8421709430484787e-12,
+          "surface_pressure_drag_integral": 0.03822318154524418,
+          "scope": "Exported pressure integration and force rotation only; selected test tolerance is not a flow, format or conditioning bound. Viscous CDp is separate."
+        },
+        "tail": {
+          "actual_endpoint": {
+            "index": 128,
+            "s": 3.0483907748056405,
+            "s_over_chord": 0.9999999999999967,
+            "ue": 1.213370444365149,
+            "theta": 0.011490530797869413,
+            "dstar": 0.01214144605335767,
+            "H": 1.0566479710066092,
+            "mass": 0.01473207179299808,
+            "extrapolated_drag": 0.04127901742830614
+          },
+          "reported_CD": 0.04127901742830614,
+          "recomputed_CD": 0.04127901742830614,
+          "CD_residual": 0.0,
+          "reported_CDF": 0.0029049756711266167,
+          "recomputed_CDF": 0.002904975671126612,
+          "CDF_residual": -4.7704895589362195e-18,
+          "selected_arithmetic_tolerance": 2.842170943040401e-14,
+          "first_ds_over_chord": 0.003417147662769085,
+          "last_ds_over_chord": 0.015101225034696953,
+          "terminal_mass_slope": -0.3453444002904657,
+          "terminal_momentum_residual": 7.216449660063518e-16,
+          "max_absolute_momentum_residual": 5.069729358542219e-15,
+          "momentum_scope": "Mach0 wake wall-friction zero; total Dstar/theta incorporates the wake-gap term. Residuals are measured consistency diagnostics, not a global residual or coefficient-error bound."
+        }
+      }
+    },
+    {
+      "directory": "case_0002",
+      "target_id": "f7d97ce3480389705beecf5d0b2e6151ff6771012cb028e3e38bab5da7b965e1",
+      "label": "N600_WN192",
+      "role": "calibration",
+      "designation": "6208",
+      "reynolds": 500000,
+      "panels": 600,
+      "wake_token": "192",
+      "initialization": "cold",
+      "vacc": 0,
+      "accepted": true,
+      "target_state": "saved_target",
+      "right_censored": false,
+      "target_logged_iterations": 56,
+      "elapsed_s": 24.626716599996143,
+      "high_precision_coefficients": {
+        "CL": 0.14372973030181235,
+        "CD": 0.041602078861770496,
+        "CDp": 0.03870161312933507,
+        "CM": -0.09423984066264564,
+        "top_xtr": 0.8179815973579395,
+        "bot_xtr": 0.017861142254360324
+      },
+      "effective_settings": {
+        "state": "valid",
+        "independently_valid": true,
+        "parse_error": null
+      },
+      "spacing": {
+        "geometry": {
+          "xle": -0.000904610345859725,
+          "yle": 0.003514697839201255,
+          "xte": 1.0,
+          "yte": 0.0,
+          "chord": 1.0009107812949654,
+          "wake_length": 1.0,
+          "target_span": 1.0009107812949654
+        },
+        "trailing_edge_gap": 0.0016799999337836213,
+        "actual_first_wake_point_offset": 0.00010000000000004303,
+        "actual_first_wake_point_offset_over_chord": 9.990900474732057e-05,
+        "wake_endpoint": {
+          "s": 3.048400569386202,
+          "x": 1.9965962465668243,
+          "y": -0.0930918986994647,
+          "x_over_chord": 1.996009847247725,
+          "y_over_chord": -0.08951025314046857,
+          "index": 192
+        },
+        "selected_regions": {
+          "lower_trailing_edge": {
+            "adjacent_pairs": 21,
+            "ds_over_chord_min": 0.002241569627670697,
+            "ds_over_chord_max": 0.004884541837747842,
+            "ds_over_chord_mean": 0.004548766310563909,
+            "ds_over_chord_median": 0.004844037620753293
+          },
+          "lower_sharp_lower_feature": {
+            "adjacent_pairs": 5,
+            "ds_over_chord_min": 0.0005157449506780175,
+            "ds_over_chord_max": 0.0005162419247864245,
+            "ds_over_chord_mean": 0.0005159241002241071,
+            "ds_over_chord_median": 0.0005158547773993749
+          },
+          "wake_initial_wake": {
+            "adjacent_pairs": 4,
+            "ds_over_chord_min": 0.00224098696489375,
+            "ds_over_chord_max": 0.0022950204281335807,
+            "ds_over_chord_mean": 0.00226793217687309,
+            "ds_over_chord_median": 0.002267860657232514
+          },
+          "wake_terminal_wake": {
+            "adjacent_pairs": 10,
+            "ds_over_chord_min": 0.009434565774452232,
+            "ds_over_chord_max": 0.010133596140371596,
+            "ds_over_chord_mean": 0.00978038024203223,
+            "ds_over_chord_median": 0.009777913215143905
+          }
+        }
+      },
+      "local_equation_checks": {
+        "state": "complete_current_saved_field",
+        "whole_procedure_accepted": true,
+        "pressure": {
+          "integrated": {
+            "CL": 0.14372973030181194,
+            "CM": -0.09423984066264549
+          },
+          "absolute_residuals": {
+            "CL": 4.163336342344337e-16,
+            "CM": 1.5265566588595902e-16
+          },
+          "selected_arithmetic_tolerance": 4.2632564145787765e-12,
+          "surface_pressure_drag_integral": 0.03814663893502331,
+          "scope": "Exported pressure integration and force rotation only; selected test tolerance is not a flow, format or conditioning bound. Viscous CDp is separate."
+        },
+        "tail": {
+          "actual_endpoint": {
+            "index": 192,
+            "s": 3.048400569386202,
+            "s_over_chord": 0.9999999999999987,
+            "ue": 0.9916445311596663,
+            "theta": 0.021340007937894603,
+            "dstar": 0.02342017585069424,
+            "H": 1.0974773729631921,
+            "mass": 0.02322448930113863,
+            "extrapolated_drag": 0.041602078861770496
+          },
+          "reported_CD": 0.041602078861770496,
+          "recomputed_CD": 0.041602078861770496,
+          "CD_residual": 0.0,
+          "reported_CDF": 0.0029004657324354227,
+          "recomputed_CDF": 0.0029004657324354245,
+          "CDF_residual": 1.734723475976807e-18,
+          "selected_arithmetic_tolerance": 2.842170943040401e-14,
+          "first_ds_over_chord": 0.00224098696489375,
+          "last_ds_over_chord": 0.010133596140371596,
+          "terminal_mass_slope": 0.002937707001890519,
+          "terminal_momentum_residual": -1.97758476261356e-16,
+          "max_absolute_momentum_residual": 1.2292250550771655e-14,
+          "momentum_scope": "Mach0 wake wall-friction zero; total Dstar/theta incorporates the wake-gap term. Residuals are measured consistency diagnostics, not a global residual or coefficient-error bound."
+        }
+      }
+    },
+    {
+      "directory": "case_0003",
+      "target_id": "9171f6be5f388825fedbd0c89a411ddc70c7897d80495a0b582beb7612fb3bec",
+      "label": "N1000_WN320",
+      "role": "calibration",
+      "designation": "6208",
+      "reynolds": 500000,
+      "panels": 1000,
+      "wake_token": "320",
+      "initialization": "cold",
+      "vacc": 0,
+      "accepted": true,
+      "target_state": "saved_target",
+      "right_censored": false,
+      "target_logged_iterations": 93,
+      "elapsed_s": 252.36698030000116,
+      "high_precision_coefficients": {
+        "CL": 0.14432578150140676,
+        "CD": 0.041500457570733555,
+        "CDp": 0.03859662829404451,
+        "CM": -0.09438813881015098,
+        "top_xtr": 0.8185693119247548,
+        "bot_xtr": 0.01802911006918449
+      },
+      "effective_settings": {
+        "state": "valid",
+        "independently_valid": true,
+        "parse_error": null
+      },
+      "spacing": {
+        "geometry": {
+          "xle": -0.0009046134540790305,
+          "yle": 0.00351499012230496,
+          "xte": 1.0,
+          "yte": 0.0,
+          "chord": 1.0009107854295605,
+          "wake_length": 1.0,
+          "target_span": 1.0009107854295605
+        },
+        "trailing_edge_gap": 0.0016799999337836213,
+        "actual_first_wake_point_offset": 0.00010000000000001474,
+        "actual_first_wake_point_offset_over_chord": 9.99090043345849e-05,
+        "wake_endpoint": {
+          "s": 3.048405783062694,
+          "x": 1.9965995230093296,
+          "y": -0.09306322941342247,
+          "x_over_chord": 1.9960130421226785,
+          "y_over_chord": -0.08948130741409893,
+          "index": 320
+        },
+        "selected_regions": {
+          "lower_trailing_edge": {
+            "adjacent_pairs": 36,
+            "ds_over_chord_min": 0.0013265954107158126,
+            "ds_over_chord_max": 0.002927432888309952,
+            "ds_over_chord_mean": 0.0027499230334523863,
+            "ds_over_chord_median": 0.002907334639973736
+          },
+          "lower_sharp_lower_feature": {
+            "adjacent_pairs": 9,
+            "ds_over_chord_min": 0.0003090877153791369,
+            "ds_over_chord_max": 0.0003094997702118722,
+            "ds_over_chord_mean": 0.0003092371655565305,
+            "ds_over_chord_median": 0.0003091945990450988
+          },
+          "wake_initial_wake": {
+            "adjacent_pairs": 7,
+            "ds_over_chord_min": 0.0013263873826823635,
+            "ds_over_chord_max": 0.0013651863918422698,
+            "ds_over_chord_mean": 0.0013457092041914824,
+            "ds_over_chord_median": 0.0013456470581653037
+          },
+          "wake_terminal_wake": {
+            "adjacent_pairs": 16,
+            "ds_over_chord_min": 0.005688655009276023,
+            "ds_over_chord_max": 0.0061138322450247995,
+            "ds_over_chord_mean": 0.0058988601982622214,
+            "ds_over_chord_median": 0.005897430220175994
+          }
+        }
+      },
+      "local_equation_checks": {
+        "state": "complete_current_saved_field",
+        "whole_procedure_accepted": true,
+        "pressure": {
+          "integrated": {
+            "CL": 0.1443257815014065,
+            "CM": -0.094388138810151
+          },
+          "absolute_residuals": {
+            "CL": 2.498001805406602e-16,
+            "CM": 1.3877787807814457e-17
+          },
+          "selected_arithmetic_tolerance": 7.105427357651489e-12,
+          "surface_pressure_drag_integral": 0.03806009376535448,
+          "scope": "Exported pressure integration and force rotation only; selected test tolerance is not a flow, format or conditioning bound. Viscous CDp is separate."
+        },
+        "tail": {
+          "actual_endpoint": {
+            "index": 320,
+            "s": 3.048405783062694,
+            "s_over_chord": 1.0000001857385867,
+            "ue": 0.9924968195135123,
+            "theta": 0.021232170851297662,
+            "dstar": 0.02329486484794472,
+            "H": 1.0971494630056158,
+            "mass": 0.023120079272582254,
+            "extrapolated_drag": 0.041500457570733555
+          },
+          "reported_CD": 0.041500457570733555,
+          "recomputed_CD": 0.041500457570733555,
+          "CD_residual": 0.0,
+          "reported_CDF": 0.0029038292766890433,
+          "recomputed_CDF": 0.0029038292766890403,
+          "CDF_residual": -3.0357660829594124e-18,
+          "selected_arithmetic_tolerance": 2.842170943040401e-14,
+          "first_ds_over_chord": 0.0013263873826823635,
+          "last_ds_over_chord": 0.0061138322450247995,
+          "terminal_mass_slope": 0.0014219697511780004,
+          "terminal_momentum_residual": 6.731008979354858e-14,
+          "max_absolute_momentum_residual": 3.5819082075394526e-11,
+          "momentum_scope": "Mach0 wake wall-friction zero; total Dstar/theta incorporates the wake-gap term. Residuals are measured consistency diagnostics, not a global residual or coefficient-error bound."
+        }
+      }
+    },
+    {
+      "directory": "case_0004",
+      "target_id": "ea56bf7df8b68ead31a55b11a48aac84dbd8ab2c72a0698e3c34194e2b0c4920",
+      "label": "N1200_WN384",
+      "role": "calibration",
+      "designation": "6208",
+      "reynolds": 500000,
+      "panels": 1200,
+      "wake_token": "384",
+      "initialization": "cold",
+      "vacc": 0,
+      "accepted": true,
+      "target_state": "saved_target",
+      "right_censored": false,
+      "target_logged_iterations": 110,
+      "elapsed_s": 490.61255620000156,
+      "high_precision_coefficients": {
+        "CL": 0.14414818664309537,
+        "CD": 0.04152383442433759,
+        "CDp": 0.03862250620242724,
+        "CM": -0.09435424356792917,
+        "top_xtr": 0.8186317223079415,
+        "bot_xtr": 0.018048837280613263
+      },
+      "effective_settings": {
+        "state": "valid",
+        "independently_valid": true,
+        "parse_error": null
+      },
+      "spacing": {
+        "geometry": {
+          "xle": -0.0009046139541989262,
+          "yle": 0.003514884877100673,
+          "xte": 1.0,
+          "yte": 0.0,
+          "chord": 1.0009107855600834,
+          "wake_length": 1.0,
+          "target_span": 1.0009107855600834
+        },
+        "trailing_edge_gap": 0.0016799999337836213,
+        "actual_first_wake_point_offset": 0.0001000000000000781,
+        "actual_first_wake_point_offset_over_chord": 9.990900432161965e-05,
+        "wake_endpoint": {
+          "s": 3.0484066538595878,
+          "x": 1.9966003201052351,
+          "y": -0.09305587657863147,
+          "x_over_chord": 1.9960138031520984,
+          "y_over_chord": -0.0894740632384043,
+          "index": 384
+        },
+        "selected_regions": {
+          "lower_trailing_edge": {
+            "adjacent_pairs": 43,
+            "ds_over_chord_min": 0.0011016347051035194,
+            "ds_over_chord_max": 0.002438838514494881,
+            "ds_over_chord_mean": 0.002294051999533369,
+            "ds_over_chord_median": 0.002422115550026921
+          },
+          "lower_sharp_lower_feature": {
+            "adjacent_pairs": 10,
+            "ds_over_chord_min": 0.00025749953947294446,
+            "ds_over_chord_max": 0.00025780805305758165,
+            "ds_over_chord_mean": 0.00025760924035129356,
+            "ds_over_chord_median": 0.00025757762182480746
+          },
+          "wake_initial_wake": {
+            "adjacent_pairs": 8,
+            "ds_over_chord_min": 0.0011014906122818189,
+            "ds_over_chord_max": 0.0011328716954842593,
+            "ds_over_chord_mean": 0.0011171181877599001,
+            "ds_over_chord_median": 0.0011170732122475111
+          },
+          "wake_terminal_wake": {
+            "adjacent_pairs": 20,
+            "ds_over_chord_min": 0.0047275279935363535,
+            "ds_over_chord_max": 0.00510209092779816,
+            "ds_over_chord_mean": 0.004912554968602512,
+            "ds_over_chord_median": 0.004911249820429222
+          }
+        }
+      },
+      "local_equation_checks": {
+        "state": "complete_current_saved_field",
+        "whole_procedure_accepted": true,
+        "pressure": {
+          "integrated": {
+            "CL": 0.14414818664309578,
+            "CM": -0.09435424356792917
+          },
+          "absolute_residuals": {
+            "CL": 4.163336342344337e-16,
+            "CM": 0.0
+          },
+          "selected_arithmetic_tolerance": 8.526512829193904e-12,
+          "surface_pressure_drag_integral": 0.03810756416562666,
+          "scope": "Exported pressure integration and force rotation only; selected test tolerance is not a flow, format or conditioning bound. Viscous CDp is separate."
+        },
+        "tail": {
+          "actual_endpoint": {
+            "index": 384,
+            "s": 3.0484066538595878,
+            "s_over_chord": 1.0000001934489955,
+            "ue": 0.9926290533165387,
+            "theta": 0.021235500624205046,
+            "dstar": 0.02329752359804004,
+            "H": 1.0971026306525886,
+            "mass": 0.023125798793742207,
+            "extrapolated_drag": 0.04152383442433759
+          },
+          "reported_CD": 0.04152383442433759,
+          "recomputed_CD": 0.04152383442433759,
+          "CD_residual": 0.0,
+          "reported_CDF": 0.002901328221910346,
+          "recomputed_CDF": 0.0029013282219103502,
+          "CDF_residual": 4.336808689942018e-18,
+          "selected_arithmetic_tolerance": 2.842170943040401e-14,
+          "first_ds_over_chord": 0.0011014906122818189,
+          "last_ds_over_chord": 0.00510209092779816,
+          "terminal_mass_slope": 0.0011561507479188834,
+          "terminal_momentum_residual": 3.681733737326276e-15,
+          "max_absolute_momentum_residual": 2.7089224960419322e-14,
+          "momentum_scope": "Mach0 wake wall-friction zero; total Dstar/theta incorporates the wake-gap term. Residuals are measured consistency diagnostics, not a global residual or coefficient-error bound."
+        }
+      }
+    },
+    {
+      "directory": "case_0005",
+      "target_id": "015e7eb984c7f261f0b166ab3526cd3874fa349dc60df860dd892192fdc8ad85",
+      "label": "scope_Re1M_N1600_WN512",
+      "role": "separate_physical_scope_probe",
+      "designation": "6208",
+      "reynolds": 1000000,
+      "panels": 1600,
+      "wake_token": "512",
+      "initialization": "cold",
+      "vacc": 0,
+      "accepted": false,
+      "target_state": "nonconverged",
+      "right_censored": false,
+      "target_logged_iterations": 200,
+      "elapsed_s": 2197.744018899997,
+      "high_precision_coefficients": null,
+      "effective_settings": {
+        "state": "valid",
+        "independently_valid": true,
+        "parse_error": null
+      },
+      "spacing": {
+        "geometry": {
+          "xle": -0.000904613689601601,
+          "yle": 0.003514874667177635,
+          "xte": 1.0,
+          "yte": 0.0,
+          "chord": 1.0009107852596337,
+          "wake_length": 1.0,
+          "target_span": 1.0009107852596337
+        },
+        "trailing_edge_gap": 0.0016799999337836213,
+        "actual_first_wake_point_offset": 9.99999999999256e-05,
+        "actual_first_wake_point_offset_over_chord": 9.990900435145761e-05,
+        "wake_endpoint": {
+          "s": 3.04840752127434,
+          "x": 1.99660133241769,
+          "y": -0.09304652482970956,
+          "x_over_chord": 1.9960147811131015,
+          "y_over_chord": -0.08946472669093956,
+          "index": 512
+        },
+        "selected_regions": {
+          "lower_trailing_edge": {
+            "adjacent_pairs": 57,
+            "ds_over_chord_min": 0.0008225908477926128,
+            "ds_over_chord_max": 0.001828485392388582,
+            "ds_over_chord_mean": 0.0017228582747517368,
+            "ds_over_chord_median": 0.0018158257194970705
+          },
+          "lower_sharp_lower_feature": {
+            "adjacent_pairs": 15,
+            "ds_over_chord_min": 0.00019305663761937883,
+            "ds_over_chord_max": 0.0001933199069673871,
+            "ds_over_chord_mean": 0.00019314516666833065,
+            "ds_over_chord_median": 0.00019311396314070423
+          },
+          "wake_initial_wake": {
+            "adjacent_pairs": 11,
+            "ds_over_chord_min": 0.0008225100791088647,
+            "ds_over_chord_max": 0.0008477114149116049,
+            "ds_over_chord_mean": 0.0008350537055524311,
+            "ds_over_chord_median": 0.0008350156782600637
+          },
+          "wake_terminal_wake": {
+            "adjacent_pairs": 27,
+            "ds_over_chord_min": 0.003544136811411031,
+            "ds_over_chord_max": 0.003833435542804167,
+            "ds_over_chord_mean": 0.0036869674266565336,
+            "ds_over_chord_median": 0.0036859489987552674
+          }
+        }
+      },
+      "local_equation_checks": {
+        "state": "unavailable",
+        "reason": "No complete current converged pressure/wake field",
+        "parse_error": null,
+        "station_samples": [
+          {
+            "requested_s_over_chord": 0,
+            "state": "unavailable",
+            "reason": "Current flow unavailable; no extrapolation"
+          },
+          {
+            "requested_s_over_chord": 0.01,
+            "state": "unavailable",
+            "reason": "Current flow unavailable; no extrapolation"
+          },
+          {
+            "requested_s_over_chord": 0.05,
+            "state": "unavailable",
+            "reason": "Current flow unavailable; no extrapolation"
+          },
+          {
+            "requested_s_over_chord": 0.1,
+            "state": "unavailable",
+            "reason": "Current flow unavailable; no extrapolation"
+          },
+          {
+            "requested_s_over_chord": 0.5,
+            "state": "unavailable",
+            "reason": "Current flow unavailable; no extrapolation"
+          },
+          {
+            "requested_s_over_chord": 0.9,
+            "state": "unavailable",
+            "reason": "Current flow unavailable; no extrapolation"
+          },
+          {
+            "requested_s_over_chord": 1,
+            "state": "unavailable",
+            "reason": "Current flow unavailable; no extrapolation"
+          }
+        ]
+      }
+    }
+  ],
+  "complete_independent_audit": {
+    "path": "E:\\my projects\\capstone\\data\\raw\\joint-refinement-001\\independent-audit\\audit-workspace\\accuracy-goal-001\\joint-independent-audit.json",
+    "sha256": "2a86cd6df2f4f73b2afccf8e11eae55eac4507b4e1456c469b1571502e5414c8"
+  },
+  "measured_spacing_compatibility": {
+    "scalar_h_state": "unresolved; no numerical compatibility threshold or h definition has been accepted",
+    "scope": "Actual regional summary ratios only; these do not establish pointwise proportional grids, isolate other errors or supply a count-based GCI sequence.",
+    "adjacent_level_comparisons": [
+      {
+        "coarse": "N400_WN128",
+        "fine": "N600_WN192",
+        "measurement_state": "available",
+        "minimum_regional_ratio": 1.4333567048920894,
+        "maximum_regional_ratio": 1.5748536947579979,
+        "regional_ratio_dispersion": 1.0987172204818068,
+        "coarsening_metrics": []
+      },
+      {
+        "coarse": "N600_WN192",
+        "fine": "N800_WN256",
+        "measurement_state": "available",
+        "minimum_regional_ratio": 1.280103601216454,
+        "maximum_regional_ratio": 1.3787938222391072,
+        "regional_ratio_dispersion": 1.0770954951840384,
+        "coarsening_metrics": []
+      },
+      {
+        "coarse": "N800_WN256",
+        "fine": "N1000_WN320",
+        "measurement_state": "available",
+        "minimum_regional_ratio": 1.221423672413216,
+        "maximum_regional_ratio": 1.2738941346841852,
+        "regional_ratio_dispersion": 1.0429584455058918,
+        "coarsening_metrics": []
+      },
+      {
+        "coarse": "N1000_WN320",
+        "fine": "N1200_WN384",
+        "measurement_state": "available",
+        "minimum_regional_ratio": 1.1796891552432553,
+        "maximum_regional_ratio": 1.2247470485852223,
+        "regional_ratio_dispersion": 1.0381947169232695,
+        "coarsening_metrics": []
+      }
+    ]
+  }
+}
