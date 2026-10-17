@@ -1,0 +1,55 @@
+{
+  "format_audit": {
+    "checks": 1042,
+    "issues": [],
+    "format_fields": 728,
+    "negative_controls": 4,
+    "numerical_error_bound": null,
+    "numerical_accuracy_gate": "unresolved",
+    "training_gate": "blocked"
+  },
+  "reynolds_audit": {
+    "checks": 38,
+    "issues": [],
+    "local_assertions": 45,
+    "precision_checks": 2,
+    "reynolds_theta": [
+      768,
+      768,
+      384
+    ],
+    "numerical_error_bound": null,
+    "numerical_accuracy_gate": "unresolved",
+    "training_gate": "blocked",
+    "scope": "Whole unchanged MRCL/COMSET/BLPRV/BLKIN/HKIN and unchanged SETBL initialization excerpt only; no command parser, full SETBL, matrix or flow solver.",
+    "raw_sha256": {
+      "audit.py": "2f5a2fdec3acb2e60b975ac7c076b4e43f2e60e6508690eb5f0daa0b39bd8f54",
+      "blkin.f": "357953989fdbf208b57e6c5dc006786242c5765f288de48b15a880db572edff8",
+      "BLPAR.INC": "bde1e7b1a508016f880698caf45baf382f485a1163f2003ce29c567d8b2a3843",
+      "blprv.f": "3c66566fce958d30f9c792db1a382f24c8ee6a70eb8f656b02c065be3a9ce196",
+      "build-and-run.ps1": "252f9197a7bebd33459635c2de2242d59e912520cfc6ca6291467e23a4ebe348",
+      "commands.json": "abdd502af18bbd41828c666a9ee1842c3cb1271246128eb8b583fb39d883cba9",
+      "compiler.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compiler.stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "comset.f": "af829e99c41acebd00f6b4ad53a3288ae49c72b6cc9f8e2e402c7c766a2b19c1",
+      "contract.md": "90a8f32302b20691414fa5b54207b91eb797818aac5ca08090d99fa34c68f4d8",
+      "hkin.f": "c285d9c9269dd895cf3539b00d3d6f93b1c5a1183c7983a47678cc318eaac0d8",
+      "mrcl.f": "3cd9686ef698651b85f31e542c78e96876eeb4d60d6264bb39d1afb9f81f3f52",
+      "PINDEX.INC": "26a1dfc96afe2f33a4ac61b0de302a7a8aabcda1b04dc6a9d136eeb2e42937bd",
+      "probe.f": "9ced539cd97dbe78a91c82a63265689e0ee328331d8408cdca0cce38e2a78524",
+      "probe.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "probe.stdout.log": "b8c28a6d71bc7ca60366ae50422d447dcccc53b1eecc27f963397da92874c85c",
+      "provenance.json": "03762224cf8bcb3922e5694f8c9ffc32b1301d3d52b73e31e48763eddf2c90a3",
+      "reynolds_probe.exe": "816edb7522c65c96d57f340aa6002faf53521a98d03136517374ffc65711fe54",
+      "setbl_initialization.inc": "60ed3c32e976e08a8f080040c0bc4cab1a58487448d62f6a2b99425057317afa",
+      "sha256.json": "53337a7c16326aa4130d6cfb24f49a1bb34ad770a86b4c3ab13c410eb26a9b12",
+      "source-build-manifest.json": "17bc9d4a301b7e65c31766a7193ed28b16cf886ac7cbf2c62b69b11ed5bdf4a9",
+      "XBL.INC": "f3d65788efdcde55393e9a91d601146f521497e2108e1de150979894229b903c",
+      "XFOIL.INC": "351f4a15a03968ba15eb1665c577a1e2ab1f8608bf3a3d250da662a3dab3a6b0"
+    }
+  },
+  "numerical_error_bound": null,
+  "numerical_accuracy_gate": "unresolved",
+  "training_gate": "blocked",
+  "repository_tests_passed": 116
+}

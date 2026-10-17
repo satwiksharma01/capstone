@@ -1,0 +1,1331 @@
+{
+  "study": "stable-refinement-001",
+  "audit_checks": 19737,
+  "audit_issues": [],
+  "cases": [
+    {
+      "arm": "control_N800_WN256",
+      "N": 800,
+      "WN": 256,
+      "Re": 500000,
+      "outcome": "saved_target",
+      "coefficients": {
+        "CL": 0.14429697638852296,
+        "CD": 0.041515544996208506,
+        "CDp": 0.038610865115918776,
+        "CM": -0.09437050148447149,
+        "top_xtr": 0.8183741341239579,
+        "bot_xtr": 0.017996981865206048
+      },
+      "iterations": 123,
+      "rms": 7.321e-05,
+      "spacing": {
+        "upper_whole_contour": {
+          "nodes": 379,
+          "adjacent_pairs": 378,
+          "ds_over_chord_min": 0.0003768510045121844,
+          "ds_over_chord_max": 0.0036373741866556415,
+          "dx_over_chord_min": 4.0855424525106035e-05,
+          "dx_over_chord_max": 0.003615785423267348
+        },
+        "upper_declared_window": {
+          "nodes": 55,
+          "adjacent_pairs": 54,
+          "ds_over_chord_min": 0.0003768510045121844,
+          "ds_over_chord_max": 0.000500542856655876,
+          "dx_over_chord_min": 0.00024580616158898297,
+          "dx_over_chord_max": 0.00034309141301478926
+        },
+        "upper_fixed_control_transition_band": {
+          "nodes": 8,
+          "adjacent_pairs": 7,
+          "ds_over_chord_min": 0.003637207882620331,
+          "ds_over_chord_max": 0.0036373259549220605,
+          "dx_over_chord_min": 0.003569466617565298,
+          "dx_over_chord_max": 0.0035736341976280173
+        },
+        "lower_whole_contour": {
+          "nodes": 422,
+          "adjacent_pairs": 421,
+          "ds_over_chord_min": 0.0003722744013960873,
+          "ds_over_chord_max": 0.003672431260741567,
+          "dx_over_chord_min": 1.1461936784448938e-05,
+          "dx_over_chord_max": 0.003672290015661661
+        },
+        "lower_declared_window": {
+          "nodes": 118,
+          "adjacent_pairs": 117,
+          "ds_over_chord_min": 0.0003722744013960873,
+          "ds_over_chord_max": 0.00043690307046079425,
+          "dx_over_chord_min": 0.00036275228048011227,
+          "dx_over_chord_max": 0.00041606703788670506
+        },
+        "lower_fixed_control_transition_band": {
+          "nodes": 80,
+          "adjacent_pairs": 79,
+          "ds_over_chord_min": 0.0003722744013960873,
+          "ds_over_chord_max": 0.00039099097342650284,
+          "dx_over_chord_min": 0.00036275228048011227,
+          "dx_over_chord_max": 0.0003847283578775687
+        }
+      },
+      "measurement": {
+        "wake": {
+          "requested_span": 1.000910784601166,
+          "measured_span": 1.000910959546227,
+          "span_residual": 1.7494506110438124e-07,
+          "first_spacing_s": 0.0016680817187668673,
+          "endpoint": {
+            "s": 3.0484041821818497,
+            "x": 1.9965983434413879,
+            "y": -0.09307409362670237,
+            "x_over_chord": 1.9960118994018394,
+            "y_over_chord": -0.08949220123473103,
+            "index": 256
+          }
+        },
+        "transition_windows": {
+          "upper": {
+            "transition_x_over_chord": 0.8183741341239579,
+            "transition_ibl": 309,
+            "trailing_edge_ibl": 361,
+            "range": [
+              0.8183741341239579,
+              0.8483741341239579
+            ],
+            "nodes": 8,
+            "adjacent_pair_count": 7,
+            "max_velocity_step": 0.00406115928146189,
+            "velocity_step_indices": [
+              49,
+              48
+            ],
+            "max_hk_drop": 0.10568550842796753,
+            "hk_drop_indices": [
+              50,
+              49
+            ]
+          },
+          "lower": {
+            "transition_x_over_chord": 0.017996981865206048,
+            "transition_ibl": 70,
+            "trailing_edge_ibl": 441,
+            "range": [
+              0.017996981865206048,
+              0.04799698186520605
+            ],
+            "nodes": 80,
+            "adjacent_pair_count": 79,
+            "max_velocity_step": 0.010599608982872377,
+            "velocity_step_indices": [
+              429,
+              430
+            ],
+            "max_hk_drop": 42.972356743960766,
+            "hk_drop_indices": [
+              429,
+              430
+            ]
+          }
+        },
+        "cp_identity_check": true,
+        "surface_flow_count": 800,
+        "missing_surface_flow_count": 0,
+        "wake_flow_count": 256,
+        "missing_wake_flow_count": 0,
+        "max_cp_identity_residual": 0.0,
+        "theta_nonpositive_count": 0,
+        "flags": {
+          "ready": true,
+          "viscous": true,
+          "wake": true,
+          "pointers": true,
+          "initialized": true,
+          "raw_converged": true,
+          "converged": true,
+          "flow_available": true
+        },
+        "counts": [
+          800,
+          256,
+          256
+        ],
+        "geometry": {
+          "xle": -0.0009046127504331275,
+          "yle": 0.0035149545982056936,
+          "xte": 1.0,
+          "yte": 0.0,
+          "chord": 1.000910784601166,
+          "wake_length": 1.0,
+          "target_span": 1.000910784601166
+        },
+        "residual": {
+          "rms": 7.320973077708702e-05,
+          "maximum": -0.0012288803930137627,
+          "relaxation": 1.0
+        },
+        "metadata_print_rounding_radii": {
+          "GEOMETRY": [
+            "5E-21",
+            "5E-20",
+            "5E-17",
+            "5E-17",
+            "5E-17",
+            "5E-17",
+            "5E-17"
+          ],
+          "REQUESTED": [
+            "5E-12",
+            "5E-17",
+            "5E-17",
+            "5E-17",
+            "5E-17",
+            "5E-17"
+          ],
+          "SOLVED": [
+            "5E-17",
+            "5E-12",
+            "5E-17",
+            "5E-17",
+            "5E-18"
+          ],
+          "RESIDUAL": [
+            "5E-22",
+            "5E-20",
+            "5E-17"
+          ],
+          "COEFFICIENTS": [
+            "5E-18",
+            "5E-19",
+            "5E-19",
+            "5E-19",
+            "5E-18",
+            "5E-19"
+          ]
+        },
+        "array_max_print_rounding_radii": {
+          "PANEL": [
+            "5E-17",
+            "5E-17",
+            "5E-19",
+            "5E-17",
+            "5E-19"
+          ],
+          "WAKE": [
+            "5E-17",
+            "5E-17",
+            "5E-19",
+            "5E-17",
+            "5E-19"
+          ],
+          "SFLOW": [
+            "5E-17",
+            "5E-19",
+            "5E-19",
+            "5E-19",
+            "5E-17"
+          ],
+          "WFLOW": [
+            "5E-18",
+            "5E-19",
+            "5E-19"
+          ]
+        }
+      }
+    },
+    {
+      "arm": "surface_N400",
+      "N": 400,
+      "WN": 256,
+      "Re": 500000,
+      "outcome": "saved_target",
+      "coefficients": {
+        "CL": 0.14375533713883973,
+        "CD": 0.041619968260930534,
+        "CDp": 0.038717363304312406,
+        "CM": -0.09421816924801105,
+        "top_xtr": 0.8174055370211079,
+        "bot_xtr": 0.01762521266217538
+      },
+      "iterations": 37,
+      "rms": 7.173e-06,
+      "spacing": {
+        "upper_whole_contour": {
+          "nodes": 190,
+          "adjacent_pairs": 189,
+          "ds_over_chord_min": 0.0007554816631045977,
+          "ds_over_chord_max": 0.007290434408826696,
+          "dx_over_chord_min": 8.511927400377492e-05,
+          "dx_over_chord_max": 0.007247157545872462
+        },
+        "upper_declared_window": {
+          "nodes": 27,
+          "adjacent_pairs": 26,
+          "ds_over_chord_min": 0.0007554816631045977,
+          "ds_over_chord_max": 0.0009672363971322302,
+          "dx_over_chord_min": 0.0004928413077563646,
+          "dx_over_chord_max": 0.0006469849510353162
+        },
+        "upper_fixed_control_transition_band": {
+          "nodes": 4,
+          "adjacent_pairs": 3,
+          "ds_over_chord_min": 0.0072901627970015795,
+          "ds_over_chord_max": 0.007290316666805754,
+          "dx_over_chord_min": 0.007156118337671713,
+          "dx_over_chord_max": 0.007161686645462018
+        },
+        "lower_whole_contour": {
+          "nodes": 211,
+          "adjacent_pairs": 210,
+          "ds_over_chord_min": 0.0007462517124734174,
+          "ds_over_chord_max": 0.007360661425306408,
+          "dx_over_chord_min": 0.00013013465906788567,
+          "dx_over_chord_max": 0.0073603784348516
+        },
+        "lower_declared_window": {
+          "nodes": 59,
+          "adjacent_pairs": 58,
+          "ds_over_chord_min": 0.0007462517124734174,
+          "ds_over_chord_max": 0.000875897963462231,
+          "dx_over_chord_min": 0.0007271471135602905,
+          "dx_over_chord_max": 0.0008338835354805337
+        },
+        "lower_fixed_control_transition_band": {
+          "nodes": 40,
+          "adjacent_pairs": 39,
+          "ds_over_chord_min": 0.0007462517124734174,
+          "ds_over_chord_max": 0.0007836386418805646,
+          "dx_over_chord_min": 0.0007271471135602905,
+          "dx_over_chord_max": 0.0007708238836853648
+        }
+      },
+      "measurement": {
+        "wake": {
+          "requested_span": 1.0009108245463494,
+          "measured_span": 1.0009109103640208,
+          "span_residual": 8.581767141357943e-08,
+          "first_spacing_s": 0.0034202600847388354,
+          "endpoint": {
+            "s": 3.048390860623315,
+            "x": 1.9965983536566903,
+            "y": -0.09306537187553221,
+            "x_over_chord": 1.9960120712962037,
+            "y_over_chord": -0.08948090107900483,
+            "index": 256
+          }
+        },
+        "transition_windows": {
+          "upper": {
+            "transition_x_over_chord": 0.8174055370211079,
+            "transition_ibl": 155,
+            "trailing_edge_ibl": 181,
+            "range": [
+              0.8174055370211079,
+              0.8474055370211079
+            ],
+            "nodes": 4,
+            "adjacent_pair_count": 3,
+            "max_velocity_step": 0.007940614458796569,
+            "velocity_step_indices": [
+              25,
+              24
+            ],
+            "max_hk_drop": 0.20834412077087183,
+            "hk_drop_indices": [
+              26,
+              25
+            ]
+          },
+          "lower": {
+            "transition_x_over_chord": 0.01762521266217538,
+            "transition_ibl": 36,
+            "trailing_edge_ibl": 221,
+            "range": [
+              0.01762521266217538,
+              0.047625212662175384
+            ],
+            "nodes": 39,
+            "adjacent_pair_count": 38,
+            "max_velocity_step": 0.011930295203917307,
+            "velocity_step_indices": [
+              215,
+              216
+            ],
+            "max_hk_drop": 13.270258402659707,
+            "hk_drop_indices": [
+              215,
+              216
+            ]
+          }
+        },
+        "cp_identity_check": true,
+        "surface_flow_count": 400,
+        "missing_surface_flow_count": 0,
+        "wake_flow_count": 256,
+        "missing_wake_flow_count": 0,
+        "max_cp_identity_residual": 0.0,
+        "theta_nonpositive_count": 0,
+        "flags": {
+          "ready": true,
+          "viscous": true,
+          "wake": true,
+          "pointers": true,
+          "initialized": true,
+          "raw_converged": true,
+          "converged": true,
+          "flow_available": true
+        },
+        "counts": [
+          400,
+          256,
+          256
+        ],
+        "geometry": {
+          "xle": -0.0009046435772729902,
+          "yle": 0.003517550213541286,
+          "xte": 1.0,
+          "yte": 0.0,
+          "chord": 1.0009108245463494,
+          "wake_length": 1.0,
+          "target_span": 1.0009108245463494
+        },
+        "residual": {
+          "rms": 7.172645641432219e-06,
+          "maximum": -2.9151140019870314e-05,
+          "relaxation": 1.0
+        },
+        "metadata_print_rounding_radii": {
+          "GEOMETRY": [
+            "5E-21",
+            "5E-20",
+            "5E-17",
+            "5E-17",
+            "5E-17",
+            "5E-17",
+            "5E-17"
+          ],
+          "REQUESTED": [
+            "5E-12",
+            "5E-17",
+            "5E-17",
+            "5E-17",
+            "5E-17",
+            "5E-17"
+          ],
+          "SOLVED": [
+            "5E-17",
+            "5E-12",
+            "5E-17",
+            "5E-17",
+            "5E-18"
+          ],
+          "RESIDUAL": [
+            "5E-23",
+            "5E-22",
+            "5E-17"
+          ],
+          "COEFFICIENTS": [
+            "5E-18",
+            "5E-19",
+            "5E-19",
+            "5E-19",
+            "5E-18",
+            "5E-19"
+          ]
+        },
+        "array_max_print_rounding_radii": {
+          "PANEL": [
+            "5E-17",
+            "5E-17",
+            "5E-19",
+            "5E-17",
+            "5E-19"
+          ],
+          "WAKE": [
+            "5E-17",
+            "5E-17",
+            "5E-19",
+            "5E-17",
+            "5E-19"
+          ],
+          "SFLOW": [
+            "5E-17",
+            "5E-19",
+            "5E-19",
+            "5E-19",
+            "5E-17"
+          ],
+          "WFLOW": [
+            "5E-18",
+            "5E-19",
+            "5E-19"
+          ]
+        }
+      }
+    },
+    {
+      "arm": "surface_N1600",
+      "N": 1600,
+      "WN": 256,
+      "Re": 500000,
+      "outcome": "saved_target",
+      "coefficients": {
+        "CL": 0.1442806754001431,
+        "CD": 0.04088355123229037,
+        "CDp": 0.03797820523173167,
+        "CM": -0.09471454976881499,
+        "top_xtr": 0.8207360771120271,
+        "bot_xtr": 0.01806079926610456
+      },
+      "iterations": 99,
+      "rms": 1.822e-05,
+      "spacing": {
+        "upper_whole_contour": {
+          "nodes": 758,
+          "adjacent_pairs": 757,
+          "ds_over_chord_min": 0.00018821786868877913,
+          "ds_over_chord_max": 0.001816762022092195,
+          "dx_over_chord_min": 7.093080786832838e-06,
+          "dx_over_chord_max": 0.0018059793898027032
+        },
+        "upper_declared_window": {
+          "nodes": 111,
+          "adjacent_pairs": 110,
+          "ds_over_chord_min": 0.00018821786868877913,
+          "ds_over_chord_max": 0.0002589865462550814,
+          "dx_over_chord_min": 0.00012276141025781284,
+          "dx_over_chord_max": 0.0001739625538128911
+        },
+        "upper_fixed_control_transition_band": {
+          "nodes": 17,
+          "adjacent_pairs": 16,
+          "ds_over_chord_min": 0.0018166707081903877,
+          "ds_over_chord_max": 0.0018167435208396733,
+          "dx_over_chord_min": 0.0017826199334805004,
+          "dx_over_chord_max": 0.0017852168201142327
+        },
+        "lower_whole_contour": {
+          "nodes": 843,
+          "adjacent_pairs": 842,
+          "ds_over_chord_min": 0.00018593523415496202,
+          "ds_over_chord_max": 0.001834273776176205,
+          "dx_over_chord_min": 6.271523880725644e-06,
+          "dx_over_chord_max": 0.0018342032370537997
+        },
+        "lower_declared_window": {
+          "nodes": 236,
+          "adjacent_pairs": 235,
+          "ds_over_chord_min": 0.00018593523415496202,
+          "ds_over_chord_max": 0.00022105390962687445,
+          "dx_over_chord_min": 0.00018117172974154577,
+          "dx_over_chord_max": 0.00020936657637516017
+        },
+        "lower_fixed_control_transition_band": {
+          "nodes": 159,
+          "adjacent_pairs": 158,
+          "ds_over_chord_min": 0.00018593523415496202,
+          "ds_over_chord_max": 0.00019529162723751523,
+          "dx_over_chord_min": 0.00018117172974154577,
+          "dx_over_chord_max": 0.00019216225904541626
+        }
+      },
+      "measurement": {
+        "wake": {
+          "requested_span": 1.0009107852596337,
+          "measured_span": 1.0009107852925383,
+          "span_residual": 3.2904567959235465e-11,
+          "first_spacing_s": 0.0008232592091648172,
+          "endpoint": {
+            "s": 3.0484073175501907,
+            "x": 1.9965972356140396,
+            "y": -0.09308802727049688,
+            "x_over_chord": 1.996010833673119,
+            "y_over_chord": -0.08950620548419946,
+            "index": 256
+          }
+        },
+        "transition_windows": {
+          "upper": {
+            "transition_x_over_chord": 0.8207360771120271,
+            "transition_ibl": 618,
+            "trailing_edge_ibl": 722,
+            "range": [
+              0.8207360771120271,
+              0.8507360771120271
+            ],
+            "nodes": 17,
+            "adjacent_pair_count": 16,
+            "max_velocity_step": 0.002042569243922765,
+            "velocity_step_indices": [
+              95,
+              94
+            ],
+            "max_hk_drop": 0.05297118152731084,
+            "hk_drop_indices": [
+              97,
+              96
+            ]
+          },
+          "lower": {
+            "transition_x_over_chord": 0.01806079926610456,
+            "transition_ibl": 138,
+            "trailing_edge_ibl": 880,
+            "range": [
+              0.01806079926610456,
+              0.048060799266104556
+            ],
+            "nodes": 159,
+            "adjacent_pair_count": 158,
+            "max_velocity_step": 0.005472981410546751,
+            "velocity_step_indices": [
+              858,
+              859
+            ],
+            "max_hk_drop": 25.401885507942822,
+            "hk_drop_indices": [
+              858,
+              859
+            ]
+          }
+        },
+        "cp_identity_check": true,
+        "surface_flow_count": 1600,
+        "missing_surface_flow_count": 0,
+        "wake_flow_count": 256,
+        "missing_wake_flow_count": 0,
+        "max_cp_identity_residual": 0.0,
+        "theta_nonpositive_count": 0,
+        "flags": {
+          "ready": true,
+          "viscous": true,
+          "wake": true,
+          "pointers": true,
+          "initialized": true,
+          "raw_converged": true,
+          "converged": true,
+          "flow_available": true
+        },
+        "counts": [
+          1600,
+          256,
+          256
+        ],
+        "geometry": {
+          "xle": -0.000904613689601601,
+          "yle": 0.003514874667177635,
+          "xte": 1.0,
+          "yte": 0.0,
+          "chord": 1.0009107852596337,
+          "wake_length": 1.0,
+          "target_span": 1.0009107852596337
+        },
+        "residual": {
+          "rms": 1.8222958538349523e-05,
+          "maximum": -0.0005832343127362221,
+          "relaxation": 1.0
+        },
+        "metadata_print_rounding_radii": {
+          "GEOMETRY": [
+            "5E-21",
+            "5E-20",
+            "5E-17",
+            "5E-17",
+            "5E-17",
+            "5E-17",
+            "5E-17"
+          ],
+          "REQUESTED": [
+            "5E-12",
+            "5E-17",
+            "5E-17",
+            "5E-17",
+            "5E-17",
+            "5E-17"
+          ],
+          "SOLVED": [
+            "5E-17",
+            "5E-12",
+            "5E-17",
+            "5E-17",
+            "5E-18"
+          ],
+          "RESIDUAL": [
+            "5E-22",
+            "5E-21",
+            "5E-17"
+          ],
+          "COEFFICIENTS": [
+            "5E-18",
+            "5E-19",
+            "5E-19",
+            "5E-19",
+            "5E-18",
+            "5E-19"
+          ]
+        },
+        "array_max_print_rounding_radii": {
+          "PANEL": [
+            "5E-17",
+            "5E-17",
+            "5E-19",
+            "5E-17",
+            "5E-19"
+          ],
+          "WAKE": [
+            "5E-17",
+            "5E-17",
+            "5E-19",
+            "5E-17",
+            "5E-19"
+          ],
+          "SFLOW": [
+            "5E-17",
+            "5E-19",
+            "5E-19",
+            "5E-19",
+            "5E-17"
+          ],
+          "WFLOW": [
+            "5E-17",
+            "5E-19",
+            "5E-19"
+          ]
+        }
+      }
+    },
+    {
+      "arm": "wake_128",
+      "N": 800,
+      "WN": 128,
+      "Re": 500000,
+      "outcome": "saved_target",
+      "coefficients": {
+        "CL": 0.14428803874926555,
+        "CD": 0.04147997010092233,
+        "CDp": 0.038575187921876634,
+        "CM": -0.09439801043295676,
+        "top_xtr": 0.8185363256527349,
+        "bot_xtr": 0.01799524834905332
+      },
+      "iterations": 96,
+      "rms": 2.992e-06,
+      "spacing": {
+        "upper_whole_contour": {
+          "nodes": 379,
+          "adjacent_pairs": 378,
+          "ds_over_chord_min": 0.0003768510045121844,
+          "ds_over_chord_max": 0.0036373741866556415,
+          "dx_over_chord_min": 4.0855424525106035e-05,
+          "dx_over_chord_max": 0.003615785423267348
+        },
+        "upper_declared_window": {
+          "nodes": 55,
+          "adjacent_pairs": 54,
+          "ds_over_chord_min": 0.0003768510045121844,
+          "ds_over_chord_max": 0.000500542856655876,
+          "dx_over_chord_min": 0.00024580616158898297,
+          "dx_over_chord_max": 0.00034309141301478926
+        },
+        "upper_fixed_control_transition_band": {
+          "nodes": 8,
+          "adjacent_pairs": 7,
+          "ds_over_chord_min": 0.003637207882620331,
+          "ds_over_chord_max": 0.0036373259549220605,
+          "dx_over_chord_min": 0.003569466617565298,
+          "dx_over_chord_max": 0.0035736341976280173
+        },
+        "lower_whole_contour": {
+          "nodes": 422,
+          "adjacent_pairs": 421,
+          "ds_over_chord_min": 0.0003722744013960873,
+          "ds_over_chord_max": 0.003672431260741567,
+          "dx_over_chord_min": 1.1461936784448938e-05,
+          "dx_over_chord_max": 0.003672290015661661
+        },
+        "lower_declared_window": {
+          "nodes": 118,
+          "adjacent_pairs": 117,
+          "ds_over_chord_min": 0.0003722744013960873,
+          "ds_over_chord_max": 0.00043690307046079425,
+          "dx_over_chord_min": 0.00036275228048011227,
+          "dx_over_chord_max": 0.00041606703788670506
+        },
+        "lower_fixed_control_transition_band": {
+          "nodes": 80,
+          "adjacent_pairs": 79,
+          "ds_over_chord_min": 0.0003722744013960873,
+          "ds_over_chord_max": 0.00039099097342650284,
+          "dx_over_chord_min": 0.00036275228048011227,
+          "dx_over_chord_max": 0.0003847283578775687
+        }
+      },
+      "measurement": {
+        "wake": {
+          "requested_span": 1.000910784601166,
+          "measured_span": 1.0009107846260998,
+          "span_residual": 2.4933832776241616e-11,
+          "first_spacing_s": 0.0016680817187668673,
+          "endpoint": {
+            "s": 3.0484040072617224,
+            "x": 1.9965903312113247,
+            "y": -0.09315767069918132,
+            "x_over_chord": 1.996004187747136,
+            "y_over_chord": -0.08957572985227369,
+            "index": 128
+          }
+        },
+        "transition_windows": {
+          "upper": {
+            "transition_x_over_chord": 0.8185363256527349,
+            "transition_ibl": 309,
+            "trailing_edge_ibl": 361,
+            "range": [
+              0.8185363256527349,
+              0.848536325652735
+            ],
+            "nodes": 8,
+            "adjacent_pair_count": 7,
+            "max_velocity_step": 0.004060294000850506,
+            "velocity_step_indices": [
+              49,
+              48
+            ],
+            "max_hk_drop": 0.10558621030394377,
+            "hk_drop_indices": [
+              50,
+              49
+            ]
+          },
+          "lower": {
+            "transition_x_over_chord": 0.01799524834905332,
+            "transition_ibl": 70,
+            "trailing_edge_ibl": 441,
+            "range": [
+              0.01799524834905332,
+              0.04799524834905332
+            ],
+            "nodes": 80,
+            "adjacent_pair_count": 79,
+            "max_velocity_step": 0.010547063152441805,
+            "velocity_step_indices": [
+              429,
+              430
+            ],
+            "max_hk_drop": 42.50334276641081,
+            "hk_drop_indices": [
+              429,
+              430
+            ]
+          }
+        },
+        "cp_identity_check": true,
+        "surface_flow_count": 800,
+        "missing_surface_flow_count": 0,
+        "wake_flow_count": 128,
+        "missing_wake_flow_count": 0,
+        "max_cp_identity_residual": 0.0,
+        "theta_nonpositive_count": 0,
+        "flags": {
+          "ready": true,
+          "viscous": true,
+          "wake": true,
+          "pointers": true,
+          "initialized": true,
+          "raw_converged": true,
+          "converged": true,
+          "flow_available": true
+        },
+        "counts": [
+          800,
+          128,
+          128
+        ],
+        "geometry": {
+          "xle": -0.0009046127504331275,
+          "yle": 0.0035149545982056936,
+          "xte": 1.0,
+          "yte": 0.0,
+          "chord": 1.000910784601166,
+          "wake_length": 1.0,
+          "target_span": 1.000910784601166
+        },
+        "residual": {
+          "rms": 2.992015587003764e-06,
+          "maximum": 5.545877700743846e-05,
+          "relaxation": 1.0
+        },
+        "metadata_print_rounding_radii": {
+          "GEOMETRY": [
+            "5E-21",
+            "5E-20",
+            "5E-17",
+            "5E-17",
+            "5E-17",
+            "5E-17",
+            "5E-17"
+          ],
+          "REQUESTED": [
+            "5E-12",
+            "5E-17",
+            "5E-17",
+            "5E-17",
+            "5E-17",
+            "5E-17"
+          ],
+          "SOLVED": [
+            "5E-17",
+            "5E-12",
+            "5E-17",
+            "5E-17",
+            "5E-18"
+          ],
+          "RESIDUAL": [
+            "5E-23",
+            "5E-22",
+            "5E-17"
+          ],
+          "COEFFICIENTS": [
+            "5E-18",
+            "5E-19",
+            "5E-19",
+            "5E-19",
+            "5E-18",
+            "5E-19"
+          ]
+        },
+        "array_max_print_rounding_radii": {
+          "PANEL": [
+            "5E-17",
+            "5E-17",
+            "5E-19",
+            "5E-17",
+            "5E-19"
+          ],
+          "WAKE": [
+            "5E-17",
+            "5E-17",
+            "5E-19",
+            "5E-17",
+            "5E-19"
+          ],
+          "SFLOW": [
+            "5E-17",
+            "5E-19",
+            "5E-19",
+            "5E-19",
+            "5E-17"
+          ],
+          "WFLOW": [
+            "5E-17",
+            "5E-19",
+            "5E-19"
+          ]
+        }
+      }
+    },
+    {
+      "arm": "wake_512",
+      "N": 800,
+      "WN": 512,
+      "Re": 500000,
+      "outcome": "saved_target",
+      "coefficients": {
+        "CL": 0.14429772672901833,
+        "CD": 0.041514412462502384,
+        "CDp": 0.03860961984349892,
+        "CM": -0.09437156929056605,
+        "top_xtr": 0.818380432150029,
+        "bot_xtr": 0.017997448546822278
+      },
+      "iterations": 150,
+      "rms": 1.407e-06,
+      "spacing": {
+        "upper_whole_contour": {
+          "nodes": 379,
+          "adjacent_pairs": 378,
+          "ds_over_chord_min": 0.0003768510045121844,
+          "ds_over_chord_max": 0.0036373741866556415,
+          "dx_over_chord_min": 4.0855424525106035e-05,
+          "dx_over_chord_max": 0.003615785423267348
+        },
+        "upper_declared_window": {
+          "nodes": 55,
+          "adjacent_pairs": 54,
+          "ds_over_chord_min": 0.0003768510045121844,
+          "ds_over_chord_max": 0.000500542856655876,
+          "dx_over_chord_min": 0.00024580616158898297,
+          "dx_over_chord_max": 0.00034309141301478926
+        },
+        "upper_fixed_control_transition_band": {
+          "nodes": 8,
+          "adjacent_pairs": 7,
+          "ds_over_chord_min": 0.003637207882620331,
+          "ds_over_chord_max": 0.0036373259549220605,
+          "dx_over_chord_min": 0.003569466617565298,
+          "dx_over_chord_max": 0.0035736341976280173
+        },
+        "lower_whole_contour": {
+          "nodes": 422,
+          "adjacent_pairs": 421,
+          "ds_over_chord_min": 0.0003722744013960873,
+          "ds_over_chord_max": 0.003672431260741567,
+          "dx_over_chord_min": 1.1461936784448938e-05,
+          "dx_over_chord_max": 0.003672290015661661
+        },
+        "lower_declared_window": {
+          "nodes": 118,
+          "adjacent_pairs": 117,
+          "ds_over_chord_min": 0.0003722744013960873,
+          "ds_over_chord_max": 0.00043690307046079425,
+          "dx_over_chord_min": 0.00036275228048011227,
+          "dx_over_chord_max": 0.00041606703788670506
+        },
+        "lower_fixed_control_transition_band": {
+          "nodes": 80,
+          "adjacent_pairs": 79,
+          "ds_over_chord_min": 0.0003722744013960873,
+          "ds_over_chord_max": 0.00039099097342650284,
+          "dx_over_chord_min": 0.00036275228048011227,
+          "dx_over_chord_max": 0.0003847283578775687
+        }
+      },
+      "measurement": {
+        "wake": {
+          "requested_span": 1.000910784601166,
+          "measured_span": 1.00091099246688,
+          "span_residual": 2.0786571397479747e-07,
+          "first_spacing_s": 0.0016680817187668673,
+          "endpoint": {
+            "s": 3.0484042151025026,
+            "x": 1.9966012811044438,
+            "y": -0.09304310572429758,
+            "x_over_chord": 1.9960147256507206,
+            "y_over_chord": -0.08946123141388457,
+            "index": 512
+          }
+        },
+        "transition_windows": {
+          "upper": {
+            "transition_x_over_chord": 0.818380432150029,
+            "transition_ibl": 309,
+            "trailing_edge_ibl": 361,
+            "range": [
+              0.818380432150029,
+              0.848380432150029
+            ],
+            "nodes": 8,
+            "adjacent_pair_count": 7,
+            "max_velocity_step": 0.004061126744526522,
+            "velocity_step_indices": [
+              49,
+              48
+            ],
+            "max_hk_drop": 0.10568220715985621,
+            "hk_drop_indices": [
+              50,
+              49
+            ]
+          },
+          "lower": {
+            "transition_x_over_chord": 0.017997448546822278,
+            "transition_ibl": 70,
+            "trailing_edge_ibl": 441,
+            "range": [
+              0.017997448546822278,
+              0.04799744854682228
+            ],
+            "nodes": 80,
+            "adjacent_pair_count": 79,
+            "max_velocity_step": 0.010598383957924007,
+            "velocity_step_indices": [
+              429,
+              430
+            ],
+            "max_hk_drop": 42.96114567960586,
+            "hk_drop_indices": [
+              429,
+              430
+            ]
+          }
+        },
+        "cp_identity_check": true,
+        "surface_flow_count": 800,
+        "missing_surface_flow_count": 0,
+        "wake_flow_count": 512,
+        "missing_wake_flow_count": 0,
+        "max_cp_identity_residual": 0.0,
+        "theta_nonpositive_count": 0,
+        "flags": {
+          "ready": true,
+          "viscous": true,
+          "wake": true,
+          "pointers": true,
+          "initialized": true,
+          "raw_converged": true,
+          "converged": true,
+          "flow_available": true
+        },
+        "counts": [
+          800,
+          512,
+          512
+        ],
+        "geometry": {
+          "xle": -0.0009046127504331275,
+          "yle": 0.0035149545982056936,
+          "xte": 1.0,
+          "yte": 0.0,
+          "chord": 1.000910784601166,
+          "wake_length": 1.0,
+          "target_span": 1.000910784601166
+        },
+        "residual": {
+          "rms": 1.406812772842399e-06,
+          "maximum": -2.3303770028225005e-05,
+          "relaxation": 1.0
+        },
+        "metadata_print_rounding_radii": {
+          "GEOMETRY": [
+            "5E-21",
+            "5E-20",
+            "5E-17",
+            "5E-17",
+            "5E-17",
+            "5E-17",
+            "5E-17"
+          ],
+          "REQUESTED": [
+            "5E-12",
+            "5E-17",
+            "5E-17",
+            "5E-17",
+            "5E-17",
+            "5E-17"
+          ],
+          "SOLVED": [
+            "5E-17",
+            "5E-12",
+            "5E-17",
+            "5E-17",
+            "5E-18"
+          ],
+          "RESIDUAL": [
+            "5E-23",
+            "5E-22",
+            "5E-17"
+          ],
+          "COEFFICIENTS": [
+            "5E-18",
+            "5E-19",
+            "5E-19",
+            "5E-19",
+            "5E-18",
+            "5E-19"
+          ]
+        },
+        "array_max_print_rounding_radii": {
+          "PANEL": [
+            "5E-17",
+            "5E-17",
+            "5E-19",
+            "5E-17",
+            "5E-19"
+          ],
+          "WAKE": [
+            "5E-17",
+            "5E-17",
+            "5E-19",
+            "5E-17",
+            "5E-19"
+          ],
+          "SFLOW": [
+            "5E-17",
+            "5E-19",
+            "5E-19",
+            "5E-19",
+            "5E-17"
+          ],
+          "WFLOW": [
+            "5E-18",
+            "5E-19",
+            "5E-19"
+          ]
+        }
+      }
+    },
+    {
+      "arm": "scope_Re1M",
+      "N": 800,
+      "WN": 256,
+      "Re": 1000000,
+      "outcome": "nonconverged",
+      "coefficients": null,
+      "iterations": 200,
+      "rms": 1.912,
+      "spacing": {
+        "upper_whole_contour": {
+          "nodes": 379,
+          "adjacent_pairs": 378,
+          "ds_over_chord_min": 0.0003768510045121844,
+          "ds_over_chord_max": 0.0036373741866556415,
+          "dx_over_chord_min": 4.0855424525106035e-05,
+          "dx_over_chord_max": 0.003615785423267348
+        },
+        "upper_declared_window": {
+          "nodes": 55,
+          "adjacent_pairs": 54,
+          "ds_over_chord_min": 0.0003768510045121844,
+          "ds_over_chord_max": 0.000500542856655876,
+          "dx_over_chord_min": 0.00024580616158898297,
+          "dx_over_chord_max": 0.00034309141301478926
+        },
+        "upper_fixed_control_transition_band": {
+          "nodes": 8,
+          "adjacent_pairs": 7,
+          "ds_over_chord_min": 0.003637207882620331,
+          "ds_over_chord_max": 0.0036373259549220605,
+          "dx_over_chord_min": 0.003569466617565298,
+          "dx_over_chord_max": 0.0035736341976280173
+        },
+        "lower_whole_contour": {
+          "nodes": 422,
+          "adjacent_pairs": 421,
+          "ds_over_chord_min": 0.0003722744013960873,
+          "ds_over_chord_max": 0.003672431260741567,
+          "dx_over_chord_min": 1.1461936784448938e-05,
+          "dx_over_chord_max": 0.003672290015661661
+        },
+        "lower_declared_window": {
+          "nodes": 118,
+          "adjacent_pairs": 117,
+          "ds_over_chord_min": 0.0003722744013960873,
+          "ds_over_chord_max": 0.00043690307046079425,
+          "dx_over_chord_min": 0.00036275228048011227,
+          "dx_over_chord_max": 0.00041606703788670506
+        },
+        "lower_fixed_control_transition_band": {
+          "nodes": 80,
+          "adjacent_pairs": 79,
+          "ds_over_chord_min": 0.0003722744013960873,
+          "ds_over_chord_max": 0.00039099097342650284,
+          "dx_over_chord_min": 0.00036275228048011227,
+          "dx_over_chord_max": 0.0003847283578775687
+        }
+      },
+      "measurement": {
+        "wake": {
+          "requested_span": 1.000910784601166,
+          "measured_span": 1.000910959546227,
+          "span_residual": 1.7494506110438124e-07,
+          "first_spacing_s": 0.0016680817187668673,
+          "endpoint": {
+            "s": 3.0484041821818497,
+            "x": 1.9965983434413879,
+            "y": -0.09307409362670237,
+            "x_over_chord": 1.9960118994018394,
+            "y_over_chord": -0.08949220123473103,
+            "index": 256
+          }
+        },
+        "transition_windows": null,
+        "cp_identity_check": null,
+        "surface_flow_count": 0,
+        "missing_surface_flow_count": 0,
+        "wake_flow_count": 0,
+        "missing_wake_flow_count": 0,
+        "max_cp_identity_residual": null,
+        "theta_nonpositive_count": 0,
+        "flags": {
+          "ready": true,
+          "viscous": true,
+          "wake": true,
+          "pointers": true,
+          "initialized": true,
+          "raw_converged": false,
+          "converged": false,
+          "flow_available": false
+        },
+        "counts": [
+          800,
+          256,
+          256
+        ],
+        "geometry": {
+          "xle": -0.0009046127504331275,
+          "yle": 0.0035149545982056936,
+          "xte": 1.0,
+          "yte": 0.0,
+          "chord": 1.000910784601166,
+          "wake_length": 1.0,
+          "target_span": 1.000910784601166
+        },
+        "residual": {
+          "rms": 1.9122233199085628,
+          "maximum": -6.406351472481598,
+          "relaxation": 0.0780475442453858
+        },
+        "metadata_print_rounding_radii": {
+          "GEOMETRY": [
+            "5E-21",
+            "5E-20",
+            "5E-17",
+            "5E-17",
+            "5E-17",
+            "5E-17",
+            "5E-17"
+          ],
+          "REQUESTED": [
+            "5E-11",
+            "5E-17",
+            "5E-17",
+            "5E-17",
+            "5E-17",
+            "5E-17"
+          ],
+          "SOLVED": [
+            "5E-17",
+            "5E-11",
+            "5E-17",
+            "5E-17",
+            "5E-18"
+          ],
+          "RESIDUAL": [
+            "5E-17",
+            "5E-17",
+            "5E-19"
+          ]
+        },
+        "array_max_print_rounding_radii": {
+          "PANEL": [
+            "5E-17",
+            "5E-17",
+            "5E-19",
+            "5E-17",
+            "5E-19"
+          ],
+          "WAKE": [
+            "5E-17",
+            "5E-17",
+            "5E-19",
+            "5E-17",
+            "5E-19"
+          ]
+        }
+      }
+    }
+  ],
+  "successive_surface_differences": {
+    "CL": [
+      "0.00054163924968323",
+      "-0.00001630098837986"
+    ],
+    "CD": [
+      "-0.000104423264722028",
+      "-0.000631993763918136"
+    ]
+  },
+  "full_audit_sha256": "51ad019b72734645111946ae634a19dbe6e50a4d774cc92f295416a809bd24e8",
+  "numerical_error_bound": null,
+  "numerical_accuracy_gate": "unresolved",
+  "training_gate": "blocked"
+}
