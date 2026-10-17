@@ -1,0 +1,1091 @@
+{
+  "checks": 20544,
+  "issues": [],
+  "control": {
+    "directory": "case_0002",
+    "target_id": "335670fa84abb909eb14707d3d38534bf15dc8ae58d53a44ca3870fbbb458249",
+    "designation": "6208",
+    "panels": 1600,
+    "wake_token": "256",
+    "initialization": "cold",
+    "vacc": 0,
+    "effective_vacc": 0.0,
+    "target_state": "saved_target",
+    "accepted": true,
+    "target_attempted": true,
+    "setup_state": "valid",
+    "finalization_state": "valid",
+    "return_code": 0,
+    "right_censored": false,
+    "elapsed_s": 741.5441769999998,
+    "saved_target_step": true,
+    "saved_target_step_rejected_as_procedure": false,
+    "observed_finalization_ieee_flags": [],
+    "ieee_flag_origin": null,
+    "total_logged_iterations": 99,
+    "target_elapsed_s": 741.1811863000003,
+    "target_logged_iterations": 99,
+    "high_precision_coefficients": {
+      "CL": 0.1442806754001431,
+      "CD": 0.04088355123229037,
+      "CDp": 0.03797820523173167,
+      "CM": -0.09471454976881499,
+      "top_xtr": 0.8207360771120271,
+      "bot_xtr": 0.01806079926610456
+    },
+    "steps": [
+      {
+        "step_id": "step_001",
+        "role": "target",
+        "alpha_deg": -4,
+        "state": "saved",
+        "accepted": true,
+        "right_censored": false,
+        "rejection_reason": null,
+        "last_logged_iteration": 99,
+        "last_logged_rms": 1.822e-05,
+        "last_logged_rms_token": "0.1822E-04",
+        "iteration_budget_completed": false,
+        "elapsed_s": 741.1811863000003,
+        "raw_export_parse_error": null,
+        "raw_current_export_flags": {
+          "ready": true,
+          "viscous": true,
+          "wake": true,
+          "pointers": true,
+          "initialized": true,
+          "raw_converged": true,
+          "converged": true,
+          "flow_available": true
+        },
+        "raw_export_residual": {
+          "rms": 1.8222958538349523e-05,
+          "maximum": -0.0005832343127362221,
+          "relaxation": 1.0
+        },
+        "raw_missing_flow_counts": {
+          "SFLOW": 0,
+          "WFLOW": 0
+        },
+        "raw_coefficients_present": true,
+        "measurement": {
+          "wake": {
+            "requested_span": 1.0009107852596337,
+            "measured_span": 1.0009107852925383,
+            "span_residual": 3.2904567959235465e-11,
+            "first_spacing_s": 0.0008232592091648172,
+            "endpoint": {
+              "s": 3.0484073175501907,
+              "x": 1.9965972356140396,
+              "y": -0.09308802727049688,
+              "x_over_chord": 1.996010833673119,
+              "y_over_chord": -0.08950620548419946,
+              "index": 256
+            }
+          },
+          "transition_windows": {
+            "upper": {
+              "transition_x_over_chord": 0.8207360771120271,
+              "transition_ibl": 618,
+              "trailing_edge_ibl": 722,
+              "range": [
+                0.8207360771120271,
+                0.8507360771120271
+              ],
+              "nodes": 17,
+              "adjacent_pair_count": 16,
+              "max_velocity_step": 0.002042569243922765,
+              "velocity_step_indices": [
+                95,
+                94
+              ],
+              "max_hk_drop": 0.05297118152731084,
+              "hk_drop_indices": [
+                97,
+                96
+              ]
+            },
+            "lower": {
+              "transition_x_over_chord": 0.01806079926610456,
+              "transition_ibl": 138,
+              "trailing_edge_ibl": 880,
+              "range": [
+                0.01806079926610456,
+                0.048060799266104556
+              ],
+              "nodes": 159,
+              "adjacent_pair_count": 158,
+              "max_velocity_step": 0.005472981410546751,
+              "velocity_step_indices": [
+                858,
+                859
+              ],
+              "max_hk_drop": 25.401885507942822,
+              "hk_drop_indices": [
+                858,
+                859
+              ]
+            }
+          },
+          "cp_identity_check": true,
+          "surface_flow_count": 1600,
+          "missing_surface_flow_count": 0,
+          "wake_flow_count": 256,
+          "missing_wake_flow_count": 0,
+          "max_cp_identity_residual": 0.0,
+          "theta_nonpositive_count": 0,
+          "flags": {
+            "ready": true,
+            "viscous": true,
+            "wake": true,
+            "pointers": true,
+            "initialized": true,
+            "raw_converged": true,
+            "converged": true,
+            "flow_available": true
+          },
+          "counts": [
+            1600,
+            256,
+            256
+          ],
+          "geometry": {
+            "xle": -0.000904613689601601,
+            "yle": 0.003514874667177635,
+            "xte": 1.0,
+            "yte": 0.0,
+            "chord": 1.0009107852596337,
+            "wake_length": 1.0,
+            "target_span": 1.0009107852596337
+          },
+          "residual": {
+            "rms": 1.8222958538349523e-05,
+            "maximum": -0.0005832343127362221,
+            "relaxation": 1.0
+          },
+          "metadata_print_rounding_radii": {
+            "GEOMETRY": [
+              "5E-21",
+              "5E-20",
+              "5E-17",
+              "5E-17",
+              "5E-17",
+              "5E-17",
+              "5E-17"
+            ],
+            "REQUESTED": [
+              "5E-12",
+              "5E-17",
+              "5E-17",
+              "5E-17",
+              "5E-17",
+              "5E-17"
+            ],
+            "SOLVED": [
+              "5E-17",
+              "5E-12",
+              "5E-17",
+              "5E-17",
+              "5E-18"
+            ],
+            "RESIDUAL": [
+              "5E-22",
+              "5E-21",
+              "5E-17"
+            ],
+            "COEFFICIENTS": [
+              "5E-18",
+              "5E-19",
+              "5E-19",
+              "5E-19",
+              "5E-18",
+              "5E-19"
+            ]
+          },
+          "array_max_print_rounding_radii": {
+            "PANEL": [
+              "5E-17",
+              "5E-17",
+              "5E-19",
+              "5E-17",
+              "5E-19"
+            ],
+            "WAKE": [
+              "5E-17",
+              "5E-17",
+              "5E-19",
+              "5E-17",
+              "5E-19"
+            ],
+            "SFLOW": [
+              "5E-17",
+              "5E-19",
+              "5E-19",
+              "5E-19",
+              "5E-17"
+            ],
+            "WFLOW": [
+              "5E-17",
+              "5E-19",
+              "5E-19"
+            ]
+          }
+        },
+        "high_precision_coefficients": {
+          "CL": 0.1442806754001431,
+          "CD": 0.04088355123229037,
+          "CDp": 0.03797820523173167,
+          "CM": -0.09471454976881499,
+          "top_xtr": 0.8207360771120271,
+          "bot_xtr": 0.01806079926610456
+        }
+      }
+    ],
+    "geometry_sha256": "922ede2d2e40fd679d7cea3d84e50f661e35b04cb8159d5028711617a84e41c1",
+    "surface_sha256": "37fe26ef60e622d76b7c148c4666d64dcc206413c208f96fce73e382cad6ff53",
+    "operative_geometry": {
+      "xle": -0.000904613689601601,
+      "yle": 0.003514874667177635,
+      "xte": 1.0,
+      "yte": 0.0,
+      "chord": 1.0009107852596337,
+      "wake_length": 1.0,
+      "target_span": 1.0009107852596337
+    },
+    "operative_panels_sha256": "39f1be8ecb12cb757b46ce71fbccea7cd1ff3f0792841a49d666da522039d567",
+    "R": 2,
+    "setup_spacing": {
+      "upper_whole_contour": {
+        "nodes": 758,
+        "adjacent_pairs": 757,
+        "ds_over_chord_min": 0.00018821786868877913,
+        "ds_over_chord_max": 0.001816762022092195,
+        "dx_over_chord_min": 7.093080786832838e-06,
+        "dx_over_chord_max": 0.0018059793898027032
+      },
+      "upper_declared_window": {
+        "nodes": 111,
+        "adjacent_pairs": 110,
+        "ds_over_chord_min": 0.00018821786868877913,
+        "ds_over_chord_max": 0.0002589865462550814,
+        "dx_over_chord_min": 0.00012276141025781284,
+        "dx_over_chord_max": 0.0001739625538128911
+      },
+      "lower_whole_contour": {
+        "nodes": 843,
+        "adjacent_pairs": 842,
+        "ds_over_chord_min": 0.00018593523415496202,
+        "ds_over_chord_max": 0.001834273776176205,
+        "dx_over_chord_min": 6.271523880725644e-06,
+        "dx_over_chord_max": 0.0018342032370537997
+      },
+      "lower_declared_window": {
+        "nodes": 236,
+        "adjacent_pairs": 235,
+        "ds_over_chord_min": 0.00018593523415496202,
+        "ds_over_chord_max": 0.00022105390962687445,
+        "dx_over_chord_min": 0.00018117172974154577,
+        "dx_over_chord_max": 0.00020936657637516017
+      },
+      "lower_sharp_lower_feature": {
+        "nodes": 16,
+        "adjacent_pairs": 15,
+        "ds_over_chord_min": 0.00019305663761937883,
+        "ds_over_chord_max": 0.0001933199069673871,
+        "dx_over_chord_min": 0.00019191995217316196,
+        "dx_over_chord_max": 0.00019230916899859105
+      },
+      "lower_lower_control_transition_band": {
+        "nodes": 159,
+        "adjacent_pairs": 158,
+        "ds_over_chord_min": 0.00018593523415496202,
+        "ds_over_chord_max": 0.00019529162723751523,
+        "dx_over_chord_min": 0.00018117172974154577,
+        "dx_over_chord_max": 0.00019216225904541626
+      }
+    },
+    "lower_fixed_band_flow": {
+      "sharp_lower_feature": {
+        "adjacent_flow_pairs": 15,
+        "max_hk_drop": 25.401885507942822,
+        "hk_drop_indices": [
+          858,
+          859
+        ],
+        "max_velocity_step": 0.005472981410546751,
+        "velocity_step_indices": [
+          858,
+          859
+        ]
+      },
+      "lower_control_transition_band": {
+        "adjacent_flow_pairs": 158,
+        "max_hk_drop": 25.401885507942822,
+        "hk_drop_indices": [
+          858,
+          859
+        ],
+        "max_velocity_step": 0.005472981410546751,
+        "velocity_step_indices": [
+          858,
+          859
+        ]
+      }
+    },
+    "wake_spacing": {
+      "nodes": 256,
+      "first_ds_over_chord": 0.0008225100791088647,
+      "last_ds_over_chord": 0.01095663272080484,
+      "min_ds_over_chord": 0.0008225100791088647,
+      "max_ds_over_chord": 0.01095663272080484,
+      "max_indexed_coordinate_shift_over_chord": 0.0,
+      "coordinate_shift_scope": "Equal original wake indices; distribution displacement, not solution error."
+    }
+  },
+  "details": [
+    {
+      "directory": "case_0001",
+      "target_id": "d26368c1b99236be8e1a1aa35c53a0e6ddd61dd1cec158a873a39505fe8a203a",
+      "designation": "6208",
+      "panels": 1600,
+      "wake_token": "256",
+      "initialization": "cold",
+      "vacc": 0,
+      "effective_vacc": 0.0,
+      "target_state": "saved_target",
+      "accepted": true,
+      "target_attempted": true,
+      "setup_state": "valid",
+      "finalization_state": "valid",
+      "return_code": 0,
+      "right_censored": false,
+      "elapsed_s": 920.5868474000017,
+      "saved_target_step": true,
+      "saved_target_step_rejected_as_procedure": false,
+      "observed_finalization_ieee_flags": [],
+      "ieee_flag_origin": null,
+      "total_logged_iterations": 126,
+      "target_elapsed_s": 920.1266766000008,
+      "target_logged_iterations": 126,
+      "high_precision_coefficients": {
+        "CL": 0.1442106835526403,
+        "CD": 0.04151443360593718,
+        "CDp": 0.038613267508128414,
+        "CM": -0.0943687910700879,
+        "top_xtr": 0.8187212201017915,
+        "bot_xtr": 0.018062247596520215
+      },
+      "steps": [
+        {
+          "step_id": "step_001",
+          "role": "target",
+          "alpha_deg": -4,
+          "state": "saved",
+          "accepted": true,
+          "right_censored": false,
+          "rejection_reason": null,
+          "last_logged_iteration": 126,
+          "last_logged_rms": 3.644e-07,
+          "last_logged_rms_token": "0.3644E-06",
+          "iteration_budget_completed": false,
+          "elapsed_s": 920.1266766000008,
+          "raw_export_parse_error": null,
+          "raw_current_export_flags": {
+            "ready": true,
+            "viscous": true,
+            "wake": true,
+            "pointers": true,
+            "initialized": true,
+            "raw_converged": true,
+            "converged": true,
+            "flow_available": true
+          },
+          "raw_export_residual": {
+            "rms": 3.644132601469304e-07,
+            "maximum": 2.1849960144540092e-06,
+            "relaxation": 1.0
+          },
+          "raw_missing_flow_counts": {
+            "SFLOW": 0,
+            "WFLOW": 0
+          },
+          "raw_coefficients_present": true,
+          "measurement": {
+            "wake": {
+              "requested_span": 1.0009107846336396,
+              "measured_span": 1.0009107846411558,
+              "span_residual": 7.51620987671231e-12,
+              "first_spacing_s": 0.0009657580750559447,
+              "endpoint": {
+                "s": 3.048406620829729,
+                "x": 1.9965974876061232,
+                "y": -0.09308464741869064,
+                "x_over_chord": 1.9960110827863913,
+                "y_over_chord": -0.089502732339276,
+                "index": 256
+              }
+            },
+            "transition_windows": {
+              "upper": {
+                "transition_x_over_chord": 0.8187212201017915,
+                "transition_ibl": 620,
+                "trailing_edge_ibl": 725,
+                "range": [
+                  0.8187212201017915,
+                  0.8487212201017915
+                ],
+                "nodes": 17,
+                "adjacent_pair_count": 16,
+                "max_velocity_step": 0.0020017918012269487,
+                "velocity_step_indices": [
+                  96,
+                  95
+                ],
+                "max_hk_drop": 0.052065941408323546,
+                "hk_drop_indices": [
+                  98,
+                  97
+                ]
+              },
+              "lower": {
+                "transition_x_over_chord": 0.018062247596520215,
+                "transition_ibl": 125,
+                "trailing_edge_ibl": 877,
+                "range": [
+                  0.018062247596520215,
+                  0.04806224759652021
+                ],
+                "nodes": 162,
+                "adjacent_pair_count": 161,
+                "max_velocity_step": 0.004807914492569676,
+                "velocity_step_indices": [
+                  848,
+                  849
+                ],
+                "max_hk_drop": 17.77951893753908,
+                "hk_drop_indices": [
+                  848,
+                  849
+                ]
+              }
+            },
+            "cp_identity_check": true,
+            "surface_flow_count": 1600,
+            "missing_surface_flow_count": 0,
+            "wake_flow_count": 256,
+            "missing_wake_flow_count": 0,
+            "max_cp_identity_residual": 0.0,
+            "theta_nonpositive_count": 0,
+            "flags": {
+              "ready": true,
+              "viscous": true,
+              "wake": true,
+              "pointers": true,
+              "initialized": true,
+              "raw_converged": true,
+              "converged": true,
+              "flow_available": true
+            },
+            "counts": [
+              1600,
+              256,
+              256
+            ],
+            "geometry": {
+              "xle": -0.0009046127263754816,
+              "yle": 0.003514970695809029,
+              "xte": 1.0,
+              "yte": 0.0,
+              "chord": 1.0009107846336396,
+              "wake_length": 1.0,
+              "target_span": 1.0009107846336396
+            },
+            "residual": {
+              "rms": 3.644132601469304e-07,
+              "maximum": 2.1849960144540092e-06,
+              "relaxation": 1.0
+            },
+            "metadata_print_rounding_radii": {
+              "GEOMETRY": [
+                "5E-21",
+                "5E-20",
+                "5E-17",
+                "5E-17",
+                "5E-17",
+                "5E-17",
+                "5E-17"
+              ],
+              "REQUESTED": [
+                "5E-12",
+                "5E-17",
+                "5E-17",
+                "5E-17",
+                "5E-17",
+                "5E-17"
+              ],
+              "SOLVED": [
+                "5E-17",
+                "5E-12",
+                "5E-17",
+                "5E-17",
+                "5E-18"
+              ],
+              "RESIDUAL": [
+                "5E-24",
+                "5E-23",
+                "5E-17"
+              ],
+              "COEFFICIENTS": [
+                "5E-18",
+                "5E-19",
+                "5E-19",
+                "5E-19",
+                "5E-18",
+                "5E-19"
+              ]
+            },
+            "array_max_print_rounding_radii": {
+              "PANEL": [
+                "5E-17",
+                "5E-17",
+                "5E-19",
+                "5E-17",
+                "5E-19"
+              ],
+              "WAKE": [
+                "5E-17",
+                "5E-17",
+                "5E-19",
+                "5E-17",
+                "5E-19"
+              ],
+              "SFLOW": [
+                "5E-17",
+                "5E-19",
+                "5E-19",
+                "5E-19",
+                "5E-17"
+              ],
+              "WFLOW": [
+                "5E-18",
+                "5E-19",
+                "5E-19"
+              ]
+            }
+          },
+          "high_precision_coefficients": {
+            "CL": 0.1442106835526403,
+            "CD": 0.04151443360593718,
+            "CDp": 0.038613267508128414,
+            "CM": -0.0943687910700879,
+            "top_xtr": 0.8187212201017915,
+            "bot_xtr": 0.018062247596520215
+          }
+        }
+      ],
+      "geometry_sha256": "922ede2d2e40fd679d7cea3d84e50f661e35b04cb8159d5028711617a84e41c1",
+      "surface_sha256": "1f877b1a9b8e1c74893c8831dc8016cdeba4190b9237ee09032e78f7d3986f56",
+      "operative_geometry": {
+        "xle": -0.0009046127263754816,
+        "yle": 0.003514970695809029,
+        "xte": 1.0,
+        "yte": 0.0,
+        "chord": 1.0009107846336396,
+        "wake_length": 1.0,
+        "target_span": 1.0009107846336396
+      },
+      "operative_panels_sha256": "8cb761b27ee969d68f94e071c01aac2087e29f0c8ed02e22dd8766051aa42d0f",
+      "arm": "R4",
+      "R": 4,
+      "effective_settings_state": "valid",
+      "setup_spacing": {
+        "upper_whole_contour": {
+          "nodes": 753,
+          "adjacent_pairs": 752,
+          "ds_over_chord_min": 0.00018370043052893368,
+          "ds_over_chord_max": 0.0017883885789655325,
+          "dx_over_chord_min": 1.9684988107976876e-05,
+          "dx_over_chord_max": 0.001781906785190579
+        },
+        "upper_declared_window": {
+          "nodes": 112,
+          "adjacent_pairs": 111,
+          "ds_over_chord_min": 0.00018370043052893368,
+          "ds_over_chord_max": 0.00027016917878740904,
+          "dx_over_chord_min": 0.00011979576369888952,
+          "dx_over_chord_max": 0.00016965404970206016
+        },
+        "lower_whole_contour": {
+          "nodes": 848,
+          "adjacent_pairs": 847,
+          "ds_over_chord_min": 0.00018212547477827374,
+          "ds_over_chord_max": 0.001797008293394037,
+          "dx_over_chord_min": 1.2323806223469272e-05,
+          "dx_over_chord_max": 0.0017969391862411865
+        },
+        "lower_declared_window": {
+          "nodes": 240,
+          "adjacent_pairs": 239,
+          "ds_over_chord_min": 0.00018212547477827374,
+          "ds_over_chord_max": 0.00023052291591389707,
+          "dx_over_chord_min": 0.00017746505709957672,
+          "dx_over_chord_max": 0.0002189421875531108
+        },
+        "lower_sharp_lower_feature": {
+          "nodes": 16,
+          "adjacent_pairs": 15,
+          "ds_over_chord_min": 0.00018893026903088667,
+          "ds_over_chord_max": 0.0001893167843088978,
+          "dx_over_chord_min": 0.00018793504851580614,
+          "dx_over_chord_max": 0.00018817703602871938
+        },
+        "lower_lower_control_transition_band": {
+          "nodes": 162,
+          "adjacent_pairs": 161,
+          "ds_over_chord_min": 0.00018212547477827374,
+          "ds_over_chord_max": 0.00019130615307076296,
+          "dx_over_chord_min": 0.00017746505709957672,
+          "dx_over_chord_max": 0.00018804234448267787
+        }
+      },
+      "lower_fixed_band_flow": {
+        "sharp_lower_feature": {
+          "adjacent_flow_pairs": 15,
+          "max_hk_drop": 26.56549498403885,
+          "hk_drop_indices": [
+            847,
+            848
+          ],
+          "max_velocity_step": 0.004807914492569676,
+          "velocity_step_indices": [
+            848,
+            849
+          ]
+        },
+        "lower_control_transition_band": {
+          "adjacent_flow_pairs": 161,
+          "max_hk_drop": 17.77951893753908,
+          "hk_drop_indices": [
+            848,
+            849
+          ],
+          "max_velocity_step": 0.004807914492569676,
+          "velocity_step_indices": [
+            848,
+            849
+          ]
+        }
+      },
+      "wake_spacing": {
+        "nodes": 256,
+        "first_ds_over_chord": 0.0009648792778363741,
+        "last_ds_over_chord": 0.010195169060864633,
+        "min_ds_over_chord": 0.0009648792778363741,
+        "max_ds_over_chord": 0.010195169060864633,
+        "max_indexed_coordinate_shift_over_chord": 0.02401941067214181,
+        "coordinate_shift_scope": "Equal original wake indices; distribution displacement, not solution error."
+      },
+      "preregistered_density_screen": {
+        "sharp_lower_feature": {
+          "min_ds_decreases": true,
+          "max_ds_decreases": true,
+          "adjacent_pair_count_nondecreasing": true,
+          "passes": true
+        },
+        "lower_control_transition_band": {
+          "min_ds_decreases": true,
+          "max_ds_decreases": true,
+          "adjacent_pair_count_nondecreasing": true,
+          "passes": true
+        }
+      },
+      "preregistered_density_screen_passes": true,
+      "max_indexed_surface_shift_over_chord": 0.012105248844981783,
+      "accepted_coefficient_difference_from_control": {
+        "CL": -6.99918475028e-05,
+        "CD": 0.00063088237364681
+      }
+    },
+    {
+      "directory": "case_0002",
+      "target_id": "bdf47af13026de432822de622b3ee1890fc296546a9edcf15ad4b54b2823cbda",
+      "designation": "6208",
+      "panels": 1600,
+      "wake_token": "256",
+      "initialization": "cold",
+      "vacc": 0,
+      "effective_vacc": 0.0,
+      "target_state": "saved_target",
+      "accepted": true,
+      "target_attempted": true,
+      "setup_state": "valid",
+      "finalization_state": "valid",
+      "return_code": 0,
+      "right_censored": false,
+      "elapsed_s": 689.3248280000007,
+      "saved_target_step": true,
+      "saved_target_step_rejected_as_procedure": false,
+      "observed_finalization_ieee_flags": [],
+      "ieee_flag_origin": null,
+      "total_logged_iterations": 95,
+      "target_elapsed_s": 688.954961899999,
+      "target_logged_iterations": 95,
+      "high_precision_coefficients": {
+        "CL": 0.14433125409000508,
+        "CD": 0.040781231764694496,
+        "CDp": 0.03787526437392898,
+        "CM": -0.09475563426410094,
+        "top_xtr": 0.8209099557023529,
+        "bot_xtr": 0.018039108941974625
+      },
+      "steps": [
+        {
+          "step_id": "step_001",
+          "role": "target",
+          "alpha_deg": -4,
+          "state": "saved",
+          "accepted": true,
+          "right_censored": false,
+          "rejection_reason": null,
+          "last_logged_iteration": 95,
+          "last_logged_rms": 7.999e-06,
+          "last_logged_rms_token": "0.7999E-05",
+          "iteration_budget_completed": false,
+          "elapsed_s": 688.954961899999,
+          "raw_export_parse_error": null,
+          "raw_current_export_flags": {
+            "ready": true,
+            "viscous": true,
+            "wake": true,
+            "pointers": true,
+            "initialized": true,
+            "raw_converged": true,
+            "converged": true,
+            "flow_available": true
+          },
+          "raw_export_residual": {
+            "rms": 7.999060004734648e-06,
+            "maximum": -0.00012461566423352342,
+            "relaxation": 1.0
+          },
+          "raw_missing_flow_counts": {
+            "SFLOW": 0,
+            "WFLOW": 0
+          },
+          "raw_coefficients_present": true,
+          "measurement": {
+            "wake": {
+              "requested_span": 1.000910782494707,
+              "measured_span": 1.0009107824975292,
+              "span_residual": 2.822186928597148e-12,
+              "first_spacing_s": 0.0010594588821706274,
+              "endpoint": {
+                "s": 3.0484057222204055,
+                "x": 1.9965976201345847,
+                "y": -0.09308276283605625,
+                "x_over_chord": 1.9960112066452038,
+                "y_over_chord": -0.08950089444120428,
+                "index": 256
+              }
+            },
+            "transition_windows": {
+              "upper": {
+                "transition_x_over_chord": 0.8209099557023529,
+                "transition_ibl": 622,
+                "trailing_edge_ibl": 726,
+                "range": [
+                  0.8209099557023529,
+                  0.850909955702353
+                ],
+                "nodes": 17,
+                "adjacent_pair_count": 16,
+                "max_velocity_step": 0.0019949707874509226,
+                "velocity_step_indices": [
+                  95,
+                  94
+                ],
+                "max_hk_drop": 0.05170356157225786,
+                "hk_drop_indices": [
+                  97,
+                  96
+                ]
+              },
+              "lower": {
+                "transition_x_over_chord": 0.018039108941974625,
+                "transition_ibl": 118,
+                "trailing_edge_ibl": 876,
+                "range": [
+                  0.018039108941974625,
+                  0.04803910894197462
+                ],
+                "nodes": 164,
+                "adjacent_pair_count": 163,
+                "max_velocity_step": 0.005562445294696738,
+                "velocity_step_indices": [
+                  842,
+                  843
+                ],
+                "max_hk_drop": 27.79246614213919,
+                "hk_drop_indices": [
+                  842,
+                  843
+                ]
+              }
+            },
+            "cp_identity_check": true,
+            "surface_flow_count": 1600,
+            "missing_surface_flow_count": 0,
+            "wake_flow_count": 256,
+            "missing_wake_flow_count": 0,
+            "max_cp_identity_residual": 0.0,
+            "theta_nonpositive_count": 0,
+            "flags": {
+              "ready": true,
+              "viscous": true,
+              "wake": true,
+              "pointers": true,
+              "initialized": true,
+              "raw_converged": true,
+              "converged": true,
+              "flow_available": true
+            },
+            "counts": [
+              1600,
+              256,
+              256
+            ],
+            "geometry": {
+              "xle": -0.0009046107470800152,
+              "yle": 0.0035149252342843024,
+              "xte": 1.0,
+              "yte": 0.0,
+              "chord": 1.000910782494707,
+              "wake_length": 1.0,
+              "target_span": 1.000910782494707
+            },
+            "residual": {
+              "rms": 7.999060004734648e-06,
+              "maximum": -0.00012461566423352342,
+              "relaxation": 1.0
+            },
+            "metadata_print_rounding_radii": {
+              "GEOMETRY": [
+                "5E-21",
+                "5E-20",
+                "5E-17",
+                "5E-17",
+                "5E-17",
+                "5E-17",
+                "5E-17"
+              ],
+              "REQUESTED": [
+                "5E-12",
+                "5E-17",
+                "5E-17",
+                "5E-17",
+                "5E-17",
+                "5E-17"
+              ],
+              "SOLVED": [
+                "5E-17",
+                "5E-12",
+                "5E-17",
+                "5E-17",
+                "5E-18"
+              ],
+              "RESIDUAL": [
+                "5E-23",
+                "5E-21",
+                "5E-17"
+              ],
+              "COEFFICIENTS": [
+                "5E-18",
+                "5E-19",
+                "5E-19",
+                "5E-19",
+                "5E-18",
+                "5E-19"
+              ]
+            },
+            "array_max_print_rounding_radii": {
+              "PANEL": [
+                "5E-17",
+                "5E-17",
+                "5E-19",
+                "5E-17",
+                "5E-19"
+              ],
+              "WAKE": [
+                "5E-17",
+                "5E-17",
+                "5E-19",
+                "5E-17",
+                "5E-19"
+              ],
+              "SFLOW": [
+                "5E-17",
+                "5E-19",
+                "5E-19",
+                "5E-19",
+                "5E-17"
+              ],
+              "WFLOW": [
+                "5E-17",
+                "5E-19",
+                "5E-19"
+              ]
+            }
+          },
+          "high_precision_coefficients": {
+            "CL": 0.14433125409000508,
+            "CD": 0.040781231764694496,
+            "CDp": 0.03787526437392898,
+            "CM": -0.09475563426410094,
+            "top_xtr": 0.8209099557023529,
+            "bot_xtr": 0.018039108941974625
+          }
+        }
+      ],
+      "geometry_sha256": "922ede2d2e40fd679d7cea3d84e50f661e35b04cb8159d5028711617a84e41c1",
+      "surface_sha256": "7afdbf0eef9fd26a58d46b9837d5c7c208424f25ad7582bd6b2119758b2006b7",
+      "operative_geometry": {
+        "xle": -0.0009046107470800152,
+        "yle": 0.0035149252342843024,
+        "xte": 1.0,
+        "yte": 0.0,
+        "chord": 1.000910782494707,
+        "wake_length": 1.0,
+        "target_span": 1.000910782494707
+      },
+      "operative_panels_sha256": "edf0884ba4b13a272314db9246087003666ff5db1ff977a5f103bd719accd14c",
+      "arm": "R8",
+      "R": 8,
+      "effective_settings_state": "valid",
+      "setup_spacing": {
+        "upper_whole_contour": {
+          "nodes": 751,
+          "adjacent_pairs": 750,
+          "ds_over_chord_min": 0.00018129268119082429,
+          "ds_over_chord_max": 0.0017740984913842555,
+          "dx_over_chord_min": 5.2332030058366694e-06,
+          "dx_over_chord_max": 0.0017704739802605896
+        },
+        "upper_declared_window": {
+          "nodes": 113,
+          "adjacent_pairs": 112,
+          "ds_over_chord_min": 0.00018129268119082429,
+          "ds_over_chord_max": 0.0002791761290047981,
+          "dx_over_chord_min": 0.00011830069617659728,
+          "dx_over_chord_max": 0.0001676056052641213
+        },
+        "lower_whole_contour": {
+          "nodes": 850,
+          "adjacent_pairs": 849,
+          "ds_over_chord_min": 0.0001802242911031237,
+          "ds_over_chord_max": 0.0017783733438332522,
+          "dx_over_chord_min": 5.64463502848894e-05,
+          "dx_over_chord_max": 0.0017783049553902197
+        },
+        "lower_declared_window": {
+          "nodes": 243,
+          "adjacent_pairs": 242,
+          "ds_over_chord_min": 0.0001802242911031237,
+          "ds_over_chord_max": 0.00023704934037823826,
+          "dx_over_chord_min": 0.00017561196788748457,
+          "dx_over_chord_max": 0.00022503885464231297
+        },
+        "lower_sharp_lower_feature": {
+          "nodes": 17,
+          "adjacent_pairs": 16,
+          "ds_over_chord_min": 0.00018687039474589415,
+          "ds_over_chord_max": 0.0001873259481482704,
+          "dx_over_chord_min": 0.0001859163259571965,
+          "dx_over_chord_max": 0.00018616400792466348
+        },
+        "lower_lower_control_transition_band": {
+          "nodes": 164,
+          "adjacent_pairs": 163,
+          "ds_over_chord_min": 0.0001802242911031237,
+          "ds_over_chord_max": 0.00018931455539922094,
+          "dx_over_chord_min": 0.00017561196788748457,
+          "dx_over_chord_max": 0.00018601488309030398
+        }
+      },
+      "lower_fixed_band_flow": {
+        "sharp_lower_feature": {
+          "adjacent_flow_pairs": 16,
+          "max_hk_drop": 27.79246614213919,
+          "hk_drop_indices": [
+            842,
+            843
+          ],
+          "max_velocity_step": 0.005562445294696738,
+          "velocity_step_indices": [
+            842,
+            843
+          ]
+        },
+        "lower_control_transition_band": {
+          "adjacent_flow_pairs": 163,
+          "max_hk_drop": 27.79246614213919,
+          "hk_drop_indices": [
+            842,
+            843
+          ],
+          "max_velocity_step": 0.005562445294696738,
+          "velocity_step_indices": [
+            842,
+            843
+          ]
+        }
+      },
+      "wake_spacing": {
+        "nodes": 256,
+        "first_ds_over_chord": 0.0010584948236145413,
+        "last_ds_over_chord": 0.009754984629718124,
+        "min_ds_over_chord": 0.0010584948236145413,
+        "max_ds_over_chord": 0.009754984629718124,
+        "max_indexed_coordinate_shift_over_chord": 0.03854545120110351,
+        "coordinate_shift_scope": "Equal original wake indices; distribution displacement, not solution error."
+      },
+      "preregistered_density_screen": {
+        "sharp_lower_feature": {
+          "min_ds_decreases": true,
+          "max_ds_decreases": true,
+          "adjacent_pair_count_nondecreasing": true,
+          "passes": true
+        },
+        "lower_control_transition_band": {
+          "min_ds_decreases": true,
+          "max_ds_decreases": true,
+          "adjacent_pair_count_nondecreasing": true,
+          "passes": true
+        }
+      },
+      "preregistered_density_screen_passes": true,
+      "max_indexed_surface_shift_over_chord": 0.018266079039087797,
+      "accepted_coefficient_difference_from_control": {
+        "CL": 5.057868986198e-05,
+        "CD": -0.000102319467595874
+      }
+    }
+  ],
+  "audit_script_sha256": "8ba315daaa09a86ccd29b5d03452b6fcb9dbe3d0c16f7b8d13fe607558e031f3",
+  "derived_core_sha256": "f5de48641b7fbdc6172aa357c8934c6b75c710534c247418874aa58ffb0e3eee",
+  "reused_wrapper_sha256": "90b68e18bf1866047fac2b4bb8771f0a4ab944a1eb2ab2ac087f15688e4959f3",
+  "fixed_diagnostic_bands": {
+    "sharp_lower_feature": [
+      0.0175,
+      0.0205
+    ],
+    "lower_control_transition_band": [
+      0.01806079926610456,
+      0.048060799266104556
+    ]
+  },
+  "numerical_error_bound": null,
+  "numerical_accuracy_gate": "unresolved",
+  "training_gate": "blocked",
+  "method": "Frozen independent stdlib core with only authoritative wrapper inventory, requested R metadata and ALFA-resource adaptations; no project imports, solver/compiler or full-suite runs.",
+  "interpretation": "The preregistered local-density screen is separate from solver acceptance. Both surface windows/global distribution and induced wake may change. Actual spacing is measured; no count-derived h, uniform refinement, GCI, error bound, timing improvement or accuracy pass is inferred."
+}
