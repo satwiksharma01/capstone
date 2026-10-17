@@ -83,6 +83,20 @@ class DiagnosticExportsTests(unittest.TestCase):
         self.assertAlmostEqual(measured['surface_flow'][2]['cf'],-.0005)
         self.assertIsNone(measured['numerical_error_bound'])
 
+    def test_offchord_rotated_projection_has_the_worked_transverse_sign(self):
+        # LE(1,2), TE(4,6): (3,4) tangent, (-4,3) normal, chord=5.
+        # P(2.5,2.75) gives tangent distance1.5 and normal distance-0.75.
+        old = 'PANEL 2 '+ ' '.join(real(v) for v in (5,1,2,0,0))
+        new = 'PANEL 2 '+ ' '.join(real(v) for v in (5,2.5,2.75,.3,-.15))
+        text = fixture().replace(old,new)
+        self.assertNotEqual(text,fixture())
+        parsed = parse_diagnostics(text)
+        self.assertAlmostEqual(parsed['panels'][1]['x_over_chord'],.3)
+        self.assertAlmostEqual(parsed['panels'][1]['y_over_chord'],-.15)
+        wrong_sign = new.replace(real(-.15),real(.15))
+        with self.assertRaisesRegex(ValueError,'projection'):
+            parse_diagnostics(text.replace(new,wrong_sign))
+
     def test_current_call_provenance_controls_coefficients_and_flow(self):
         before=parse_diagnostics(fixture(ready=False,converged=False))
         self.assertIsNone(before['coefficients'])
