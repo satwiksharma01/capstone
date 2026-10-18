@@ -1,0 +1,2055 @@
+{
+  "purpose": "Fit feasibility only; empirical U components are not validated numerical error intervals",
+  "joint_audit_sha256": "2a86cd6df2f4f73b2afccf8e11eae55eac4507b4e1456c469b1571502e5414c8",
+  "preparation_sha256": "a016e9837cdaa6caeca73d84747ac706b129f3c5a9010de8a855f59e2d703778",
+  "python_version": "3.12.14",
+  "numpy_version": "2.3.5",
+  "scipy_available": false,
+  "official_docs": [
+    "https://numpy.org/doc/2.3/reference/generated/numpy.linalg.lstsq.html",
+    "https://numpy.org/doc/2.3/reference/generated/numpy.linalg.svd.html"
+  ],
+  "nominal_h_limitation": "Declared N path coordinate; full spacing/flow/iteration applicability review required",
+  "monotonic_convention": "weak raw monotonicity without tolerance, excluding D=0",
+  "global_optimality_established": false,
+  "statistical_identifiability_established": false,
+  "levels": [
+    {
+      "panels": 400,
+      "wake_nodes": 128,
+      "label": "N400_WN128"
+    },
+    {
+      "panels": 600,
+      "wake_nodes": 192,
+      "label": "N600_WN192"
+    },
+    {
+      "panels": 800,
+      "wake_nodes": 256,
+      "label": "N800_WN256"
+    },
+    {
+      "panels": 1000,
+      "wake_nodes": 320,
+      "label": "N1000_WN320"
+    },
+    {
+      "panels": 1200,
+      "wake_nodes": 384,
+      "label": "N1200_WN384"
+    }
+  ],
+  "quantities": {
+    "CL": {
+      "h": [
+        0.002506265664160401,
+        0.001669449081803005,
+        0.0012515644555694619,
+        0.001001001001001001,
+        0.0008340283569641367
+      ],
+      "original_y": [
+        0.14386255289295452,
+        0.14372973030181235,
+        0.14429697638852296,
+        0.14432578150140676,
+        0.14414818664309537
+      ],
+      "fits": [
+        {
+          "model": "RE",
+          "weighting": "unweighted",
+          "p": 0.15919315407291887,
+          "phi0": 0.1468031166458636,
+          "coefficients_original_h": [
+            -0.007808750657697121
+          ],
+          "powers": [
+            0.15919315407291887
+          ],
+          "predicted": [
+            0.1437934078561542,
+            0.1439819144092887,
+            0.14410838216863683,
+            0.14420253038012917,
+            0.14427699291358306
+          ],
+          "residual": [
+            6.914503680033324e-05,
+            -0.0002521841074763498,
+            0.00018859421988612346,
+            0.00012325112127758997,
+            -0.00012880627048769688
+          ],
+          "correction_signed": [
+            -0.0030097087897094058,
+            -0.0028212022365748895,
+            -0.0026947344772267467,
+            -0.00260058626573441,
+            -0.00252612373228051
+          ],
+          "sigma": 0.0002605067505510663,
+          "objective_normalized": 0.23084707279858094,
+          "objective_original_units": 2.7145506833070203e-08,
+          "fit_weights_q": [
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "sigma_weights": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "parameters_count_for_sigma": 3,
+          "sigma_degrees_of_freedom": 2,
+          "h_reference": 0.0012515644555694619,
+          "ordinate_center": 0.14407264554555838,
+          "ordinate_scale": 0.00034291524374602256,
+          "design": {
+            "rank": 2,
+            "columns": 2,
+            "singular_values_column_normalized": [
+              1.4135225369480595,
+              0.04420449682919254
+            ],
+            "condition_column_normalized": 31.976894622507565,
+            "condition_before_column_normalization": 31.980562093297035,
+            "rank_threshold": 1.5693252663462993e-15,
+            "column_norms": [
+              0.9999999999999999,
+              1.0152454768828945
+            ]
+          },
+          "lstsq_rank": 2,
+          "lstsq_singular_values": [
+            1.4135225369480595,
+            0.04420449682919253
+          ],
+          "usable": true,
+          "local_jacobian": {
+            "rank": 3,
+            "columns": 3,
+            "singular_values_column_normalized": [
+              1.4553946089075975,
+              0.9390555274723801,
+              0.0011174463173299451
+            ],
+            "condition_column_normalized": 1302.429106737901,
+            "condition_before_column_normalization": 2953.5194054973513,
+            "rank_threshold": 1.6158126047245397e-15,
+            "column_norms": [
+              0.9999999999999999,
+              1.0152454768828945,
+              3.303713059030593
+            ]
+          },
+          "failure_reasons": [],
+          "search_windows": [
+            {
+              "width": 8,
+              "best": {
+                "p": 0.15919315407291887,
+                "objective": 0.23084707279858094,
+                "kind": "local_basin",
+                "bracket": [
+                  0.1,
+                  0.3
+                ],
+                "iterations": 40
+              },
+              "candidates": [
+                {
+                  "p": 0.15919315407291887,
+                  "objective": 0.23084707279858094,
+                  "kind": "local_basin",
+                  "bracket": [
+                    0.1,
+                    0.3
+                  ],
+                  "iterations": 40
+                },
+                {
+                  "p": 0.0001,
+                  "objective": 0.23117250531933342,
+                  "kind": "boundary"
+                },
+                {
+                  "p": 8.0,
+                  "objective": 0.37207752101671704,
+                  "kind": "boundary"
+                },
+                {
+                  "p": -8.0,
+                  "objective": 0.4325921070542188,
+                  "kind": "boundary"
+                }
+              ]
+            },
+            {
+              "width": 16,
+              "best": {
+                "p": 0.15919315407291887,
+                "objective": 0.23084707279858094,
+                "kind": "local_basin",
+                "bracket": [
+                  0.1,
+                  0.3
+                ],
+                "iterations": 40
+              },
+              "candidates": [
+                {
+                  "p": 0.15919315407291887,
+                  "objective": 0.23084707279858094,
+                  "kind": "local_basin",
+                  "bracket": [
+                    0.1,
+                    0.3
+                  ],
+                  "iterations": 40
+                },
+                {
+                  "p": 0.0001,
+                  "objective": 0.23117250531933342,
+                  "kind": "boundary"
+                },
+                {
+                  "p": 16.0,
+                  "objective": 0.3849851399256028,
+                  "kind": "boundary"
+                },
+                {
+                  "p": -16.0,
+                  "objective": 0.46187824299400415,
+                  "kind": "boundary"
+                }
+              ]
+            },
+            {
+              "width": 32,
+              "best": {
+                "p": 0.15919315407291887,
+                "objective": 0.23084707279858094,
+                "kind": "local_basin",
+                "bracket": [
+                  0.1,
+                  0.3
+                ],
+                "iterations": 40
+              },
+              "candidates": [
+                {
+                  "p": 0.15919315407291887,
+                  "objective": 0.23084707279858094,
+                  "kind": "local_basin",
+                  "bracket": [
+                    0.1,
+                    0.3
+                  ],
+                  "iterations": 40
+                },
+                {
+                  "p": 0.0001,
+                  "objective": 0.23117250531933342,
+                  "kind": "boundary"
+                },
+                {
+                  "p": 32.0,
+                  "objective": 0.38551338638094057,
+                  "kind": "boundary"
+                },
+                {
+                  "p": -32.0,
+                  "objective": 0.4669663468231731,
+                  "kind": "boundary"
+                }
+              ]
+            }
+          ],
+          "evaluations": 688,
+          "competing_minima": [],
+          "global_optimality_established": false,
+          "statistical_identifiability_established": false,
+          "search_status": "provisional finite-window candidate"
+        },
+        {
+          "model": "RE",
+          "weighting": "weighted",
+          "p": 0.9111532958354224,
+          "phi0": 0.1445358371962672,
+          "coefficients_original_h": [
+            -0.17960693252033602
+          ],
+          "powers": [
+            0.9111532958354224
+          ],
+          "predicted": [
+            0.14376946794852513,
+            0.14400658643360845,
+            0.14412877756825188,
+            0.14420374465999497,
+            0.14425461677808155
+          ],
+          "residual": [
+            9.308494442938908e-05,
+            -0.0002768561317960938,
+            0.00016819882027108157,
+            0.00012203684141179338,
+            -0.00010643013498617959
+          ],
+          "correction_signed": [
+            -0.0007663692477420456,
+            -0.0005292507626587234,
+            -0.0004070596280153163,
+            -0.0003320925362722193,
+            -0.0002812204181856267
+          ],
+          "sigma": 0.00025069889990094124,
+          "objective_normalized": 0.2137919088724021,
+          "objective_original_units": 2.513997536461686e-08,
+          "fit_weights_q": [
+            0.09987484355444305,
+            0.14993742177722152,
+            0.2,
+            0.2500625782227785,
+            0.30012515644555693
+          ],
+          "sigma_weights": [
+            0.49937421777221525,
+            0.7496871088861077,
+            1.0,
+            1.2503128911138925,
+            1.5006257822277846
+          ],
+          "parameters_count_for_sigma": 3,
+          "sigma_degrees_of_freedom": 2,
+          "h_reference": 0.0012515644555694619,
+          "ordinate_center": 0.14407264554555838,
+          "ordinate_scale": 0.00034291524374602256,
+          "design": {
+            "rank": 2,
+            "columns": 2,
+            "singular_values_column_normalized": [
+              1.3931082368817211,
+              0.24341207926539374
+            ],
+            "condition_column_normalized": 5.723250222774714,
+            "condition_before_column_normalization": 5.732585960639083,
+            "rank_threshold": 1.5466608403810435e-15,
+            "column_norms": [
+              1.0,
+              1.056956715219326
+            ]
+          },
+          "lstsq_rank": 2,
+          "lstsq_singular_values": [
+            1.3931082368817211,
+            0.2434120792653937
+          ],
+          "usable": true,
+          "local_jacobian": {
+            "rank": 3,
+            "columns": 3,
+            "singular_values_column_normalized": [
+              1.446364199396339,
+              0.9523815015704425,
+              0.03162401256981563
+            ],
+            "condition_column_normalized": 45.73626437199368,
+            "condition_before_column_normalization": 47.37529130447635,
+            "rank_threshold": 1.6057868361633464e-15,
+            "column_norms": [
+              1.0,
+              1.056956715219326,
+              0.5613692759987085
+            ]
+          },
+          "failure_reasons": [],
+          "search_windows": [
+            {
+              "width": 8,
+              "best": {
+                "p": 0.9111532958354224,
+                "objective": 0.2137919088724021,
+                "kind": "local_basin",
+                "bracket": [
+                  0.8,
+                  1.0
+                ],
+                "iterations": 39
+              },
+              "candidates": [
+                {
+                  "p": 0.9111532958354224,
+                  "objective": 0.2137919088724021,
+                  "kind": "local_basin",
+                  "bracket": [
+                    0.8,
+                    1.0
+                  ],
+                  "iterations": 39
+                },
+                {
+                  "p": 0.0001,
+                  "objective": 0.22274421685198617,
+                  "kind": "boundary"
+                },
+                {
+                  "p": 8.0,
+                  "objective": 0.3142460423864513,
+                  "kind": "boundary"
+                },
+                {
+                  "p": -8.0,
+                  "objective": 0.38031062854977515,
+                  "kind": "boundary"
+                }
+              ]
+            },
+            {
+              "width": 16,
+              "best": {
+                "p": 0.9111532958354224,
+                "objective": 0.2137919088724021,
+                "kind": "local_basin",
+                "bracket": [
+                  0.8,
+                  1.0
+                ],
+                "iterations": 39
+              },
+              "candidates": [
+                {
+                  "p": 0.9111532958354224,
+                  "objective": 0.2137919088724021,
+                  "kind": "local_basin",
+                  "bracket": [
+                    0.8,
+                    1.0
+                  ],
+                  "iterations": 39
+                },
+                {
+                  "p": 0.0001,
+                  "objective": 0.22274421685198617,
+                  "kind": "boundary"
+                },
+                {
+                  "p": 16.0,
+                  "objective": 0.3262729960643745,
+                  "kind": "boundary"
+                },
+                {
+                  "p": -16.0,
+                  "objective": 0.3922424487003469,
+                  "kind": "boundary"
+                }
+              ]
+            },
+            {
+              "width": 32,
+              "best": {
+                "p": 0.9111532958354224,
+                "objective": 0.2137919088724021,
+                "kind": "local_basin",
+                "bracket": [
+                  0.8,
+                  1.0
+                ],
+                "iterations": 39
+              },
+              "candidates": [
+                {
+                  "p": 0.9111532958354224,
+                  "objective": 0.2137919088724021,
+                  "kind": "local_basin",
+                  "bracket": [
+                    0.8,
+                    1.0
+                  ],
+                  "iterations": 39
+                },
+                {
+                  "p": 0.0001,
+                  "objective": 0.22274421685198617,
+                  "kind": "boundary"
+                },
+                {
+                  "p": 32.0,
+                  "objective": 0.32676364552640136,
+                  "kind": "boundary"
+                },
+                {
+                  "p": -32.0,
+                  "objective": 0.3936766817494861,
+                  "kind": "boundary"
+                }
+              ]
+            }
+          ],
+          "evaluations": 687,
+          "competing_minima": [],
+          "global_optimality_established": false,
+          "statistical_identifiability_established": false,
+          "search_status": "provisional finite-window candidate"
+        },
+        {
+          "model": "1",
+          "weighting": "unweighted",
+          "p": null,
+          "phi0": 0.14448119734598092,
+          "coefficients_original_h": [
+            -0.2812823202672887
+          ],
+          "powers": [
+            1.0
+          ],
+          "predicted": [
+            0.14377622912475962,
+            0.14401161083468328,
+            0.14412915439195426,
+            0.14419963346182946,
+            0.14424659991456532
+          ],
+          "residual": [
+            8.632376819489584e-05,
+            -0.0002818805328709262,
+            0.00016782199656870112,
+            0.00012614803957730625,
+            -9.841327146994927e-05
+          ],
+          "correction_signed": [
+            -0.000704968221221275,
+            -0.00046958651129764395,
+            -0.0003520429540266442,
+            -0.00028156388415144013,
+            -0.00023459743141558692
+          ],
+          "sigma": 0.00021654187446456638,
+          "objective_normalized": 0.23925523622185835,
+          "objective_original_units": 2.813423003797682e-08,
+          "fit_weights_q": [
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "sigma_weights": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "parameters_count_for_sigma": 2,
+          "sigma_degrees_of_freedom": 3,
+          "h_reference": 0.0012515644555694619,
+          "ordinate_center": 0.14407264554555838,
+          "ordinate_scale": 0.00034291524374602256,
+          "design": {
+            "rank": 2,
+            "columns": 2,
+            "singular_values_column_normalized": [
+              1.3873848407855476,
+              0.27415926677473595
+            ],
+            "condition_column_normalized": 5.060506825492417,
+            "condition_before_column_normalization": 5.20193929413436,
+            "rank_threshold": 1.540306594256022e-15,
+            "column_norms": [
+              0.9999999999999999,
+              1.2548344072775877
+            ]
+          },
+          "lstsq_rank": 2,
+          "lstsq_singular_values": [
+            1.3873848407855476,
+            0.27415926677473595
+          ],
+          "usable": true
+        },
+        {
+          "model": "1",
+          "weighting": "weighted",
+          "p": null,
+          "phi0": 0.1444951519943332,
+          "coefficients_original_h": [
+            -0.2908899045760248
+          ],
+          "powers": [
+            1.0
+          ],
+          "predicted": [
+            0.14376610461444342,
+            0.144009526110233,
+            0.14413108452928186,
+            0.1442039709086715,
+            0.1442525415651622
+          ],
+          "residual": [
+            9.644827851110205e-05,
+            -0.00027979580842063534,
+            0.00016589185924109628,
+            0.00012181059273524975,
+            -0.0001043549220668405
+          ],
+          "correction_signed": [
+            -0.0007290473798897864,
+            -0.0004856258841002084,
+            -0.0003640674650513452,
+            -0.0002911810856616865,
+            -0.00024261042917099647
+          ],
+          "sigma": 0.00020473467099047722,
+          "objective_normalized": 0.21387521414257782,
+          "objective_original_units": 2.5149771303347377e-08,
+          "fit_weights_q": [
+            0.09987484355444305,
+            0.14993742177722152,
+            0.2,
+            0.2500625782227785,
+            0.30012515644555693
+          ],
+          "sigma_weights": [
+            0.49937421777221525,
+            0.7496871088861077,
+            1.0,
+            1.2503128911138925,
+            1.5006257822277846
+          ],
+          "parameters_count_for_sigma": 2,
+          "sigma_degrees_of_freedom": 3,
+          "h_reference": 0.0012515644555694619,
+          "ordinate_center": 0.14407264554555838,
+          "ordinate_scale": 0.00034291524374602256,
+          "design": {
+            "rank": 2,
+            "columns": 2,
+            "singular_values_column_normalized": [
+              1.388621579360136,
+              0.2678247735654078
+            ],
+            "condition_column_normalized": 5.184813790278474,
+            "condition_before_column_normalization": 5.200291535271239,
+            "rank_threshold": 1.541679649896972e-15,
+            "column_norms": [
+              1.0,
+              1.0772729031251929
+            ]
+          },
+          "lstsq_rank": 2,
+          "lstsq_singular_values": [
+            1.388621579360136,
+            0.2678247735654078
+          ],
+          "usable": true
+        },
+        {
+          "model": "2",
+          "weighting": "unweighted",
+          "p": null,
+          "phi0": 0.14426497794317564,
+          "coefficients_original_h": [
+            -77.97819305243712
+          ],
+          "powers": [
+            2.0
+          ],
+          "predicted": [
+            0.1437751682494398,
+            0.1440476480219869,
+            0.1441428318421319,
+            0.1441868435594902,
+            0.14421073605474316
+          ],
+          "residual": [
+            8.738464351470965e-05,
+            -0.00031791772017455977,
+            0.00015414454639106623,
+            0.0001389379419165504,
+            -6.254941164779426e-05
+          ],
+          "correction_signed": [
+            -0.0004898096937358253,
+            -0.00021732992118872891,
+            -0.00012214610104375952,
+            -7.813438368542427e-05,
+            -5.424188843249075e-05
+          ],
+          "sigma": 0.00022780435648949744,
+          "objective_normalized": 0.2647900843486401,
+          "objective_original_units": 3.113689490135642e-08,
+          "fit_weights_q": [
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "sigma_weights": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "parameters_count_for_sigma": 2,
+          "sigma_degrees_of_freedom": 3,
+          "h_reference": 0.0012515644555694619,
+          "ordinate_center": 0.14407264554555838,
+          "ordinate_scale": 0.00034291524374602256,
+          "design": {
+            "rank": 2,
+            "columns": 2,
+            "singular_values_column_normalized": [
+              1.3308053975125524,
+              0.478494507754747
+            ],
+            "condition_column_normalized": 2.7812344257766455,
+            "condition_before_column_normalization": 3.7061873306539437,
+            "rank_threshold": 1.4774907936138698e-15,
+            "column_norms": [
+              0.9999999999999999,
+              2.0421810162798657
+            ]
+          },
+          "lstsq_rank": 2,
+          "lstsq_singular_values": [
+            1.3308053975125524,
+            0.47849450775474706
+          ],
+          "usable": true
+        },
+        {
+          "model": "2",
+          "weighting": "weighted",
+          "p": null,
+          "phi0": 0.14428790199234104,
+          "coefficients_original_h": [
+            -86.2653741284721
+          ],
+          "powers": [
+            2.0
+          ],
+          "predicted": [
+            0.14374603746807002,
+            0.1440474751983007,
+            0.14415277473826646,
+            0.14420146382832272,
+            0.14422789551340254
+          ],
+          "residual": [
+            0.00011651542488450017,
+            -0.0003177448964883367,
+            0.000144201650256498,
+            0.00012431767308404562,
+            -7.970887030717133e-05
+          ],
+          "correction_signed": [
+            -0.0005418645242710291,
+            -0.00024042679404035137,
+            -0.00013512725407458965,
+            -8.643816401834477e-05,
+            -6.0006478938503875e-05
+          ],
+          "sigma": 0.00020985787994523634,
+          "objective_normalized": 0.22471301662233525,
+          "objective_original_units": 2.6424197865065543e-08,
+          "fit_weights_q": [
+            0.09987484355444305,
+            0.14993742177722152,
+            0.2,
+            0.2500625782227785,
+            0.30012515644555693
+          ],
+          "sigma_weights": [
+            0.49937421777221525,
+            0.7496871088861077,
+            1.0,
+            1.2503128911138925,
+            1.5006257822277846
+          ],
+          "parameters_count_for_sigma": 2,
+          "sigma_degrees_of_freedom": 3,
+          "h_reference": 0.0012515644555694619,
+          "ordinate_center": 0.14407264554555838,
+          "ordinate_scale": 0.00034291524374602256,
+          "design": {
+            "rank": 2,
+            "columns": 2,
+            "singular_values_column_normalized": [
+              1.3200796558446297,
+              0.5073358869872341
+            ],
+            "condition_column_normalized": 2.6019835964764826,
+            "condition_before_column_normalization": 2.9498980440738705,
+            "rank_threshold": 1.4655828282579606e-15,
+            "column_norms": [
+              1.0,
+              1.5627535886387534
+            ]
+          },
+          "lstsq_rank": 2,
+          "lstsq_singular_values": [
+            1.3200796558446297,
+            0.5073358869872341
+          ],
+          "usable": true
+        },
+        {
+          "model": "12",
+          "weighting": "unweighted",
+          "p": null,
+          "phi0": 0.1449667112707352,
+          "coefficients_original_h": [
+            -0.95348957966178,
+            199.0040394448303
+          ],
+          "powers": [
+            1.0,
+            2.0
+          ],
+          "predicted": [
+            0.14382703059762247,
+            0.143929545212746,
+            0.14408508023521843,
+            0.14421166989238257,
+            0.14430990178982245
+          ],
+          "residual": [
+            3.552229533204665e-05,
+            -0.00019981491093365444,
+            0.00021189615330452494,
+            0.00011411160902419226,
+            -0.00016171514672708165
+          ],
+          "correction_signed": [
+            -0.0011396806731127317,
+            -0.0010371660579891807,
+            -0.0008816310355167552,
+            -0.000755041378352615,
+            -0.0006568094809127457
+          ],
+          "sigma": 0.0002502609237150177,
+          "objective_normalized": 0.2130455635708781,
+          "objective_original_units": 2.5052211975477562e-08,
+          "fit_weights_q": [
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "sigma_weights": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "parameters_count_for_sigma": 3,
+          "sigma_degrees_of_freedom": 2,
+          "h_reference": 0.0012515644555694619,
+          "ordinate_center": 0.14407264554555838,
+          "ordinate_scale": 0.00034291524374602256,
+          "design": {
+            "rank": 3,
+            "columns": 3,
+            "singular_values_column_normalized": [
+              1.663807041992601,
+              0.47960205872071204,
+              0.041569126604808646
+            ],
+            "condition_column_normalized": 40.02506614608868,
+            "condition_before_column_normalization": 46.88477199966029,
+            "rank_threshold": 1.8471968865536603e-15,
+            "column_norms": [
+              0.9999999999999999,
+              1.2548344072775877,
+              2.0421810162798657
+            ]
+          },
+          "lstsq_rank": 3,
+          "lstsq_singular_values": [
+            1.663807041992601,
+            0.47960205872071177,
+            0.04156912660480864
+          ],
+          "usable": true
+        },
+        {
+          "model": "12",
+          "weighting": "weighted",
+          "p": null,
+          "phi0": 0.1446383618649399,
+          "coefficients_original_h": [
+            -0.49888087960197514,
+            64.41910836247807
+          ],
+          "powers": [
+            1.0,
+            2.0
+          ],
+          "predicted": [
+            0.14379267394464598,
+            0.14398504557396213,
+            0.14411488725503246,
+            0.14420352974517256,
+            0.14426709120897882
+          ],
+          "residual": [
+            6.987894830853825e-05,
+            -0.0002553152721497809,
+            0.00018208913349049283,
+            0.00012225175623420403,
+            -0.00011890456588345422
+          ],
+          "correction_signed": [
+            -0.0008456879202939053,
+            -0.0006533162909777427,
+            -0.0005234746099074094,
+            -0.00043483211976730996,
+            -0.00037127065596106995
+          ],
+          "sigma": 0.0002493659789667226,
+          "objective_normalized": 0.21152456625540916,
+          "objective_original_units": 2.487335658641277e-08,
+          "fit_weights_q": [
+            0.09987484355444305,
+            0.14993742177722152,
+            0.2,
+            0.2500625782227785,
+            0.30012515644555693
+          ],
+          "sigma_weights": [
+            0.49937421777221525,
+            0.7496871088861077,
+            1.0,
+            1.2503128911138925,
+            1.5006257822277846
+          ],
+          "parameters_count_for_sigma": 3,
+          "sigma_degrees_of_freedom": 2,
+          "h_reference": 0.0012515644555694619,
+          "ordinate_center": 0.14407264554555838,
+          "ordinate_scale": 0.00034291524374602256,
+          "design": {
+            "rank": 3,
+            "columns": 3,
+            "singular_values_column_normalized": [
+              1.6554071773010532,
+              0.5073931623655312,
+              0.04668250341256682
+            ],
+            "condition_column_normalized": 35.460976946138274,
+            "condition_before_column_normalization": 39.348007654150905,
+            "rank_threshold": 1.8378711633693683e-15,
+            "column_norms": [
+              1.0,
+              1.0772729031251929,
+              1.5627535886387534
+            ]
+          },
+          "lstsq_rank": 3,
+          "lstsq_singular_values": [
+            1.6554071773010532,
+            0.5073931623655312,
+            0.04668250341256684
+          ],
+          "usable": true
+        }
+      ],
+      "selections": {
+        "appendix_A": {
+          "route": "acceptable_RE",
+          "selected": [
+            "RE",
+            "weighted"
+          ],
+          "phi0": 0.1445358371962672,
+          "observed_RE": [
+            "weighted",
+            0.9111532958354224
+          ],
+          "D": 0.00014901279989860267,
+          "monotonic": false,
+          "monotonic_convention": "weak raw monotonicity; no sign tolerance; D>0",
+          "observed_p": 0.9111532958354224,
+          "Fs": 3.0,
+          "sigma": 0.00025069889990094124,
+          "e": [
+            0.0007663692477420456,
+            0.0005292507626587234,
+            0.0004070596280153163,
+            0.0003320925362722193,
+            0.0002812204181856267
+          ],
+          "d": [
+            9.308494442938908e-05,
+            0.0002768561317960938,
+            0.00016819882027108157,
+            0.00012203684141179338,
+            0.00010643013498617959
+          ],
+          "U_diagnostic": [
+            0.0056031594418779074,
+            0.0053339052128584296,
+            0.004168768025899089,
+            0.003557405952975725,
+            0.0032218743439476707
+          ],
+          "formula_branch": "sigma>=D",
+          "near_equal_sigma_records_not_implying_eligibility": [
+            [
+              "RE",
+              "weighted",
+              0.00025069889990094124
+            ]
+          ]
+        },
+        "section_2_4": {
+          "route": "acceptable_RE",
+          "selected": [
+            "RE",
+            "weighted"
+          ],
+          "phi0": 0.1445358371962672,
+          "observed_RE": [
+            "weighted",
+            0.9111532958354224
+          ],
+          "D": 0.00014901279989860267,
+          "monotonic": false,
+          "monotonic_convention": "weak raw monotonicity; no sign tolerance; D>0",
+          "observed_p": 0.9111532958354224,
+          "Fs": 3.0,
+          "sigma": 0.00025069889990094124,
+          "e": [
+            0.0007663692477420456,
+            0.0005292507626587234,
+            0.0004070596280153163,
+            0.0003320925362722193,
+            0.0002812204181856267
+          ],
+          "d": [
+            9.308494442938908e-05,
+            0.0002768561317960938,
+            0.00016819882027108157,
+            0.00012203684141179338,
+            0.00010643013498617959
+          ],
+          "U_diagnostic": [
+            0.0056031594418779074,
+            0.0053339052128584296,
+            0.004168768025899089,
+            0.003557405952975725,
+            0.0032218743439476707
+          ],
+          "formula_branch": "sigma>=D",
+          "near_equal_sigma_records_not_implying_eligibility": [
+            [
+              "RE",
+              "weighted",
+              0.00025069889990094124
+            ]
+          ]
+        }
+      },
+      "selection_sensitivity": {
+        "interpretation": "method-choice sensitivity only; no coverage or error bound",
+        "phi0_difference": 0.0,
+        "per_level_min": [
+          0.0056031594418779074,
+          0.0053339052128584296,
+          0.004168768025899089,
+          0.003557405952975725,
+          0.0032218743439476707
+        ],
+        "per_level_max": [
+          0.0056031594418779074,
+          0.0053339052128584296,
+          0.004168768025899089,
+          0.003557405952975725,
+          0.0032218743439476707
+        ]
+      },
+      "numerical_error_bound": null,
+      "accuracy_gate": "unresolved",
+      "training_gate": "blocked"
+    },
+    "CD": {
+      "h": [
+        0.002506265664160401,
+        0.001669449081803005,
+        0.0012515644555694619,
+        0.001001001001001001,
+        0.0008340283569641367
+      ],
+      "original_y": [
+        0.04127901742830614,
+        0.041602078861770496,
+        0.041515544996208506,
+        0.041500457570733555,
+        0.04152383442433759
+      ],
+      "fits": [
+        {
+          "model": "RE",
+          "weighting": "unweighted",
+          "p": 32.0,
+          "phi0": 0.04153547907039303,
+          "coefficients_original_h": [
+            -4.366714780285983e+79
+          ],
+          "powers": [
+            32.0
+          ],
+          "predicted": [
+            0.04127901757859891,
+            0.04153547849163569,
+            0.04153547907033567,
+            0.04153547907039298,
+            0.04153547907039303
+          ],
+          "residual": [
+            -1.502927712837554e-10,
+            6.660037013480474e-05,
+            -1.993407412716197e-05,
+            -3.502149965942808e-05,
+            -1.1644646055443408e-05
+          ],
+          "correction_signed": [
+            -0.0002564614917941206,
+            -5.787573369920564e-10,
+            -5.736643847597408e-14,
+            -4.508781639377977e-17,
+            -1.312021545681529e-19
+          ],
+          "sigma": 5.5655547044183486e-05,
+          "objective_normalized": 0.029434214775574542,
+          "objective_original_units": 1.2390159667149285e-09,
+          "fit_weights_q": [
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "sigma_weights": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "parameters_count_for_sigma": 3,
+          "sigma_degrees_of_freedom": 2,
+          "h_reference": 0.0012515644555694619,
+          "ordinate_center": 0.04148418665627126,
+          "ordinate_scale": 0.0002051692279651171,
+          "design": {
+            "rank": 2,
+            "columns": 2,
+            "singular_values_column_normalized": [
+              1.2030023295185486,
+              0.7434953901490888
+            ],
+            "condition_column_normalized": 1.6180360301592691,
+            "condition_before_column_normalization": 2235293346.7012534,
+            "rank_threshold": 1.3356008849091923e-15,
+            "column_norms": [
+              0.9999999999999999,
+              1999306021.0781405
+            ]
+          },
+          "lstsq_rank": 2,
+          "lstsq_singular_values": [
+            1.2030023295185486,
+            0.7434953901490887
+          ],
+          "usable": false,
+          "local_jacobian": {
+            "rank": 3,
+            "columns": 3,
+            "singular_values_column_normalized": [
+              1.5186265396622316,
+              0.8329306291840054,
+              8.085431587274956e-07
+            ],
+            "condition_column_normalized": 1878225.6992345122,
+            "condition_before_column_normalization": 4504293094179714.0,
+            "rank_threshold": 1.686014150139838e-15,
+            "column_norms": [
+              0.9999999999999999,
+              1999306021.0781405,
+              0.3881810721974592
+            ]
+          },
+          "failure_reasons": [
+            "best candidate at declared search/exclusion boundary",
+            "two widest search windows disagree"
+          ],
+          "search_windows": [
+            {
+              "width": 8,
+              "best": {
+                "p": 8.0,
+                "objective": 0.03583176521354857,
+                "kind": "boundary"
+              },
+              "candidates": [
+                {
+                  "p": 8.0,
+                  "objective": 0.03583176521354857,
+                  "kind": "boundary"
+                },
+                {
+                  "p": 0.0001,
+                  "objective": 0.1759357782143226,
+                  "kind": "boundary"
+                },
+                {
+                  "p": -8.0,
+                  "objective": 0.2662159831789032,
+                  "kind": "boundary"
+                }
+              ]
+            },
+            {
+              "width": 16,
+              "best": {
+                "p": 16.0,
+                "objective": 0.029677463444132364,
+                "kind": "boundary"
+              },
+              "candidates": [
+                {
+                  "p": 16.0,
+                  "objective": 0.029677463444132364,
+                  "kind": "boundary"
+                },
+                {
+                  "p": 0.0001,
+                  "objective": 0.1759357782143226,
+                  "kind": "boundary"
+                },
+                {
+                  "p": -16.0,
+                  "objective": 0.26940708595879737,
+                  "kind": "boundary"
+                }
+              ]
+            },
+            {
+              "width": 32,
+              "best": {
+                "p": 32.0,
+                "objective": 0.029434214775574542,
+                "kind": "boundary"
+              },
+              "candidates": [
+                {
+                  "p": 32.0,
+                  "objective": 0.029434214775574542,
+                  "kind": "boundary"
+                },
+                {
+                  "p": 0.0001,
+                  "objective": 0.1759357782143226,
+                  "kind": "boundary"
+                },
+                {
+                  "p": -32.0,
+                  "objective": 0.27006210440413264,
+                  "kind": "boundary"
+                }
+              ]
+            }
+          ],
+          "evaluations": 646,
+          "competing_minima": [],
+          "global_optimality_established": false,
+          "statistical_identifiability_established": false,
+          "search_status": "RE unavailable"
+        },
+        {
+          "model": "RE",
+          "weighting": "weighted",
+          "p": 32.0,
+          "phi0": 0.041528531845391306,
+          "coefficients_original_h": [
+            -4.2484241876895906e+79
+          ],
+          "powers": [
+            32.0
+          ],
+          "predicted": [
+            0.04127901767747083,
+            0.041528531282312015,
+            0.041528531845335497,
+            0.041528531845391264,
+            0.041528531845391306
+          ],
+          "residual": [
+            -2.491646888813648e-10,
+            7.35475794584814e-05,
+            -1.2986849126990496e-05,
+            -2.807427465770923e-05,
+            -4.697421053717621e-06
+          ],
+          "correction_signed": [
+            -0.00024951416792047516,
+            -5.630792925565971e-10,
+            -5.581243040723023e-14,
+            -4.3866425762961364e-17,
+            -1.2764799969551112e-19
+          ],
+          "sigma": 5.1197977329283764e-05,
+          "objective_normalized": 0.024908131522502302,
+          "objective_original_units": 1.0484931530439419e-09,
+          "fit_weights_q": [
+            0.09987484355444305,
+            0.14993742177722152,
+            0.2,
+            0.2500625782227785,
+            0.30012515644555693
+          ],
+          "sigma_weights": [
+            0.49937421777221525,
+            0.7496871088861077,
+            1.0,
+            1.2503128911138925,
+            1.5006257822277846
+          ],
+          "parameters_count_for_sigma": 3,
+          "sigma_degrees_of_freedom": 2,
+          "h_reference": 0.0012515644555694619,
+          "ordinate_center": 0.04148418665627126,
+          "ordinate_scale": 0.0002051692279651171,
+          "design": {
+            "rank": 2,
+            "columns": 2,
+            "singular_values_column_normalized": [
+              1.1471838933477159,
+              0.8270242528750753
+            ],
+            "condition_column_normalized": 1.387122432455438,
+            "condition_before_column_normalization": 1489158914.571303,
+            "rank_threshold": 1.2736299718737641e-15,
+            "column_norms": [
+              1.0,
+              1412837885.5590374
+            ]
+          },
+          "lstsq_rank": 2,
+          "lstsq_singular_values": [
+            1.1471838933477159,
+            0.8270242528750753
+          ],
+          "usable": false,
+          "local_jacobian": {
+            "rank": 3,
+            "columns": 3,
+            "singular_values_column_normalized": [
+              1.4733073369204288,
+              0.9106950592681081,
+              1.0443304046625113e-06
+            ],
+            "condition_column_normalized": 1410767.4451904395,
+            "condition_before_column_normalization": 3584420101003049.5,
+            "rank_threshold": 1.635699727798233e-15,
+            "column_norms": [
+              1.0,
+              1412837885.5590374,
+              0.2668827229968368
+            ]
+          },
+          "failure_reasons": [
+            "best candidate at declared search/exclusion boundary",
+            "two widest search windows disagree"
+          ],
+          "search_windows": [
+            {
+              "width": 8,
+              "best": {
+                "p": 8.0,
+                "objective": 0.030046443229792046,
+                "kind": "boundary"
+              },
+              "candidates": [
+                {
+                  "p": 8.0,
+                  "objective": 0.030046443229792046,
+                  "kind": "boundary"
+                },
+                {
+                  "p": 0.0001,
+                  "objective": 0.12066525713594227,
+                  "kind": "boundary"
+                },
+                {
+                  "p": -8.0,
+                  "objective": 0.15305339570616194,
+                  "kind": "boundary"
+                }
+              ]
+            },
+            {
+              "width": 16,
+              "best": {
+                "p": 16.0,
+                "objective": 0.025104120114209864,
+                "kind": "boundary"
+              },
+              "candidates": [
+                {
+                  "p": 16.0,
+                  "objective": 0.025104120114209864,
+                  "kind": "boundary"
+                },
+                {
+                  "p": 0.0001,
+                  "objective": 0.12066525713594227,
+                  "kind": "boundary"
+                },
+                {
+                  "p": -16.0,
+                  "objective": 0.15359859992457783,
+                  "kind": "boundary"
+                }
+              ]
+            },
+            {
+              "width": 32,
+              "best": {
+                "p": 32.0,
+                "objective": 0.024908131522502302,
+                "kind": "boundary"
+              },
+              "candidates": [
+                {
+                  "p": 32.0,
+                  "objective": 0.024908131522502302,
+                  "kind": "boundary"
+                },
+                {
+                  "p": 0.0001,
+                  "objective": 0.12066525713594227,
+                  "kind": "boundary"
+                },
+                {
+                  "p": -32.0,
+                  "objective": 0.1536975218674962,
+                  "kind": "boundary"
+                }
+              ]
+            }
+          ],
+          "evaluations": 646,
+          "competing_minima": [],
+          "global_optimality_established": false,
+          "statistical_identifiability_established": false,
+          "search_status": "RE unavailable"
+        },
+        {
+          "model": "1",
+          "weighting": "unweighted",
+          "p": null,
+          "phi0": 0.041670436755345416,
+          "coefficients_original_h": [
+            -0.1282306428790952
+          ],
+          "powers": [
+            1.0
+          ],
+          "predicted": [
+            0.04134905669800432,
+            0.0414563622263319,
+            0.04150994784060312,
+            0.04154207775346444,
+            0.04156348876295251
+          ],
+          "residual": [
+            -7.003926969818136e-05,
+            0.0001457166354385947,
+            5.597155605385762e-06,
+            -4.1620182730885136e-05,
+            -3.96543386149209e-05
+          ],
+          "correction_signed": [
+            -0.0003213800573410907,
+            -0.00021407452901351452,
+            -0.00016048891474229685,
+            -0.00012835900188097618,
+            -0.00010694799239290673
+          ],
+          "sigma": 9.912092190149847e-05,
+          "objective_normalized": 0.1400417300192999,
+          "objective_original_units": 5.894974295161776e-09,
+          "fit_weights_q": [
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "sigma_weights": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "parameters_count_for_sigma": 2,
+          "sigma_degrees_of_freedom": 3,
+          "h_reference": 0.0012515644555694619,
+          "ordinate_center": 0.04148418665627126,
+          "ordinate_scale": 0.0002051692279651171,
+          "design": {
+            "rank": 2,
+            "columns": 2,
+            "singular_values_column_normalized": [
+              1.3873848407855476,
+              0.27415926677473595
+            ],
+            "condition_column_normalized": 5.060506825492417,
+            "condition_before_column_normalization": 5.20193929413436,
+            "rank_threshold": 1.540306594256022e-15,
+            "column_norms": [
+              0.9999999999999999,
+              1.2548344072775877
+            ]
+          },
+          "lstsq_rank": 2,
+          "lstsq_singular_values": [
+            1.3873848407855476,
+            0.27415926677473595
+          ],
+          "usable": true
+        },
+        {
+          "model": "1",
+          "weighting": "weighted",
+          "p": null,
+          "phi0": 0.04162462633945923,
+          "coefficients_original_h": [
+            -0.09669079882615159
+          ],
+          "powers": [
+            1.0
+          ],
+          "predicted": [
+            0.04138229351032101,
+            0.04146320597414011,
+            0.0415036115724678,
+            0.041527838753046664,
+            0.041543983471380705
+          ],
+          "residual": [
+            -0.00010327608201486649,
+            0.00013887288763038408,
+            1.1933423740707882e-05,
+            -2.7381182313108987e-05,
+            -2.0149047043116486e-05
+          ],
+          "correction_signed": [
+            -0.00024233282913822452,
+            -0.00016142036531911785,
+            -0.00012101476699142877,
+            -9.678758641256414e-05,
+            -8.06428680785251e-05
+          ],
+          "sigma": 8.460409306077024e-05,
+          "objective_normalized": 0.10202569231732542,
+          "objective_original_units": 4.2947115375812815e-09,
+          "fit_weights_q": [
+            0.09987484355444305,
+            0.14993742177722152,
+            0.2,
+            0.2500625782227785,
+            0.30012515644555693
+          ],
+          "sigma_weights": [
+            0.49937421777221525,
+            0.7496871088861077,
+            1.0,
+            1.2503128911138925,
+            1.5006257822277846
+          ],
+          "parameters_count_for_sigma": 2,
+          "sigma_degrees_of_freedom": 3,
+          "h_reference": 0.0012515644555694619,
+          "ordinate_center": 0.04148418665627126,
+          "ordinate_scale": 0.0002051692279651171,
+          "design": {
+            "rank": 2,
+            "columns": 2,
+            "singular_values_column_normalized": [
+              1.388621579360136,
+              0.2678247735654078
+            ],
+            "condition_column_normalized": 5.184813790278474,
+            "condition_before_column_normalization": 5.200291535271239,
+            "rank_threshold": 1.541679649896972e-15,
+            "column_norms": [
+              1.0,
+              1.0772729031251929
+            ]
+          },
+          "lstsq_rank": 2,
+          "lstsq_singular_values": [
+            1.388621579360136,
+            0.2678247735654078
+          ],
+          "usable": true
+        },
+        {
+          "model": "2",
+          "weighting": "unweighted",
+          "p": null,
+          "phi0": 0.041587279399455904,
+          "coefficients_original_h": [
+            -41.797356711351426
+          ],
+          "powers": [
+            2.0
+          ],
+          "predicted": [
+            0.04132473483810672,
+            0.041470787648565155,
+            0.04152180745202576,
+            0.04154539832247166,
+            0.041558205020187
+          ],
+          "residual": [
+            -4.571740980057609e-05,
+            0.00013129121320534093,
+            -6.262455817251933e-06,
+            -4.494075173810258e-05,
+            -3.4370595849410324e-05
+          ],
+          "correction_signed": [
+            -0.00026254456134918385,
+            -0.00011649175089074843,
+            -6.54719474301441e-05,
+            -4.188107698424292e-05,
+            -2.907437926890105e-05
+          ],
+          "sigma": 8.673271509354934e-05,
+          "objective_normalized": 0.10722416812400924,
+          "objective_original_units": 4.51353832049928e-09,
+          "fit_weights_q": [
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "sigma_weights": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "parameters_count_for_sigma": 2,
+          "sigma_degrees_of_freedom": 3,
+          "h_reference": 0.0012515644555694619,
+          "ordinate_center": 0.04148418665627126,
+          "ordinate_scale": 0.0002051692279651171,
+          "design": {
+            "rank": 2,
+            "columns": 2,
+            "singular_values_column_normalized": [
+              1.3308053975125524,
+              0.478494507754747
+            ],
+            "condition_column_normalized": 2.7812344257766455,
+            "condition_before_column_normalization": 3.7061873306539437,
+            "rank_threshold": 1.4774907936138698e-15,
+            "column_norms": [
+              0.9999999999999999,
+              2.0421810162798657
+            ]
+          },
+          "lstsq_rank": 2,
+          "lstsq_singular_values": [
+            1.3308053975125524,
+            0.47849450775474706
+          ],
+          "usable": true
+        },
+        {
+          "model": "2",
+          "weighting": "weighted",
+          "p": null,
+          "phi0": 0.04156622899788529,
+          "coefficients_original_h": [
+            -34.44588074073311
+          ],
+          "powers": [
+            2.0
+          ],
+          "predicted": [
+            0.041349861759358314,
+            0.04147022625335355,
+            0.041512272502295944,
+            0.04153171412190748,
+            0.041542268329563044
+          ],
+          "residual": [
+            -7.084433105217225e-05,
+            0.00013185260841694357,
+            3.2724939125622354e-06,
+            -3.1256551173926284e-05,
+            -1.843390522545535e-05
+          ],
+          "correction_signed": [
+            -0.00021636723852697597,
+            -9.600274453174075e-05,
+            -5.395649558934449e-05,
+            -3.4514875977812756e-05,
+            -2.396066832224874e-05
+          ],
+          "sigma": 7.589876550244145e-05,
+          "objective_normalized": 0.08211003290302722,
+          "objective_original_units": 3.456373562876758e-09,
+          "fit_weights_q": [
+            0.09987484355444305,
+            0.14993742177722152,
+            0.2,
+            0.2500625782227785,
+            0.30012515644555693
+          ],
+          "sigma_weights": [
+            0.49937421777221525,
+            0.7496871088861077,
+            1.0,
+            1.2503128911138925,
+            1.5006257822277846
+          ],
+          "parameters_count_for_sigma": 2,
+          "sigma_degrees_of_freedom": 3,
+          "h_reference": 0.0012515644555694619,
+          "ordinate_center": 0.04148418665627126,
+          "ordinate_scale": 0.0002051692279651171,
+          "design": {
+            "rank": 2,
+            "columns": 2,
+            "singular_values_column_normalized": [
+              1.3200796558446297,
+              0.5073358869872341
+            ],
+            "condition_column_normalized": 2.6019835964764826,
+            "condition_before_column_normalization": 2.9498980440738705,
+            "rank_threshold": 1.4655828282579606e-15,
+            "column_norms": [
+              1.0,
+              1.5627535886387534
+            ]
+          },
+          "lstsq_rank": 2,
+          "lstsq_singular_values": [
+            1.3200796558446297,
+            0.5073358869872341
+          ],
+          "usable": true
+        },
+        {
+          "model": "12",
+          "weighting": "unweighted",
+          "p": null,
+          "phi0": 0.041078930298499315,
+          "coefficients_original_h": [
+            0.6907261655623712,
+            -242.4486060407956
+          ],
+          "powers": [
+            1.0,
+            2.0
+          ],
+          "predicted": [
+            0.04128716475694236,
+            0.04155634359202711,
+            0.04156364382533204,
+            0.04152741365007513,
+            0.04148636745697965
+          ],
+          "residual": [
+            -8.147328636215478e-06,
+            4.573526974338549e-05,
+            -4.809882912353708e-05,
+            -2.6956079341576566e-05,
+            3.74669673579367e-05
+          ],
+          "correction_signed": [
+            0.00020823445844304095,
+            0.00047741329352779055,
+            0.0004847135268327259,
+            0.0004484833515758133,
+            0.00040743715848033456
+          ],
+          "sigma": 5.74543082889874e-05,
+          "objective_normalized": 0.031367560452689465,
+          "objective_original_units": 1.3203990163864026e-09,
+          "fit_weights_q": [
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "sigma_weights": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "parameters_count_for_sigma": 3,
+          "sigma_degrees_of_freedom": 2,
+          "h_reference": 0.0012515644555694619,
+          "ordinate_center": 0.04148418665627126,
+          "ordinate_scale": 0.0002051692279651171,
+          "design": {
+            "rank": 3,
+            "columns": 3,
+            "singular_values_column_normalized": [
+              1.663807041992601,
+              0.47960205872071204,
+              0.041569126604808646
+            ],
+            "condition_column_normalized": 40.02506614608868,
+            "condition_before_column_normalization": 46.88477199966029,
+            "rank_threshold": 1.8471968865536603e-15,
+            "column_norms": [
+              0.9999999999999999,
+              1.2548344072775877,
+              2.0421810162798657
+            ]
+          },
+          "lstsq_rank": 3,
+          "lstsq_singular_values": [
+            1.663807041992601,
+            0.47960205872071177,
+            0.04156912660480864
+          ],
+          "usable": true
+        },
+        {
+          "model": "12",
+          "weighting": "weighted",
+          "p": null,
+          "phi0": 0.04115449598820435,
+          "coefficients_original_h": [
+            0.5861034089512548,
+            -211.47549336983153
+          ],
+          "powers": [
+            1.0,
+            2.0
+          ],
+          "predicted": [
+            0.04129507152982607,
+            0.0415435708475051,
+            0.041556784096121194,
+            0.04152928700762464,
+            0.041496219800279274
+          ],
+          "residual": [
+            -1.6054101519925867e-05,
+            5.8508014265393204e-05,
+            -4.1239099912687704e-05,
+            -2.8829436891086857e-05,
+            2.7614624058314163e-05
+          ],
+          "correction_signed": [
+            0.00014057554162171817,
+            0.0003890748593007548,
+            0.0004022881079168439,
+            0.0003747910194202932,
+            0.0003417238120749241
+          ],
+          "sigma": 5.7355025356973766e-05,
+          "objective_normalized": 0.031259245769601235,
+          "objective_original_units": 1.3158395734796412e-09,
+          "fit_weights_q": [
+            0.09987484355444305,
+            0.14993742177722152,
+            0.2,
+            0.2500625782227785,
+            0.30012515644555693
+          ],
+          "sigma_weights": [
+            0.49937421777221525,
+            0.7496871088861077,
+            1.0,
+            1.2503128911138925,
+            1.5006257822277846
+          ],
+          "parameters_count_for_sigma": 3,
+          "sigma_degrees_of_freedom": 2,
+          "h_reference": 0.0012515644555694619,
+          "ordinate_center": 0.04148418665627126,
+          "ordinate_scale": 0.0002051692279651171,
+          "design": {
+            "rank": 3,
+            "columns": 3,
+            "singular_values_column_normalized": [
+              1.6554071773010532,
+              0.5073931623655312,
+              0.04668250341256682
+            ],
+            "condition_column_normalized": 35.460976946138274,
+            "condition_before_column_normalization": 39.348007654150905,
+            "rank_threshold": 1.8378711633693683e-15,
+            "column_norms": [
+              1.0,
+              1.0772729031251929,
+              1.5627535886387534
+            ]
+          },
+          "lstsq_rank": 3,
+          "lstsq_singular_values": [
+            1.6554071773010532,
+            0.5073931623655312,
+            0.04668250341256684
+          ],
+          "usable": true
+        }
+      ],
+      "selections": {
+        "appendix_A": {
+          "route": "six_fixed_fits",
+          "selected": [
+            "12",
+            "weighted"
+          ],
+          "phi0": 0.04115449598820435,
+          "observed_RE": null,
+          "D": 8.076535836608854e-05,
+          "monotonic": false,
+          "monotonic_convention": "weak raw monotonicity; no sign tolerance; D>0",
+          "observed_p": null,
+          "Fs": 3.0,
+          "sigma": 5.7355025356973766e-05,
+          "e": [
+            0.00014057554162171817,
+            0.0003890748593007548,
+            0.0004022881079168439,
+            0.0003747910194202932,
+            0.0003417238120749241
+          ],
+          "d": [
+            1.6054101519925867e-05,
+            5.8508014265393204e-05,
+            4.1239099912687704e-05,
+            2.8829436891086857e-05,
+            2.7614624058314163e-05
+          ],
+          "U_diagnostic": [
+            0.0004951357517420541,
+            0.0012830876175246313,
+            0.0013054584490201932,
+            0.0012105575205089401,
+            0.0011101410856400602
+          ],
+          "formula_branch": "sigma<D",
+          "near_equal_sigma_records_not_implying_eligibility": [
+            [
+              "12",
+              "weighted",
+              5.7355025356973766e-05
+            ]
+          ]
+        },
+        "section_2_4": {
+          "route": "six_fixed_fits",
+          "selected": [
+            "12",
+            "weighted"
+          ],
+          "phi0": 0.04115449598820435,
+          "observed_RE": null,
+          "D": 8.076535836608854e-05,
+          "monotonic": false,
+          "monotonic_convention": "weak raw monotonicity; no sign tolerance; D>0",
+          "observed_p": null,
+          "Fs": 3.0,
+          "sigma": 5.7355025356973766e-05,
+          "e": [
+            0.00014057554162171817,
+            0.0003890748593007548,
+            0.0004022881079168439,
+            0.0003747910194202932,
+            0.0003417238120749241
+          ],
+          "d": [
+            1.6054101519925867e-05,
+            5.8508014265393204e-05,
+            4.1239099912687704e-05,
+            2.8829436891086857e-05,
+            2.7614624058314163e-05
+          ],
+          "U_diagnostic": [
+            0.0004951357517420541,
+            0.0012830876175246313,
+            0.0013054584490201932,
+            0.0012105575205089401,
+            0.0011101410856400602
+          ],
+          "formula_branch": "sigma<D",
+          "near_equal_sigma_records_not_implying_eligibility": [
+            [
+              "12",
+              "weighted",
+              5.7355025356973766e-05
+            ]
+          ]
+        }
+      },
+      "selection_sensitivity": {
+        "interpretation": "method-choice sensitivity only; no coverage or error bound",
+        "phi0_difference": 0.0,
+        "per_level_min": [
+          0.0004951357517420541,
+          0.0012830876175246313,
+          0.0013054584490201932,
+          0.0012105575205089401,
+          0.0011101410856400602
+        ],
+        "per_level_max": [
+          0.0004951357517420541,
+          0.0012830876175246313,
+          0.0013054584490201932,
+          0.0012105575205089401,
+          0.0011101410856400602
+        ]
+      },
+      "numerical_error_bound": null,
+      "accuracy_gate": "unresolved",
+      "training_gate": "blocked"
+    }
+  },
+  "unquantified_components": [
+    "geometry representation",
+    "finite wake/domain truncation",
+    "SY drag extrapolation",
+    "iterative termination",
+    "arithmetic/conditioning",
+    "branch/history",
+    "physical model discrepancy",
+    "surrogate error"
+  ],
+  "withheld1450_observed": false,
+  "numerical_error_bound": null,
+  "accuracy_gate": "unresolved",
+  "training_gate": "blocked"
+}

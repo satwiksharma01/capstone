@@ -1,0 +1,2267 @@
+{
+  "checks": 127832,
+  "issues": [],
+  "all_procedures_accepted": true,
+  "actual_calls": 30,
+  "actual_logged_updates": 449,
+  "build": {
+    "path": "E:\\my projects\\capstone\\tools\\xfoil\\source-builds\\setup-dp-a-001\\xfoil.exe",
+    "sha256": "95be5ecad18cc99e92977ee0f024cd4776b77f74a840adc0579635030e8d2efc",
+    "build_manifest_sha256": "17bc9d4a301b7e65c31766a7193ed28b16cf886ac7cbf2c62b69b11ed5bdf4a9"
+  },
+  "launch_plan_sha256": "713c1cb7e65994dab4569d521bb8e64e9f35a703570f1a84517850c1b019d906",
+  "launch_manifest_sha256": "7e57d1d0c4285f6db2f3640f7f3853ccb4e770758bfdc33258ddcf84cf75c068",
+  "retained_joint_audit_sha256": "2a86cd6df2f4f73b2afccf8e11eae55eac4507b4e1456c469b1571502e5414c8",
+  "details": [
+    {
+      "directory": "data/raw/same-angle-reentry-001/case_0001",
+      "target_id": "7bedae5c296d58391b8ca206be1f9f2fc8ff732df86eefcae5f262d2c2fdb028",
+      "panels": 400,
+      "wake_nodes": 128,
+      "accepted": true,
+      "target_state": "saved_target",
+      "cold_control": {
+        "directory": "E:\\my projects\\capstone\\data\\raw\\joint-refinement-001\\case_0001",
+        "target_id": "f607278830c0fa6ff5d88674ad236665e8320a4054a3e81fd51b8de434b0a585",
+        "result_sha256": "4b898d995d0f1f9ef554e202785eeda499ae894888cbaa9a4514b2acf7694d12",
+        "step_export_sha256": "32d578a51b1682c707e67248bb8d34694fef578c06ca48bdf0b281e566b367b7",
+        "before_sha256": "1f466e5e1ab1653cb248ed1236df60df6216f5493dbfe94ef98306551d3b2fbb",
+        "surface_sha256": "7ba57a4cd7d1e51b336c026982a6bcdb3b714d15cfc7a31bead6af6e7d036b61"
+      },
+      "cold_control_reproduction": {
+        "reproduces": true,
+        "raw_matches": {
+          "before.txt": true,
+          "surface.txt": true,
+          "step_001.txt": true
+        }
+      },
+      "result_sha256": "83631e4d7729d8cdc0c2df1cf1f9c4c868f1ed11fa4609eba5c760333785d197",
+      "wrapper_sha256": "ac84050ce461eef3aece250c0e7f9757da3ca203be8b51dcc28203f6dcf444fe",
+      "calls": [
+        {
+          "step_id": "step_001",
+          "role": "seed",
+          "accepted": true,
+          "state": "saved",
+          "actual_logged_updates": 42,
+          "current_residual": {
+            "rms": 5.647572101761882e-07,
+            "maximum": -8.95262552885643e-06,
+            "relaxation": 1.0
+          },
+          "current_flags": {
+            "ready": true,
+            "viscous": true,
+            "wake": true,
+            "pointers": true,
+            "initialized": true,
+            "raw_converged": true,
+            "converged": true,
+            "flow_available": true
+          },
+          "high_precision_coefficients": {
+            "CL": 0.14386255289295452,
+            "CD": 0.04127901742830614,
+            "CDp": 0.038374041757179525,
+            "CM": -0.09444743309456419,
+            "top_xtr": 0.8186661537626754,
+            "bot_xtr": 0.017615375721412824
+          },
+          "raw_files_sha256": {
+            "step_001.txt": "32d578a51b1682c707e67248bb8d34694fef578c06ca48bdf0b281e566b367b7",
+            "step_001.json": "6bcfe61f9eac3be9f5afb023a8aca7ce9388176761a2f7724d967e3ea11ab5e3",
+            "step_001.log": "ef5072997299a47947a94ed95dea1c4cd1b7271b645b515e1d46c5f3a9f83069",
+            "step_001.polar.txt": "b52fe9662e9621d281d6acf63f63025f079dc3328328ba660ce8312cc41a5504"
+          },
+          "polar_occurrence": {
+            "rows": 1,
+            "current_converged": true,
+            "append_only": true,
+            "well_formed": true,
+            "exact_occurrences": true
+          },
+          "local_arithmetic_residuals": {
+            "pressure": {
+              "CL": 1.1102230246251565e-16,
+              "CM": 1.3877787807814457e-17
+            },
+            "CD_residual": 0.0,
+            "CDF_residual": -4.7704895589362195e-18,
+            "terminal_momentum_residual": 7.216449660063518e-16
+          }
+        },
+        {
+          "step_id": "step_002",
+          "role": "seed",
+          "accepted": true,
+          "state": "saved",
+          "actual_logged_updates": 1,
+          "current_residual": {
+            "rms": 1.0337366288202912e-10,
+            "maximum": -1.1272442330822023e-09,
+            "relaxation": 1.0
+          },
+          "current_flags": {
+            "ready": true,
+            "viscous": true,
+            "wake": true,
+            "pointers": true,
+            "initialized": true,
+            "raw_converged": true,
+            "converged": true,
+            "flow_available": true
+          },
+          "high_precision_coefficients": {
+            "CL": 0.1438625529156226,
+            "CD": 0.04127901742758506,
+            "CDp": 0.038374043782525034,
+            "CM": -0.09444743310059052,
+            "top_xtr": 0.8186661686983546,
+            "bot_xtr": 0.01761538291498324
+          },
+          "raw_files_sha256": {
+            "step_002.txt": "2e66ee8b9df8ee1e206259520c638f1080d75f38aaa86eb144ac9b617715ef66",
+            "step_002.json": "a106353c50e6ff500111cc52ee84c5194ca9abcba3bf836bd60a552be84fd043",
+            "step_002.log": "e37489b1b3a9ab182d970ed09c0cebca7324d7f8287e05d18cccb8fc63ca5b01",
+            "step_002.polar.txt": "49ad5a4ce02c39680048de4929d13688ce7e88902a4aae3eca07fe4a6c1ee166"
+          },
+          "polar_occurrence": {
+            "rows": 2,
+            "current_converged": true,
+            "append_only": true,
+            "well_formed": true,
+            "exact_occurrences": true
+          },
+          "local_arithmetic_residuals": {
+            "pressure": {
+              "CL": 8.326672684688674e-17,
+              "CM": 1.1102230246251565e-16
+            },
+            "CD_residual": 0.0,
+            "CDF_residual": 7.37257477290143e-18,
+            "terminal_momentum_residual": 0.0
+          }
+        },
+        {
+          "step_id": "step_003",
+          "role": "seed",
+          "accepted": true,
+          "state": "saved",
+          "actual_logged_updates": 1,
+          "current_residual": {
+            "rms": 6.893097671132235e-15,
+            "maximum": 5.228895520385574e-14,
+            "relaxation": 1.0
+          },
+          "current_flags": {
+            "ready": true,
+            "viscous": true,
+            "wake": true,
+            "pointers": true,
+            "initialized": true,
+            "raw_converged": true,
+            "converged": true,
+            "flow_available": true
+          },
+          "high_precision_coefficients": {
+            "CL": 0.14386255291561947,
+            "CD": 0.04127901742758511,
+            "CDp": 0.038374043782161874,
+            "CM": -0.0944474331005896,
+            "top_xtr": 0.8186661687026404,
+            "bot_xtr": 0.017615382915776093
+          },
+          "raw_files_sha256": {
+            "step_003.txt": "a775c20430087f591e788b76923f75a4ccfc57923f80de5dab9692ee8b67c16d",
+            "step_003.json": "f08c79eac961b1adbbaff6f985bca5e6f3b4ec613fc0733f41e62a09ad65690e",
+            "step_003.log": "4367bcd629c3169ba0c2afeeefbf81173eb6e08869cb8a052943ec4cae83cc37",
+            "step_003.polar.txt": "1e5614e6882b7acbdec6794b1d38dcd6214730582f159d9cc98bfac2dc548b11"
+          },
+          "polar_occurrence": {
+            "rows": 3,
+            "current_converged": true,
+            "append_only": true,
+            "well_formed": true,
+            "exact_occurrences": true
+          },
+          "local_arithmetic_residuals": {
+            "pressure": {
+              "CL": 3.0531133177191805e-16,
+              "CM": 1.5265566588595902e-16
+            },
+            "CD_residual": 0.0,
+            "CDF_residual": 8.673617379884035e-19,
+            "terminal_momentum_residual": 0.0
+          }
+        },
+        {
+          "step_id": "step_004",
+          "role": "seed",
+          "accepted": true,
+          "state": "saved",
+          "actual_logged_updates": 1,
+          "current_residual": {
+            "rms": 3.6326419493917175e-15,
+            "maximum": 3.057611856805244e-14,
+            "relaxation": 1.0
+          },
+          "current_flags": {
+            "ready": true,
+            "viscous": true,
+            "wake": true,
+            "pointers": true,
+            "initialized": true,
+            "raw_converged": true,
+            "converged": true,
+            "flow_available": true
+          },
+          "high_precision_coefficients": {
+            "CL": 0.1438625529156192,
+            "CD": 0.041279017427585045,
+            "CDp": 0.038374043782161804,
+            "CM": -0.09444743310058966,
+            "top_xtr": 0.8186661687026386,
+            "bot_xtr": 0.017615382915776093
+          },
+          "raw_files_sha256": {
+            "step_004.txt": "20146113866c18360150934b942f2c2d4498104f0be9ff85c60a03222f446619",
+            "step_004.json": "028fb947d52dcb9ff32e4c35f56848a439aee25c5effff884b5536cc87918dee",
+            "step_004.log": "0d5620fa411529e51d4423c0dad47fe48b00d764a9d3f176e5e3af9684fcb051",
+            "step_004.polar.txt": "34f870ad8d46e94c14edc3a57b40d859ee1177bb35e13f21f9ab649c43449928"
+          },
+          "polar_occurrence": {
+            "rows": 4,
+            "current_converged": true,
+            "append_only": true,
+            "well_formed": true,
+            "exact_occurrences": true
+          },
+          "local_arithmetic_residuals": {
+            "pressure": {
+              "CL": 3.3306690738754696e-16,
+              "CM": 1.6653345369377348e-16
+            },
+            "CD_residual": 0.0,
+            "CDF_residual": -3.0357660829594124e-18,
+            "terminal_momentum_residual": -6.106226635438361e-16
+          }
+        },
+        {
+          "step_id": "step_005",
+          "role": "seed",
+          "accepted": true,
+          "state": "saved",
+          "actual_logged_updates": 1,
+          "current_residual": {
+            "rms": 3.302665866758124e-15,
+            "maximum": 3.906244806067397e-14,
+            "relaxation": 1.0
+          },
+          "current_flags": {
+            "ready": true,
+            "viscous": true,
+            "wake": true,
+            "pointers": true,
+            "initialized": true,
+            "raw_converged": true,
+            "converged": true,
+            "flow_available": true
+          },
+          "high_precision_coefficients": {
+            "CL": 0.1438625529156184,
+            "CD": 0.041279017427585336,
+            "CDp": 0.03837404378216209,
+            "CM": -0.09444743310058926,
+            "top_xtr": 0.818666168702638,
+            "bot_xtr": 0.017615382915776093
+          },
+          "raw_files_sha256": {
+            "step_005.txt": "e6d99216bbbb78f7642e0c26122ae6239279fec1565d5b5f0fb0b6faef3249c9",
+            "step_005.json": "d22ace233421ae24decb9e904c556c5bc6b9fe9acfc32a09ddf56d7cc0ba5e38",
+            "step_005.log": "bbf8419359a6cb3d388ff60877f6923f0cac780099c1443c470ea44cae1773df",
+            "step_005.polar.txt": "00c78aaf51be8f15bfab64ad0e7f97e013b6cc4dabe8be2a5ec13fccc03d5310"
+          },
+          "polar_occurrence": {
+            "rows": 5,
+            "current_converged": true,
+            "append_only": true,
+            "well_formed": true,
+            "exact_occurrences": true
+          },
+          "local_arithmetic_residuals": {
+            "pressure": {
+              "CL": 2.7755575615628914e-16,
+              "CM": 2.3592239273284576e-16
+            },
+            "CD_residual": 0.0,
+            "CDF_residual": -6.071532165918825e-18,
+            "terminal_momentum_residual": 3.885780586188048e-16
+          }
+        },
+        {
+          "step_id": "step_006",
+          "role": "target",
+          "accepted": true,
+          "state": "saved",
+          "actual_logged_updates": 1,
+          "current_residual": {
+            "rms": 4.924969325664274e-15,
+            "maximum": -2.0170249929873847e-14,
+            "relaxation": 1.0
+          },
+          "current_flags": {
+            "ready": true,
+            "viscous": true,
+            "wake": true,
+            "pointers": true,
+            "initialized": true,
+            "raw_converged": true,
+            "converged": true,
+            "flow_available": true
+          },
+          "high_precision_coefficients": {
+            "CL": 0.1438625529156192,
+            "CD": 0.041279017427585094,
+            "CDp": 0.038374043782161846,
+            "CM": -0.09444743310058949,
+            "top_xtr": 0.8186661687026362,
+            "bot_xtr": 0.017615382915776093
+          },
+          "raw_files_sha256": {
+            "step_006.txt": "07ba96dc07c0c8680570148dbff04b020d90f6c06aaf8972339f9855ab7f8e39",
+            "step_006.json": "6741e0dee52173d98a469cf430d5c164cf28b74f2662042b6704517906d7c196",
+            "step_006.log": "6e8af9004f69f77342d3914f8071eb820a6e99b60a7c3ab81a0dc0479c266ffe",
+            "step_006.polar.txt": "e1672999b17e00d4ebed6abd805dee3b270d76325d3ecc446207e5ac74cd410b"
+          },
+          "polar_occurrence": {
+            "rows": 6,
+            "current_converged": true,
+            "append_only": true,
+            "well_formed": true,
+            "exact_occurrences": true
+          },
+          "local_arithmetic_residuals": {
+            "pressure": {
+              "CL": 1.942890293094024e-16,
+              "CM": 1.6653345369377348e-16
+            },
+            "CD_residual": 0.0,
+            "CDF_residual": -3.469446951953614e-18,
+            "terminal_momentum_residual": 2.220446049250313e-16
+          }
+        }
+      ],
+      "first_to_sixth": {
+        "coefficient_changes": {
+          "CL": 2.2664675691785874e-11,
+          "CD": -7.210482211306157e-13,
+          "CDp": 2.0249823207141304e-09,
+          "CM": -6.025305254730995e-12,
+          "top_xtr": 1.4939960824023046e-08,
+          "bot_xtr": 7.194363268320236e-09
+        },
+        "fields": {
+          "SFLOW": {
+            "state": "matched_current_stations",
+            "max_absolute_change": {
+              "gam": 8.188405509201857e-11,
+              "cp": 2.343081284550408e-10,
+              "dstar": 7.190470441287289e-12,
+              "theta": 2.90895259269508e-12,
+              "tau": 1.1301517886461165e-08
+            }
+          },
+          "WFLOW": {
+            "state": "matched_current_stations",
+            "max_absolute_change": {
+              "uedg": 3.7552183584921295e-11,
+              "dstar": 3.9703240695132536e-12,
+              "theta": 8.881662766357934e-13
+            }
+          }
+        },
+        "scope": "Measured re-entry sensitivity only; no error bound or branch uniqueness inference."
+      },
+      "maximum_absolute_departure_from_first": {
+        "CL": 2.2668089627586596e-11,
+        "CD": 7.210967933879431e-13,
+        "CDp": 2.025345509359955e-09,
+        "CM": 6.026332211028773e-12,
+        "top_xtr": 1.493996504287054e-08,
+        "bot_xtr": 7.194363268320236e-09
+      },
+      "consecutive_coefficient_changes": [
+        {
+          "from_step": "step_001",
+          "to_step": "step_002",
+          "coefficient_changes": {
+            "CL": 2.2668089627586596e-11,
+            "CD": -7.210829156001353e-13,
+            "CDp": 2.025345509359955e-09,
+            "CM": -6.026332211028773e-12,
+            "top_xtr": 1.493567924892858e-08,
+            "bot_xtr": 7.193570416424988e-09
+          },
+          "scope": "Measured re-entry sensitivity only; no error bound or branch uniqueness inference."
+        },
+        {
+          "from_step": "step_002",
+          "to_step": "step_003",
+          "coefficient_changes": {
+            "CL": -3.1363800445660672e-15,
+            "CD": 4.85722573273506e-17,
+            "CDp": -3.631608902487926e-13,
+            "CM": 9.159339953157541e-16,
+            "top_xtr": 4.285793941960492e-12,
+            "bot_xtr": 7.928518952482477e-13
+          },
+          "scope": "Measured re-entry sensitivity only; no error bound or branch uniqueness inference."
+        },
+        {
+          "from_step": "step_003",
+          "to_step": "step_004",
+          "coefficient_changes": {
+            "CL": -2.7755575615628914e-16,
+            "CD": -6.245004513516506e-17,
+            "CDp": -6.938893903907228e-17,
+            "CM": -5.551115123125783e-17,
+            "top_xtr": -1.7763568394002505e-15,
+            "bot_xtr": 0.0
+          },
+          "scope": "Measured re-entry sensitivity only; no error bound or branch uniqueness inference."
+        },
+        {
+          "from_step": "step_004",
+          "to_step": "step_005",
+          "coefficient_changes": {
+            "CL": -8.049116928532385e-16,
+            "CD": 2.914335439641036e-16,
+            "CDp": 2.8449465006019636e-16,
+            "CM": 4.0245584642661925e-16,
+            "top_xtr": -6.661338147750939e-16,
+            "bot_xtr": 0.0
+          },
+          "scope": "Measured re-entry sensitivity only; no error bound or branch uniqueness inference."
+        },
+        {
+          "from_step": "step_005",
+          "to_step": "step_006",
+          "coefficient_changes": {
+            "CL": 8.049116928532385e-16,
+            "CD": -2.42861286636753e-16,
+            "CDp": -2.42861286636753e-16,
+            "CM": -2.3592239273284576e-16,
+            "top_xtr": -1.7763568394002505e-15,
+            "bot_xtr": 0.0
+          },
+          "scope": "Measured re-entry sensitivity only; no error bound or branch uniqueness inference."
+        }
+      ]
+    },
+    {
+      "directory": "data/raw/same-angle-reentry-001/case_0002",
+      "target_id": "77d0199785daba6e0d39e8015dea71fc76d333c767fcd2b5c27783aaf2186c83",
+      "panels": 600,
+      "wake_nodes": 192,
+      "accepted": true,
+      "target_state": "saved_target",
+      "cold_control": {
+        "directory": "E:\\my projects\\capstone\\data\\raw\\joint-refinement-001\\case_0002",
+        "target_id": "f7d97ce3480389705beecf5d0b2e6151ff6771012cb028e3e38bab5da7b965e1",
+        "result_sha256": "03d242b551fd1b7ffcb9d56c0dbea0420c712016f07133d97f42e37ce0891c3e",
+        "step_export_sha256": "fada13b4c801b2412dbf156a8d78e59c32728f3ce2bc12ded3d762e99de4a743",
+        "before_sha256": "2817ec38ab41636101e6571b07ceeba2ba0e27d54ead1074aeecaac555a8a530",
+        "surface_sha256": "07955fce3197c3aa9b5c5101ce0c11ba3ef52052097e96d6ee0836a6de168577"
+      },
+      "cold_control_reproduction": {
+        "reproduces": true,
+        "raw_matches": {
+          "before.txt": true,
+          "surface.txt": true,
+          "step_001.txt": true
+        }
+      },
+      "result_sha256": "a992b60062e915bd414addb3ed9e8cdeca61202a80ffa8b4b7c8fe5d77329f2e",
+      "wrapper_sha256": "bf6cfe5135e9ffb93b2ae541a4192be92b7f754e82c15cbc4c7cb2a7ed944e05",
+      "calls": [
+        {
+          "step_id": "step_001",
+          "role": "seed",
+          "accepted": true,
+          "state": "saved",
+          "actual_logged_updates": 56,
+          "current_residual": {
+            "rms": 4.078862109471049e-07,
+            "maximum": -3.451749996762267e-06,
+            "relaxation": 1.0
+          },
+          "current_flags": {
+            "ready": true,
+            "viscous": true,
+            "wake": true,
+            "pointers": true,
+            "initialized": true,
+            "raw_converged": true,
+            "converged": true,
+            "flow_available": true
+          },
+          "high_precision_coefficients": {
+            "CL": 0.14372973030181235,
+            "CD": 0.041602078861770496,
+            "CDp": 0.03870161312933507,
+            "CM": -0.09423984066264564,
+            "top_xtr": 0.8179815973579395,
+            "bot_xtr": 0.017861142254360324
+          },
+          "raw_files_sha256": {
+            "step_001.txt": "fada13b4c801b2412dbf156a8d78e59c32728f3ce2bc12ded3d762e99de4a743",
+            "step_001.json": "1854ae32c1d19ce5694ca36ab2193bc280c154d19bdfaee7188de5ad768899a5",
+            "step_001.log": "fc8a567e959ee2c5a5485dd4ad2093b11ba42b748884ca2be70cc435921381be",
+            "step_001.polar.txt": "d07a5a5f194bc41285c5f683e0609c3b95defb532c610081b85bc6380dec9a13"
+          },
+          "polar_occurrence": {
+            "rows": 1,
+            "current_converged": true,
+            "append_only": true,
+            "well_formed": true,
+            "exact_occurrences": true
+          },
+          "local_arithmetic_residuals": {
+            "pressure": {
+              "CL": 4.163336342344337e-16,
+              "CM": 1.5265566588595902e-16
+            },
+            "CD_residual": 0.0,
+            "CDF_residual": 1.734723475976807e-18,
+            "terminal_momentum_residual": -1.97758476261356e-16
+          }
+        },
+        {
+          "step_id": "step_002",
+          "role": "seed",
+          "accepted": true,
+          "state": "saved",
+          "actual_logged_updates": 1,
+          "current_residual": {
+            "rms": 1.5414274275840307e-11,
+            "maximum": 1.548338707321483e-10,
+            "relaxation": 1.0
+          },
+          "current_flags": {
+            "ready": true,
+            "viscous": true,
+            "wake": true,
+            "pointers": true,
+            "initialized": true,
+            "raw_converged": true,
+            "converged": true,
+            "flow_available": true
+          },
+          "high_precision_coefficients": {
+            "CL": 0.14372973029811809,
+            "CD": 0.04160207886241845,
+            "CDp": 0.038701615038550095,
+            "CM": -0.09423984066311056,
+            "top_xtr": 0.8179816113192226,
+            "bot_xtr": 0.017861141320786623
+          },
+          "raw_files_sha256": {
+            "step_002.txt": "7bd09f63f0ece2120ee0557d4e1fcb84a9b098b81567cf88d6a0103b1080e032",
+            "step_002.json": "c383dead1601ac3a59e012f9b140fd2fbb24ad320a604229ad2e0a58df5f6470",
+            "step_002.log": "1988163b919eedf947db83d5b5564d17a6425e9117f6152c34fb238d149560c5",
+            "step_002.polar.txt": "215fb911df0081ca699f93cd3680f09a81a8b0a5315424e8507ecdaf928e5bd4"
+          },
+          "polar_occurrence": {
+            "rows": 2,
+            "current_converged": true,
+            "append_only": true,
+            "well_formed": true,
+            "exact_occurrences": true
+          },
+          "local_arithmetic_residuals": {
+            "pressure": {
+              "CL": 2.220446049250313e-16,
+              "CM": 9.71445146547012e-17
+            },
+            "CD_residual": 0.0,
+            "CDF_residual": 7.806255641895632e-18,
+            "terminal_momentum_residual": 5.074066167232161e-17
+          }
+        },
+        {
+          "step_id": "step_003",
+          "role": "seed",
+          "accepted": true,
+          "state": "saved",
+          "actual_logged_updates": 1,
+          "current_residual": {
+            "rms": 5.177938323926739e-15,
+            "maximum": 2.6457284582246242e-14,
+            "relaxation": 1.0
+          },
+          "current_flags": {
+            "ready": true,
+            "viscous": true,
+            "wake": true,
+            "pointers": true,
+            "initialized": true,
+            "raw_converged": true,
+            "converged": true,
+            "flow_available": true
+          },
+          "high_precision_coefficients": {
+            "CL": 0.14372973029811648,
+            "CD": 0.04160207886241855,
+            "CDp": 0.03870161503839365,
+            "CM": -0.09423984066310993,
+            "top_xtr": 0.8179816113226664,
+            "bot_xtr": 0.017861141320666893
+          },
+          "raw_files_sha256": {
+            "step_003.txt": "85444369d116aa77b22f503930bbdd5b771b9d424cd678d6f30a5b09e151df08",
+            "step_003.json": "c26fee9eae9079487a1b566bd9070c641ed013e5cad9c58aa0fa593a1b6448e8",
+            "step_003.log": "fcbdf80ab50fca5d084bbadf30aa4f47f3d16196375758a9518eee142ec7c862",
+            "step_003.polar.txt": "d6cae880dde8f0751baec90edf3cd75eaa063ac6dc1351bf0a572f460c196281"
+          },
+          "polar_occurrence": {
+            "rows": 3,
+            "current_converged": true,
+            "append_only": true,
+            "well_formed": true,
+            "exact_occurrences": true
+          },
+          "local_arithmetic_residuals": {
+            "pressure": {
+              "CL": 1.3877787807814457e-16,
+              "CM": 4.163336342344337e-17
+            },
+            "CD_residual": 0.0,
+            "CDF_residual": 2.6020852139652106e-18,
+            "terminal_momentum_residual": 5.377642775528102e-16
+          }
+        },
+        {
+          "step_id": "step_004",
+          "role": "seed",
+          "accepted": true,
+          "state": "saved",
+          "actual_logged_updates": 1,
+          "current_residual": {
+            "rms": 4.467318143858172e-15,
+            "maximum": 2.948465674244729e-14,
+            "relaxation": 1.0
+          },
+          "current_flags": {
+            "ready": true,
+            "viscous": true,
+            "wake": true,
+            "pointers": true,
+            "initialized": true,
+            "raw_converged": true,
+            "converged": true,
+            "flow_available": true
+          },
+          "high_precision_coefficients": {
+            "CL": 0.1437297302981166,
+            "CD": 0.041602078862418734,
+            "CDp": 0.03870161503839386,
+            "CM": -0.09423984066310992,
+            "top_xtr": 0.8179816113226672,
+            "bot_xtr": 0.017861141320666893
+          },
+          "raw_files_sha256": {
+            "step_004.txt": "ea4cfe7384741ef36757b2c22540fb1f79d19bc3adf6b5cebd3c76e781d6cd70",
+            "step_004.json": "55698fd5fad5f9549df1d4652b67c7f3c6ff67b5440cf29b1a88bb94c993f22a",
+            "step_004.log": "abc3895abe4d28816d58e1c00775317b2827afa2313fd5b6fefa7c7652404d27",
+            "step_004.polar.txt": "fab2497cabd2406b37949336a6362bf77c54b7b4436065ff03ccc45aa998031c"
+          },
+          "polar_occurrence": {
+            "rows": 4,
+            "current_converged": true,
+            "append_only": true,
+            "well_formed": true,
+            "exact_occurrences": true
+          },
+          "local_arithmetic_residuals": {
+            "pressure": {
+              "CL": 2.7755575615628914e-16,
+              "CM": 1.3877787807814457e-17
+            },
+            "CD_residual": 0.0,
+            "CDF_residual": 6.938893903907228e-18,
+            "terminal_momentum_residual": 7.19910242530375e-17
+          }
+        },
+        {
+          "step_id": "step_005",
+          "role": "seed",
+          "accepted": true,
+          "state": "saved",
+          "actual_logged_updates": 1,
+          "current_residual": {
+            "rms": 4.719624277362805e-15,
+            "maximum": 1.2401360027196943e-13,
+            "relaxation": 1.0
+          },
+          "current_flags": {
+            "ready": true,
+            "viscous": true,
+            "wake": true,
+            "pointers": true,
+            "initialized": true,
+            "raw_converged": true,
+            "converged": true,
+            "flow_available": true
+          },
+          "high_precision_coefficients": {
+            "CL": 0.1437297302981156,
+            "CD": 0.04160207886241874,
+            "CDp": 0.03870161503839387,
+            "CM": -0.09423984066310978,
+            "top_xtr": 0.8179816113226677,
+            "bot_xtr": 0.017861141320666893
+          },
+          "raw_files_sha256": {
+            "step_005.txt": "197c0e4f53c24819cb7efe6dab1c67550f3c89ed129ee2291b7d010e3583830b",
+            "step_005.json": "087f33014bb02a4a2c33d835c996e940beb3a44d1d7cf95f87d0aa2a0daf92c1",
+            "step_005.log": "8f01d825521eb61ade13f584f01398c644213974b00299b5c61df13b006d6403",
+            "step_005.polar.txt": "25a378bcaaace78e8c422f1d12f41d346ce83e110782a2d163b04a484ffc5ecd"
+          },
+          "polar_occurrence": {
+            "rows": 5,
+            "current_converged": true,
+            "append_only": true,
+            "well_formed": true,
+            "exact_occurrences": true
+          },
+          "local_arithmetic_residuals": {
+            "pressure": {
+              "CL": 1.1102230246251565e-16,
+              "CM": 1.3877787807814457e-17
+            },
+            "CD_residual": 0.0,
+            "CDF_residual": 9.540979117872439e-18,
+            "terminal_momentum_residual": -2.710505431213761e-16
+          }
+        },
+        {
+          "step_id": "step_006",
+          "role": "target",
+          "accepted": true,
+          "state": "saved",
+          "actual_logged_updates": 1,
+          "current_residual": {
+            "rms": 5.108859350108906e-15,
+            "maximum": 2.3402163683964375e-14,
+            "relaxation": 1.0
+          },
+          "current_flags": {
+            "ready": true,
+            "viscous": true,
+            "wake": true,
+            "pointers": true,
+            "initialized": true,
+            "raw_converged": true,
+            "converged": true,
+            "flow_available": true
+          },
+          "high_precision_coefficients": {
+            "CL": 0.14372973029811678,
+            "CD": 0.041602078862418825,
+            "CDp": 0.038701615038393956,
+            "CM": -0.09423984066311009,
+            "top_xtr": 0.8179816113226684,
+            "bot_xtr": 0.017861141320666893
+          },
+          "raw_files_sha256": {
+            "step_006.txt": "63bd790727e4f2bc6afb1d2b88db7bdc2c3458309a29e737ae354dc9edc2e869",
+            "step_006.json": "9163ab6258fbe6827d6c51fb0b938a1215d56f9557b6af5c8cf6d342b7094ad0",
+            "step_006.log": "247d5a4c4e2c832c5c610787d06c0db9d9887340cab34caf51b3e386e9fa0de5",
+            "step_006.polar.txt": "797dc028f4dc42f6ed5f2299caca97b92e89d55cfb5685d0dd9a8c4f527688f5"
+          },
+          "polar_occurrence": {
+            "rows": 6,
+            "current_converged": true,
+            "append_only": true,
+            "well_formed": true,
+            "exact_occurrences": true
+          },
+          "local_arithmetic_residuals": {
+            "pressure": {
+              "CL": 2.498001805406602e-16,
+              "CM": 2.7755575615628914e-17
+            },
+            "CD_residual": 0.0,
+            "CDF_residual": 8.239936510889834e-18,
+            "terminal_momentum_residual": -1.7520707107365752e-16
+          }
+        }
+      ],
+      "first_to_sixth": {
+        "coefficient_changes": {
+          "CL": -3.695571626494143e-12,
+          "CD": 6.48328613017668e-13,
+          "CDp": 1.9090588831982558e-09,
+          "CM": -4.644479245641264e-13,
+          "top_xtr": 1.3964728928783643e-08,
+          "bot_xtr": -9.336934315984369e-10
+        },
+        "fields": {
+          "SFLOW": {
+            "state": "matched_current_stations",
+            "max_absolute_change": {
+              "gam": 3.691380534576183e-12,
+              "cp": 8.912648397085832e-12,
+              "dstar": 1.4139800441625994e-12,
+              "theta": 5.634381849972669e-13,
+              "tau": 4.180828478176583e-09
+            }
+          },
+          "WFLOW": {
+            "state": "matched_current_stations",
+            "max_absolute_change": {
+              "uedg": 4.322875390982972e-12,
+              "dstar": 1.638238156242977e-12,
+              "theta": 7.063273577134765e-13
+            }
+          }
+        },
+        "scope": "Measured re-entry sensitivity only; no error bound or branch uniqueness inference."
+      },
+      "maximum_absolute_departure_from_first": {
+        "CL": 3.696765116245615e-12,
+        "CD": 6.48328613017668e-13,
+        "CDp": 1.9092150221888815e-09,
+        "CM": 4.649197693495921e-13,
+        "top_xtr": 1.3964728928783643e-08,
+        "bot_xtr": 9.336934315984369e-10
+      },
+      "consecutive_coefficient_changes": [
+        {
+          "from_step": "step_001",
+          "to_step": "step_002",
+          "coefficient_changes": {
+            "CL": -3.694267114440208e-12,
+            "CD": 6.47953912746857e-13,
+            "CDp": 1.9092150221888815e-09,
+            "CM": -4.649197693495921e-13,
+            "top_xtr": 1.3961283129582114e-08,
+            "bot_xtr": -9.33573700984125e-10
+          },
+          "scope": "Measured re-entry sensitivity only; no error bound or branch uniqueness inference."
+        },
+        {
+          "from_step": "step_002",
+          "to_step": "step_003",
+          "coefficient_changes": {
+            "CL": -1.609823385706477e-15,
+            "CD": 9.71445146547012e-17,
+            "CDp": -1.5644430195749237e-13,
+            "CM": 6.245004513516506e-16,
+            "top_xtr": 3.443800800084773e-12,
+            "bot_xtr": -1.1973061431191923e-13
+          },
+          "scope": "Measured re-entry sensitivity only; no error bound or branch uniqueness inference."
+        },
+        {
+          "from_step": "step_003",
+          "to_step": "step_004",
+          "coefficient_changes": {
+            "CL": 1.1102230246251565e-16,
+            "CD": 1.8735013540549517e-16,
+            "CDp": 2.0816681711721685e-16,
+            "CM": 1.3877787807814457e-17,
+            "top_xtr": 7.771561172376096e-16,
+            "bot_xtr": 0.0
+          },
+          "scope": "Measured re-entry sensitivity only; no error bound or branch uniqueness inference."
+        },
+        {
+          "from_step": "step_004",
+          "to_step": "step_005",
+          "coefficient_changes": {
+            "CL": -9.992007221626409e-16,
+            "CD": 6.938893903907228e-18,
+            "CDp": 1.3877787807814457e-17,
+            "CM": 1.3877787807814457e-16,
+            "top_xtr": 4.440892098500626e-16,
+            "bot_xtr": 0.0
+          },
+          "scope": "Measured re-entry sensitivity only; no error bound or branch uniqueness inference."
+        },
+        {
+          "from_step": "step_005",
+          "to_step": "step_006",
+          "coefficient_changes": {
+            "CL": 1.1934897514720433e-15,
+            "CD": 8.326672684688674e-17,
+            "CDp": 8.326672684688674e-17,
+            "CM": -3.0531133177191805e-16,
+            "top_xtr": 7.771561172376096e-16,
+            "bot_xtr": 0.0
+          },
+          "scope": "Measured re-entry sensitivity only; no error bound or branch uniqueness inference."
+        }
+      ]
+    },
+    {
+      "directory": "data/raw/same-angle-reentry-001/case_0003",
+      "target_id": "88ee3b139809b630cd4d1eabc5d46ca4bdda307bf22e148133432ce7db4ad654",
+      "panels": 800,
+      "wake_nodes": 256,
+      "accepted": true,
+      "target_state": "saved_target",
+      "cold_control": {
+        "directory": "E:\\my projects\\capstone\\data\\raw\\density-stability-001\\case_0002",
+        "target_id": "8998881bc7d72912e6d3a0546e6449a68804f5517f23178ead7e0f295382a4b8",
+        "result_sha256": "b32e2c8dffcee0cf59c58f218a7650dc60395b62e250918b57ad7df8c4ddde2f",
+        "step_export_sha256": "5d9b45dc1e346e6b588969e7dc4183b1e90a32c9cbf381a10bbde05b5d36488f",
+        "before_sha256": "36ca353a10b4395fe08ba5b021f3d559fc3a535877db7d5fb4f5d6b06b88e934",
+        "surface_sha256": "0ba86cb4ff7a1d96176ff416422fda6b8a36d23f6e919dc980cd0208d3980af5"
+      },
+      "cold_control_reproduction": {
+        "reproduces": true,
+        "raw_matches": {
+          "before.txt": true,
+          "surface.txt": true,
+          "step_001.txt": true
+        }
+      },
+      "result_sha256": "bcdb516cb13d35976fccef47bd3c94b610b0f060ecc3e6bd2660685e1ca24e5d",
+      "wrapper_sha256": "3400d0514e91c1b1f7795e83a16c8df8bb87fbc0bf0774f1115cc68cfd74e19b",
+      "calls": [
+        {
+          "step_id": "step_001",
+          "role": "seed",
+          "accepted": true,
+          "state": "saved",
+          "actual_logged_updates": 123,
+          "current_residual": {
+            "rms": 7.320973077708702e-05,
+            "maximum": -0.0012288803930137627,
+            "relaxation": 1.0
+          },
+          "current_flags": {
+            "ready": true,
+            "viscous": true,
+            "wake": true,
+            "pointers": true,
+            "initialized": true,
+            "raw_converged": true,
+            "converged": true,
+            "flow_available": true
+          },
+          "high_precision_coefficients": {
+            "CL": 0.14429697638852296,
+            "CD": 0.041515544996208506,
+            "CDp": 0.038610865115918776,
+            "CM": -0.09437050148447149,
+            "top_xtr": 0.8183741341239579,
+            "bot_xtr": 0.017996981865206048
+          },
+          "raw_files_sha256": {
+            "step_001.txt": "5d9b45dc1e346e6b588969e7dc4183b1e90a32c9cbf381a10bbde05b5d36488f",
+            "step_001.json": "5c024c6d55a3ed24fbbe480a988e316089ff41ec47dacb15bf63f39a798bd9e6",
+            "step_001.log": "916127ba8425182603952782f2108a6ed401879d31b80b631901fc37a90ff02e",
+            "step_001.polar.txt": "94131f6964c491deba4ec8ad9d9f6e2320650c3690458136f9eb598100600bf7"
+          },
+          "polar_occurrence": {
+            "rows": 1,
+            "current_converged": true,
+            "append_only": true,
+            "well_formed": true,
+            "exact_occurrences": true
+          },
+          "local_arithmetic_residuals": {
+            "pressure": {
+              "CL": 8.326672684688674e-17,
+              "CM": 4.163336342344337e-17
+            },
+            "CD_residual": 0.0,
+            "CDF_residual": 3.469446951953614e-18,
+            "terminal_momentum_residual": -8.838992905657594e-13
+          }
+        },
+        {
+          "step_id": "step_002",
+          "role": "seed",
+          "accepted": true,
+          "state": "saved",
+          "actual_logged_updates": 1,
+          "current_residual": {
+            "rms": 9.918851398671898e-07,
+            "maximum": 9.64869672511835e-06,
+            "relaxation": 1.0
+          },
+          "current_flags": {
+            "ready": true,
+            "viscous": true,
+            "wake": true,
+            "pointers": true,
+            "initialized": true,
+            "raw_converged": true,
+            "converged": true,
+            "flow_available": true
+          },
+          "high_precision_coefficients": {
+            "CL": 0.14429699154141892,
+            "CD": 0.041515542468331466,
+            "CDp": 0.038610750907975076,
+            "CM": -0.09437050469600468,
+            "top_xtr": 0.818375394546824,
+            "bot_xtr": 0.017997510834821956
+          },
+          "raw_files_sha256": {
+            "step_002.txt": "81fd3e0a6b60cece26b6ae3f38c39ddd0886bfa9d248a6033758218ebf03bdf9",
+            "step_002.json": "43a50741a97540aeb60263de22bca76e814293b9fde020afe2e15589c704f68a",
+            "step_002.log": "f64bbf7d8698e823aadc19704c2a76ffcf107e930f1f2d26ec763f31b2ac7f37",
+            "step_002.polar.txt": "8a0ff228584fcf5b9456f7e52b97836b227c78fdb96954b6ace1e23347cde27e"
+          },
+          "polar_occurrence": {
+            "rows": 2,
+            "current_converged": true,
+            "append_only": true,
+            "well_formed": true,
+            "exact_occurrences": true
+          },
+          "local_arithmetic_residuals": {
+            "pressure": {
+              "CL": 1.1102230246251565e-16,
+              "CM": 1.1102230246251565e-16
+            },
+            "CD_residual": 0.0,
+            "CDF_residual": 7.37257477290143e-18,
+            "terminal_momentum_residual": 3.3285006695304986e-16
+          }
+        },
+        {
+          "step_id": "step_003",
+          "role": "seed",
+          "accepted": true,
+          "state": "saved",
+          "actual_logged_updates": 1,
+          "current_residual": {
+            "rms": 1.11023468691988e-06,
+            "maximum": 9.745999797596388e-06,
+            "relaxation": 1.0
+          },
+          "current_flags": {
+            "ready": true,
+            "viscous": true,
+            "wake": true,
+            "pointers": true,
+            "initialized": true,
+            "raw_converged": true,
+            "converged": true,
+            "flow_available": true
+          },
+          "high_precision_coefficients": {
+            "CL": 0.1442969915346923,
+            "CD": 0.04151554246879887,
+            "CDp": 0.03861075073290684,
+            "CM": -0.09437050469504378,
+            "top_xtr": 0.8183753973793393,
+            "bot_xtr": 0.017997512634145573
+          },
+          "raw_files_sha256": {
+            "step_003.txt": "753e05314ed5ff28f4c318f3b30f5ad35bb1f1cc30649f07e541e060e91dd7a2",
+            "step_003.json": "6b255d587558d50831f4df6ad86a06a9dd8fd5bf60dc1683323d5994d8153400",
+            "step_003.log": "81138bcb11d0da38ce4bf5da2791d8f96cdaf067a4b7bf68a877bc69a58aa208",
+            "step_003.polar.txt": "585f316d1f08d1aa8a7fa408f9a76fb6489395287fedc24a550bdeb31e211ddd"
+          },
+          "polar_occurrence": {
+            "rows": 3,
+            "current_converged": true,
+            "append_only": true,
+            "well_formed": true,
+            "exact_occurrences": true
+          },
+          "local_arithmetic_residuals": {
+            "pressure": {
+              "CL": 3.3306690738754696e-16,
+              "CM": 1.6653345369377348e-16
+            },
+            "CD_residual": 0.0,
+            "CDF_residual": 1.734723475976807e-18,
+            "terminal_momentum_residual": 1.8474805019152996e-16
+          }
+        },
+        {
+          "step_id": "step_004",
+          "role": "seed",
+          "accepted": true,
+          "state": "saved",
+          "actual_logged_updates": 1,
+          "current_residual": {
+            "rms": 1.1102302655000692e-06,
+            "maximum": 9.745906946097076e-06,
+            "relaxation": 1.0
+          },
+          "current_flags": {
+            "ready": true,
+            "viscous": true,
+            "wake": true,
+            "pointers": true,
+            "initialized": true,
+            "raw_converged": true,
+            "converged": true,
+            "flow_available": true
+          },
+          "high_precision_coefficients": {
+            "CL": 0.1442969915346914,
+            "CD": 0.04151554246879864,
+            "CDp": 0.0386107507329012,
+            "CM": -0.09437050469504392,
+            "top_xtr": 0.8183753973801451,
+            "bot_xtr": 0.017997512633942597
+          },
+          "raw_files_sha256": {
+            "step_004.txt": "d257633c2be5727d2a3ae3dbc4a763a8d972a78d98ea181782662014821840fd",
+            "step_004.json": "8883a426b4765d2060586d8e6a6bcaf9a4ceb351f10668a58e948eeab6148283",
+            "step_004.log": "dba19c12a88a20bee50ff7d00b7f7f2dc966ecf002d277cd667671544249dcbd",
+            "step_004.polar.txt": "ab9850380c0dfd204127b93a71fa046cf2892d71e3193603bf99a2fbca41479a"
+          },
+          "polar_occurrence": {
+            "rows": 4,
+            "current_converged": true,
+            "append_only": true,
+            "well_formed": true,
+            "exact_occurrences": true
+          },
+          "local_arithmetic_residuals": {
+            "pressure": {
+              "CL": 2.7755575615628914e-16,
+              "CM": 0.0
+            },
+            "CD_residual": 0.0,
+            "CDF_residual": 4.336808689942018e-19,
+            "terminal_momentum_residual": 1.6176296413483726e-16
+          }
+        },
+        {
+          "step_id": "step_005",
+          "role": "seed",
+          "accepted": true,
+          "state": "saved",
+          "actual_logged_updates": 1,
+          "current_residual": {
+            "rms": 1.1102302648940527e-06,
+            "maximum": 9.745906954462662e-06,
+            "relaxation": 1.0
+          },
+          "current_flags": {
+            "ready": true,
+            "viscous": true,
+            "wake": true,
+            "pointers": true,
+            "initialized": true,
+            "raw_converged": true,
+            "converged": true,
+            "flow_available": true
+          },
+          "high_precision_coefficients": {
+            "CL": 0.14429699153469283,
+            "CD": 0.04151554246879875,
+            "CDp": 0.03861075073290131,
+            "CM": -0.09437050469504413,
+            "top_xtr": 0.8183753973801454,
+            "bot_xtr": 0.017997512633942378
+          },
+          "raw_files_sha256": {
+            "step_005.txt": "e72cfaad902f1b9325d9d0bfa311670306c9a8380c8227ae38422f5d6f58a92a",
+            "step_005.json": "558b29407579504c2bee4c6658ffdc59a99ff6f643c2973a59b44f46be1ddcf1",
+            "step_005.log": "d603313673b54ba0fd58f4e3a4bc3dfa663282ea363e14b3827735de4e1566fe",
+            "step_005.polar.txt": "3ca250ff68d23dd8c12d9f6b7272969f40dbb26c051a74893fd53d88d5761b40"
+          },
+          "polar_occurrence": {
+            "rows": 5,
+            "current_converged": true,
+            "append_only": true,
+            "well_formed": true,
+            "exact_occurrences": true
+          },
+          "local_arithmetic_residuals": {
+            "pressure": {
+              "CL": 3.3306690738754696e-16,
+              "CM": 8.326672684688674e-17
+            },
+            "CD_residual": 0.0,
+            "CDF_residual": 3.469446951953614e-18,
+            "terminal_momentum_residual": -6.262351748276274e-16
+          }
+        },
+        {
+          "step_id": "step_006",
+          "role": "target",
+          "accepted": true,
+          "state": "saved",
+          "actual_logged_updates": 1,
+          "current_residual": {
+            "rms": 1.1102302664749331e-06,
+            "maximum": 9.74590694861731e-06,
+            "relaxation": 1.0
+          },
+          "current_flags": {
+            "ready": true,
+            "viscous": true,
+            "wake": true,
+            "pointers": true,
+            "initialized": true,
+            "raw_converged": true,
+            "converged": true,
+            "flow_available": true
+          },
+          "high_precision_coefficients": {
+            "CL": 0.14429699153469208,
+            "CD": 0.04151554246879848,
+            "CDp": 0.038610750732901045,
+            "CM": -0.09437050469504377,
+            "top_xtr": 0.8183753973801486,
+            "bot_xtr": 0.017997512633942597
+          },
+          "raw_files_sha256": {
+            "step_006.txt": "1060f6ef92439197653e346e141588983becf39d2eb31ee8e7d2ef438eeddd71",
+            "step_006.json": "8922386a9e973a343468babcf073ac6bfd21cb77363f352f1fc4d85f57ffb8ef",
+            "step_006.log": "a05ac6a9af9b2229ceddc5137e558e7070ab9cc0ba5a5322a4307eb1d1fe49ba",
+            "step_006.polar.txt": "06365631481f09076b4b38611a3de8e4215d8f8fdd1e94c3741607994e65d095"
+          },
+          "polar_occurrence": {
+            "rows": 6,
+            "current_converged": true,
+            "append_only": true,
+            "well_formed": true,
+            "exact_occurrences": true
+          },
+          "local_arithmetic_residuals": {
+            "pressure": {
+              "CL": 4.718447854656915e-16,
+              "CM": 2.7755575615628914e-17
+            },
+            "CD_residual": 0.0,
+            "CDF_residual": 8.673617379884035e-19,
+            "terminal_momentum_residual": 1.515497796700238e-15
+          }
+        }
+      ],
+      "first_to_sixth": {
+        "coefficient_changes": {
+          "CL": 1.5146169124458098e-08,
+          "CD": -2.5274100243222186e-09,
+          "CDp": -1.1438301773109005e-07,
+          "CM": -3.2105722802544534e-09,
+          "top_xtr": 1.2632561907643947e-06,
+          "bot_xtr": 5.307687365486979e-07
+        },
+        "fields": {
+          "SFLOW": {
+            "state": "matched_current_stations",
+            "max_absolute_change": {
+              "gam": 1.327098111403302e-07,
+              "cp": 4.0243590548882935e-07,
+              "dstar": 7.75177661643811e-09,
+              "theta": 1.7888881678057578e-09,
+              "tau": 1.930228473032841e-06
+            }
+          },
+          "WFLOW": {
+            "state": "matched_current_stations",
+            "max_absolute_change": {
+              "uedg": 2.111250618774818e-09,
+              "dstar": 3.763938521972321e-09,
+              "theta": 1.5448914231219746e-09
+            }
+          }
+        },
+        "scope": "Measured re-entry sensitivity only; no error bound or branch uniqueness inference."
+      },
+      "maximum_absolute_departure_from_first": {
+        "CL": 1.51528959657643e-08,
+        "CD": 2.527877039637527e-09,
+        "CDp": 1.1438301773109005e-07,
+        "CM": 3.2115331921600543e-09,
+        "top_xtr": 1.2632561907643947e-06,
+        "bot_xtr": 5.307689395252224e-07
+      },
+      "consecutive_coefficient_changes": [
+        {
+          "from_step": "step_001",
+          "to_step": "step_002",
+          "coefficient_changes": {
+            "CL": 1.51528959657643e-08,
+            "CD": -2.527877039637527e-09,
+            "CDp": -1.1420794369942922e-07,
+            "CM": -3.2115331921600543e-09,
+            "top_xtr": 1.2604228660784145e-06,
+            "bot_xtr": 5.28969615908037e-07
+          },
+          "scope": "Measured re-entry sensitivity only; no error bound or branch uniqueness inference."
+        },
+        {
+          "from_step": "step_002",
+          "to_step": "step_003",
+          "coefficient_changes": {
+            "CL": -6.7266192615988984e-12,
+            "CD": 4.674038933671909e-13,
+            "CDp": -1.7506823768442814e-10,
+            "CM": 9.60898027813073e-13,
+            "top_xtr": 2.8325153333952358e-09,
+            "bot_xtr": 1.7993236171853777e-09
+          },
+          "scope": "Measured re-entry sensitivity only; no error bound or branch uniqueness inference."
+        },
+        {
+          "from_step": "step_003",
+          "to_step": "step_004",
+          "coefficient_changes": {
+            "CL": -9.159339953157541e-16,
+            "CD": -2.2898349882893854e-16,
+            "CDp": -5.641320743876577e-15,
+            "CM": -1.3877787807814457e-16,
+            "top_xtr": 8.057998712729386e-13,
+            "bot_xtr": -2.0297652447709424e-13
+          },
+          "scope": "Measured re-entry sensitivity only; no error bound or branch uniqueness inference."
+        },
+        {
+          "from_step": "step_004",
+          "to_step": "step_005",
+          "coefficient_changes": {
+            "CL": 1.4432899320127035e-15,
+            "CD": 1.1102230246251565e-16,
+            "CDp": 1.1102230246251565e-16,
+            "CM": -2.0816681711721685e-16,
+            "top_xtr": 3.3306690738754696e-16,
+            "bot_xtr": -2.185751579730777e-16
+          },
+          "scope": "Measured re-entry sensitivity only; no error bound or branch uniqueness inference."
+        },
+        {
+          "from_step": "step_005",
+          "to_step": "step_006",
+          "coefficient_changes": {
+            "CL": -7.494005416219807e-16,
+            "CD": -2.706168622523819e-16,
+            "CDp": -2.636779683484747e-16,
+            "CM": 3.608224830031759e-16,
+            "top_xtr": 3.219646771412954e-15,
+            "bot_xtr": 2.185751579730777e-16
+          },
+          "scope": "Measured re-entry sensitivity only; no error bound or branch uniqueness inference."
+        }
+      ]
+    },
+    {
+      "directory": "data/raw/same-angle-reentry-001/case_0004",
+      "target_id": "570d6fe1e526f46b7e264b57fc8464f249d0157603b4522e16f32f118899531b",
+      "panels": 1000,
+      "wake_nodes": 320,
+      "accepted": true,
+      "target_state": "saved_target",
+      "cold_control": {
+        "directory": "E:\\my projects\\capstone\\data\\raw\\joint-refinement-001\\case_0003",
+        "target_id": "9171f6be5f388825fedbd0c89a411ddc70c7897d80495a0b582beb7612fb3bec",
+        "result_sha256": "37ef17491af43182590b08de43a945d8d1bd880ecdf1dfd1ab8c8b21493469b9",
+        "step_export_sha256": "4e77389b82f194930d63d63fb35035af728b76b854b4944745c89269f64e93a6",
+        "before_sha256": "5ee58d87812588bc70d1687f853bea605d2d8bac8f19e244556956196c7938ac",
+        "surface_sha256": "da27909658b1c2c07558001bc89e8c0bbaad82ec1a95d472bd34f462663aab8b"
+      },
+      "cold_control_reproduction": {
+        "reproduces": true,
+        "raw_matches": {
+          "before.txt": true,
+          "surface.txt": true,
+          "step_001.txt": true
+        }
+      },
+      "result_sha256": "520757d7d4015bd4c2d3f4096dd008b2ca18949d009631529b4f8b01d637acde",
+      "wrapper_sha256": "dc811d9718a6bcf81a9a78d36cc37e579910c7e0c8aef0e23cee4ffb9c80a91d",
+      "calls": [
+        {
+          "step_id": "step_001",
+          "role": "seed",
+          "accepted": true,
+          "state": "saved",
+          "actual_logged_updates": 93,
+          "current_residual": {
+            "rms": 1.0615918628391706e-05,
+            "maximum": 9.018939334990735e-05,
+            "relaxation": 1.0
+          },
+          "current_flags": {
+            "ready": true,
+            "viscous": true,
+            "wake": true,
+            "pointers": true,
+            "initialized": true,
+            "raw_converged": true,
+            "converged": true,
+            "flow_available": true
+          },
+          "high_precision_coefficients": {
+            "CL": 0.14432578150140676,
+            "CD": 0.041500457570733555,
+            "CDp": 0.03859662829404451,
+            "CM": -0.09438813881015098,
+            "top_xtr": 0.8185693119247548,
+            "bot_xtr": 0.01802911006918449
+          },
+          "raw_files_sha256": {
+            "step_001.txt": "4e77389b82f194930d63d63fb35035af728b76b854b4944745c89269f64e93a6",
+            "step_001.json": "afd532d2e66c96771d58fcb21176b79827bd213aecfa274d22f8814e3e5fe6be",
+            "step_001.log": "53efb34b73d1f1c99ba990870c266d2b7b51b0e1346c752ce029de3c9ba6c349",
+            "step_001.polar.txt": "717907503fc552c9892d97be63419f8ad690f3b804a3d0fb1679b2d2330307c9"
+          },
+          "polar_occurrence": {
+            "rows": 1,
+            "current_converged": true,
+            "append_only": true,
+            "well_formed": true,
+            "exact_occurrences": true
+          },
+          "local_arithmetic_residuals": {
+            "pressure": {
+              "CL": 2.498001805406602e-16,
+              "CM": 1.3877787807814457e-17
+            },
+            "CD_residual": 0.0,
+            "CDF_residual": -3.0357660829594124e-18,
+            "terminal_momentum_residual": 6.731008979354858e-14
+          }
+        },
+        {
+          "step_id": "step_002",
+          "role": "seed",
+          "accepted": true,
+          "state": "saved",
+          "actual_logged_updates": 1,
+          "current_residual": {
+            "rms": 7.188592088756241e-10,
+            "maximum": -4.191528127023609e-09,
+            "relaxation": 1.0
+          },
+          "current_flags": {
+            "ready": true,
+            "viscous": true,
+            "wake": true,
+            "pointers": true,
+            "initialized": true,
+            "raw_converged": true,
+            "converged": true,
+            "flow_available": true
+          },
+          "high_precision_coefficients": {
+            "CL": 0.14432578146537128,
+            "CD": 0.0415004575837906,
+            "CDp": 0.03859660206310583,
+            "CM": -0.094388138827015,
+            "top_xtr": 0.8185693312132809,
+            "bot_xtr": 0.0180291443135928
+          },
+          "raw_files_sha256": {
+            "step_002.txt": "a8e6286149224d4ddc5cd8c7efdb19f199c0bb538f39613f635a31141b26c18b",
+            "step_002.json": "7983db1deb573de969720b4e42fd7bb5d1666e9bf0383a1b7fc62cee445b56dc",
+            "step_002.log": "d6d29841faa19b703730ac7758a799f13703e05652241393abafe879d05d105d",
+            "step_002.polar.txt": "49aa45fea2174af6e5b82e3eec2d3a232b44e15ceee0bf395c1f6cb49600e729"
+          },
+          "polar_occurrence": {
+            "rows": 2,
+            "current_converged": true,
+            "append_only": true,
+            "well_formed": true,
+            "exact_occurrences": true
+          },
+          "local_arithmetic_residuals": {
+            "pressure": {
+              "CL": 5.828670879282072e-16,
+              "CM": 1.1102230246251565e-16
+            },
+            "CD_residual": 0.0,
+            "CDF_residual": 1.734723475976807e-18,
+            "terminal_momentum_residual": 2.263380455280739e-15
+          }
+        },
+        {
+          "step_id": "step_003",
+          "role": "seed",
+          "accepted": true,
+          "state": "saved",
+          "actual_logged_updates": 1,
+          "current_residual": {
+            "rms": 6.330864873593351e-14,
+            "maximum": 3.028658218286539e-13,
+            "relaxation": 1.0
+          },
+          "current_flags": {
+            "ready": true,
+            "viscous": true,
+            "wake": true,
+            "pointers": true,
+            "initialized": true,
+            "raw_converged": true,
+            "converged": true,
+            "flow_available": true
+          },
+          "high_precision_coefficients": {
+            "CL": 0.14432578146535674,
+            "CD": 0.04150045758379058,
+            "CDp": 0.038596602060445205,
+            "CM": -0.09438813882700961,
+            "top_xtr": 0.8185693312607957,
+            "bot_xtr": 0.01802914431612323
+          },
+          "raw_files_sha256": {
+            "step_003.txt": "4522b5a44acae421d41d12f403a7f33ade56a30937fee99694c1bb54490eaea5",
+            "step_003.json": "5628040c31692670d7b7c152dd1037e31ef195d1b477b66b2377d147f666b474",
+            "step_003.log": "68237c85e0b273594079e57f1d1e32d1eb19585deb930f737e99b5f78f870fee",
+            "step_003.polar.txt": "53c1cbf39aad1619b2efec231c015eedac93cc3d06583d0f4b3b53b7fd16b954"
+          },
+          "polar_occurrence": {
+            "rows": 3,
+            "current_converged": true,
+            "append_only": true,
+            "well_formed": true,
+            "exact_occurrences": true
+          },
+          "local_arithmetic_residuals": {
+            "pressure": {
+              "CL": 3.3306690738754696e-16,
+              "CM": 4.163336342344337e-17
+            },
+            "CD_residual": 0.0,
+            "CDF_residual": 2.6020852139652106e-18,
+            "terminal_momentum_residual": -6.722053469410127e-17
+          }
+        },
+        {
+          "step_id": "step_004",
+          "role": "seed",
+          "accepted": true,
+          "state": "saved",
+          "actual_logged_updates": 1,
+          "current_residual": {
+            "rms": 9.135632029989029e-15,
+            "maximum": -3.1735482821415937e-13,
+            "relaxation": 1.0
+          },
+          "current_flags": {
+            "ready": true,
+            "viscous": true,
+            "wake": true,
+            "pointers": true,
+            "initialized": true,
+            "raw_converged": true,
+            "converged": true,
+            "flow_available": true
+          },
+          "high_precision_coefficients": {
+            "CL": 0.14432578146535646,
+            "CD": 0.04150045758379012,
+            "CDp": 0.03859660206044475,
+            "CM": -0.09438813882700935,
+            "top_xtr": 0.8185693312607998,
+            "bot_xtr": 0.01802914431612301
+          },
+          "raw_files_sha256": {
+            "step_004.txt": "d75edd7fe18f405808083152a0edc5ba412a3e5111dcde589cebc0e8abcbbfbe",
+            "step_004.json": "eba117d40a0b3606b34287fe3301fa5e09f19820e9fcc201ca75596f58920e94",
+            "step_004.log": "754ffa119d9b715bd0106ec7a125acbc890b7fb89e762eaff9cf730d4c1c5fa8",
+            "step_004.polar.txt": "98ab8bd97480792cb0a39628451a5bffa44dacbc0c921297150d956748dacb32"
+          },
+          "polar_occurrence": {
+            "rows": 4,
+            "current_converged": true,
+            "append_only": true,
+            "well_formed": true,
+            "exact_occurrences": true
+          },
+          "local_arithmetic_residuals": {
+            "pressure": {
+              "CL": 2.220446049250313e-16,
+              "CM": 0.0
+            },
+            "CD_residual": 0.0,
+            "CDF_residual": 1.734723475976807e-18,
+            "terminal_momentum_residual": 8.428587688902311e-16
+          }
+        },
+        {
+          "step_id": "step_005",
+          "role": "seed",
+          "accepted": true,
+          "state": "saved",
+          "actual_logged_updates": 1,
+          "current_residual": {
+            "rms": 9.638522745735445e-15,
+            "maximum": -2.3483086642558145e-13,
+            "relaxation": 1.0
+          },
+          "current_flags": {
+            "ready": true,
+            "viscous": true,
+            "wake": true,
+            "pointers": true,
+            "initialized": true,
+            "raw_converged": true,
+            "converged": true,
+            "flow_available": true
+          },
+          "high_precision_coefficients": {
+            "CL": 0.14432578146535815,
+            "CD": 0.041500457583790465,
+            "CDp": 0.038596602060445094,
+            "CM": -0.09438813882700978,
+            "top_xtr": 0.8185693312608012,
+            "bot_xtr": 0.01802914431612301
+          },
+          "raw_files_sha256": {
+            "step_005.txt": "26e23b1b82bc77e85fdb7cc75e1f0cf5ff3a1a0ae31f75e98e0ab38d3c532f6f",
+            "step_005.json": "fe14602a748d635fa478df6bf88fdb643160c595615fbf3179ca5f3a52788b73",
+            "step_005.log": "cccd02311c876718b765e84fe2374057b414561ca078596cac82e8cc922f24f6",
+            "step_005.polar.txt": "459e329bc04d6f98172cf59b3ad58f8eb2283ea66f775b68d91d41b09a45322e"
+          },
+          "polar_occurrence": {
+            "rows": 5,
+            "current_converged": true,
+            "append_only": true,
+            "well_formed": true,
+            "exact_occurrences": true
+          },
+          "local_arithmetic_residuals": {
+            "pressure": {
+              "CL": 1.942890293094024e-16,
+              "CM": 2.7755575615628914e-17
+            },
+            "CD_residual": 0.0,
+            "CDF_residual": -4.7704895589362195e-18,
+            "terminal_momentum_residual": 8.651933336434325e-16
+          }
+        },
+        {
+          "step_id": "step_006",
+          "role": "target",
+          "accepted": true,
+          "state": "saved",
+          "actual_logged_updates": 1,
+          "current_residual": {
+            "rms": 8.721674606507114e-15,
+            "maximum": 1.9661277965268624e-13,
+            "relaxation": 1.0
+          },
+          "current_flags": {
+            "ready": true,
+            "viscous": true,
+            "wake": true,
+            "pointers": true,
+            "initialized": true,
+            "raw_converged": true,
+            "converged": true,
+            "flow_available": true
+          },
+          "high_precision_coefficients": {
+            "CL": 0.14432578146535635,
+            "CD": 0.04150045758379057,
+            "CDp": 0.0385966020604452,
+            "CM": -0.09438813882700939,
+            "top_xtr": 0.8185693312608024,
+            "bot_xtr": 0.01802914431612301
+          },
+          "raw_files_sha256": {
+            "step_006.txt": "b7dfe61675ae757c223632c69f142ae6a7a7c8e24ccdec52255eb28967cf21d9",
+            "step_006.json": "f6e2920e0d6b34f4a653fcf023017b5c623212a80016ca202bb191cc95a11154",
+            "step_006.log": "57d87a2acd308c7474a00dfd84b11b8d99b3978f96744bf037e82ddae2a1faa1",
+            "step_006.polar.txt": "c232c049b87959447caea7cf47b6b1d30a3cbf408354056b551e67f1a7af41ab"
+          },
+          "polar_occurrence": {
+            "rows": 6,
+            "current_converged": true,
+            "append_only": true,
+            "well_formed": true,
+            "exact_occurrences": true
+          },
+          "local_arithmetic_residuals": {
+            "pressure": {
+              "CL": 8.326672684688674e-17,
+              "CM": 6.938893903907228e-17
+            },
+            "CD_residual": 0.0,
+            "CDF_residual": -3.0357660829594124e-18,
+            "terminal_momentum_residual": 1.7984745637189548e-15
+          }
+        }
+      ],
+      "first_to_sixth": {
+        "coefficient_changes": {
+          "CL": -3.605041265508646e-11,
+          "CD": 1.3057013803496886e-11,
+          "CDp": -2.62335993136964e-08,
+          "CM": -1.6858403562025615e-11,
+          "top_xtr": 1.9336047651918875e-08,
+          "bot_xtr": 3.4246938521165227e-08
+        },
+        "fields": {
+          "SFLOW": {
+            "state": "matched_current_stations",
+            "max_absolute_change": {
+              "gam": 6.291134280189681e-10,
+              "cp": 1.8055428263608064e-09,
+              "dstar": 4.8621981441066e-11,
+              "theta": 2.4912433227441966e-11,
+              "tau": 2.56012092736662e-07
+            }
+          },
+          "WFLOW": {
+            "state": "matched_current_stations",
+            "max_absolute_change": {
+              "uedg": 8.870293388696382e-11,
+              "dstar": 4.8996411095014736e-11,
+              "theta": 1.3228196316106278e-11
+            }
+          }
+        },
+        "scope": "Measured re-entry sensitivity only; no error bound or branch uniqueness inference."
+      },
+      "maximum_absolute_departure_from_first": {
+        "CL": 3.605041265508646e-11,
+        "CD": 1.3057041559072502e-11,
+        "CDp": 2.6233599764724502e-08,
+        "CM": 1.686401018829997e-11,
+        "top_xtr": 1.9336047651918875e-08,
+        "bot_xtr": 3.4246938739740385e-08
+      },
+      "consecutive_coefficient_changes": [
+        {
+          "from_step": "step_001",
+          "to_step": "step_002",
+          "coefficient_changes": {
+            "CL": -3.603548015540525e-11,
+            "CD": 1.3057041559072502e-11,
+            "CDp": -2.6230938685034566e-08,
+            "CM": -1.686401018829997e-11,
+            "top_xtr": 1.928852610966203e-08,
+            "bot_xtr": 3.4244408312483765e-08
+          },
+          "scope": "Measured re-entry sensitivity only; no error bound or branch uniqueness inference."
+        },
+        {
+          "from_step": "step_002",
+          "to_step": "step_003",
+          "coefficient_changes": {
+            "CL": -1.454392162258955e-14,
+            "CD": -1.3877787807814457e-17,
+            "CDp": -2.660621722938572e-12,
+            "CM": 5.384581669432009e-15,
+            "top_xtr": 4.751476989639514e-11,
+            "bot_xtr": 2.5304272566195607e-12
+          },
+          "scope": "Measured re-entry sensitivity only; no error bound or branch uniqueness inference."
+        },
+        {
+          "from_step": "step_003",
+          "to_step": "step_004",
+          "coefficient_changes": {
+            "CL": -2.7755575615628914e-16,
+            "CD": -4.649058915617843e-16,
+            "CDp": -4.579669976578771e-16,
+            "CM": 2.636779683484747e-16,
+            "top_xtr": 4.107825191113079e-15,
+            "bot_xtr": -2.185751579730777e-16
+          },
+          "scope": "Measured re-entry sensitivity only; no error bound or branch uniqueness inference."
+        },
+        {
+          "from_step": "step_004",
+          "to_step": "step_005",
+          "coefficient_changes": {
+            "CL": 1.6930901125533637e-15,
+            "CD": 3.469446951953614e-16,
+            "CDp": 3.469446951953614e-16,
+            "CM": -4.3021142204224816e-16,
+            "top_xtr": 1.4432899320127035e-15,
+            "bot_xtr": 0.0
+          },
+          "scope": "Measured re-entry sensitivity only; no error bound or branch uniqueness inference."
+        },
+        {
+          "from_step": "step_005",
+          "to_step": "step_006",
+          "coefficient_changes": {
+            "CL": -1.8041124150158794e-15,
+            "CD": 1.0408340855860843e-16,
+            "CDp": 1.0408340855860843e-16,
+            "CM": 3.885780586188048e-16,
+            "top_xtr": 1.2212453270876722e-15,
+            "bot_xtr": 0.0
+          },
+          "scope": "Measured re-entry sensitivity only; no error bound or branch uniqueness inference."
+        }
+      ]
+    },
+    {
+      "directory": "data/raw/same-angle-reentry-001/case_0005",
+      "target_id": "524117355ea404d48af4050dc28bccb57cc2bbc6c72613369a227c54154a9d39",
+      "panels": 1200,
+      "wake_nodes": 384,
+      "accepted": true,
+      "target_state": "saved_target",
+      "cold_control": {
+        "directory": "E:\\my projects\\capstone\\data\\raw\\joint-refinement-001\\case_0004",
+        "target_id": "ea56bf7df8b68ead31a55b11a48aac84dbd8ab2c72a0698e3c34194e2b0c4920",
+        "result_sha256": "47b58bf53af59b211e17aa7fd5ae6f78cf80c491661e3b88a46864fbade4976b",
+        "step_export_sha256": "d69506d3af3d111e65805b81fc2d160a815c4b5f48d78bb07ba5b9e4d4f9e8ef",
+        "before_sha256": "c1334103a1c47201152737908cc6a6cb099684f0b41289fce85f26c078e682ae",
+        "surface_sha256": "bc41b7bb0ed8786c458bbc815463d17f56d697ec7f4e1be77813c6727357d8dc"
+      },
+      "cold_control_reproduction": {
+        "reproduces": true,
+        "raw_matches": {
+          "before.txt": true,
+          "surface.txt": true,
+          "step_001.txt": true
+        }
+      },
+      "result_sha256": "193bd7d5ac76387e7fe9e08d7431c83fe6a6f9ce3ccd5dbd6a15a89501aad8c6",
+      "wrapper_sha256": "3bf6948359c3c7ac0e3646c42cdf135734a526b8dbeb75be689b89ea0d0d1cf6",
+      "calls": [
+        {
+          "step_id": "step_001",
+          "role": "seed",
+          "accepted": true,
+          "state": "saved",
+          "actual_logged_updates": 110,
+          "current_residual": {
+            "rms": 1.0632857970246206e-06,
+            "maximum": 4.2453965804262176e-05,
+            "relaxation": 1.0
+          },
+          "current_flags": {
+            "ready": true,
+            "viscous": true,
+            "wake": true,
+            "pointers": true,
+            "initialized": true,
+            "raw_converged": true,
+            "converged": true,
+            "flow_available": true
+          },
+          "high_precision_coefficients": {
+            "CL": 0.14414818664309537,
+            "CD": 0.04152383442433759,
+            "CDp": 0.03862250620242724,
+            "CM": -0.09435424356792917,
+            "top_xtr": 0.8186317223079415,
+            "bot_xtr": 0.018048837280613263
+          },
+          "raw_files_sha256": {
+            "step_001.txt": "d69506d3af3d111e65805b81fc2d160a815c4b5f48d78bb07ba5b9e4d4f9e8ef",
+            "step_001.json": "97514703426eee61f8f42c6da00fdc7d1f2a2dcdfa3efbd7047edb01738eba03",
+            "step_001.log": "aa7b51ec2a0c79bb0e687cfea59fcfab45d59ab076ff9733e151db9c01d5a778",
+            "step_001.polar.txt": "1bd4b6064b046deafcc12f5b4bb3c16a2cf8d7771e7391fc663b60bcfbddefe3"
+          },
+          "polar_occurrence": {
+            "rows": 1,
+            "current_converged": true,
+            "append_only": true,
+            "well_formed": true,
+            "exact_occurrences": true
+          },
+          "local_arithmetic_residuals": {
+            "pressure": {
+              "CL": 4.163336342344337e-16,
+              "CM": 0.0
+            },
+            "CD_residual": 0.0,
+            "CDF_residual": 4.336808689942018e-18,
+            "terminal_momentum_residual": 3.681733737326276e-15
+          }
+        },
+        {
+          "step_id": "step_002",
+          "role": "seed",
+          "accepted": true,
+          "state": "saved",
+          "actual_logged_updates": 1,
+          "current_residual": {
+            "rms": 1.8965590972541575e-07,
+            "maximum": 3.013622794956423e-06,
+            "relaxation": 1.0
+          },
+          "current_flags": {
+            "ready": true,
+            "viscous": true,
+            "wake": true,
+            "pointers": true,
+            "initialized": true,
+            "raw_converged": true,
+            "converged": true,
+            "flow_available": true
+          },
+          "high_precision_coefficients": {
+            "CL": 0.1441481866306647,
+            "CD": 0.04152383442500734,
+            "CDp": 0.03862250606918969,
+            "CM": -0.09435424356639986,
+            "top_xtr": 0.8186317265658403,
+            "bot_xtr": 0.01804884193669151
+          },
+          "raw_files_sha256": {
+            "step_002.txt": "e7cf2e3e305889c88f70c8ee6959ce4c95a5de1651bb06584c13d003b6be7b91",
+            "step_002.json": "11d4c062629a9daa5b6c42ffaa5c19030bbf8f101d3c6ec27c460de5e92de991",
+            "step_002.log": "10663eb3f2d70f12a7d3d2d22c690695658a52b4a08b2129a5c87f2bebd04e6e",
+            "step_002.polar.txt": "db831d634849c8dff32dd74b2ac033fa7d576340a51a6e758c7e68c651fc2e0e"
+          },
+          "polar_occurrence": {
+            "rows": 2,
+            "current_converged": true,
+            "append_only": true,
+            "well_formed": true,
+            "exact_occurrences": true
+          },
+          "local_arithmetic_residuals": {
+            "pressure": {
+              "CL": 8.326672684688674e-17,
+              "CM": 2.7755575615628914e-17
+            },
+            "CD_residual": 0.0,
+            "CDF_residual": 2.6020852139652106e-18,
+            "terminal_momentum_residual": 7.808424046240603e-16
+          }
+        },
+        {
+          "step_id": "step_003",
+          "role": "seed",
+          "accepted": true,
+          "state": "saved",
+          "actual_logged_updates": 1,
+          "current_residual": {
+            "rms": 1.896391434681606e-07,
+            "maximum": 3.0133857552915423e-06,
+            "relaxation": 1.0
+          },
+          "current_flags": {
+            "ready": true,
+            "viscous": true,
+            "wake": true,
+            "pointers": true,
+            "initialized": true,
+            "raw_converged": true,
+            "converged": true,
+            "flow_available": true
+          },
+          "high_precision_coefficients": {
+            "CL": 0.14414818663066498,
+            "CD": 0.041523834425007795,
+            "CDp": 0.038622506069163356,
+            "CM": -0.0943542435663994,
+            "top_xtr": 0.8186317265677027,
+            "bot_xtr": 0.01804884193647507
+          },
+          "raw_files_sha256": {
+            "step_003.txt": "befc7a578334842168e77d1512eb02ebbe12ce52310b9600d37139fbbf18b127",
+            "step_003.json": "3d08bc74f89d2cf9e7dee90b72cdb630f8e0927d8131e1d1d3b04cb9c475bd58",
+            "step_003.log": "337b0e2fb5da3075eb24ed85a346a1a9e73a76f73928b221bcdf4c2cbb381137",
+            "step_003.polar.txt": "44baa48f7959675c2959b4fef87bdd8d7134ffb240cbb3fc7c7eeb51e1a630e8"
+          },
+          "polar_occurrence": {
+            "rows": 3,
+            "current_converged": true,
+            "append_only": true,
+            "well_formed": true,
+            "exact_occurrences": true
+          },
+          "local_arithmetic_residuals": {
+            "pressure": {
+              "CL": 2.7755575615628914e-16,
+              "CM": 1.1102230246251565e-16
+            },
+            "CD_residual": 0.0,
+            "CDF_residual": -3.0357660829594124e-18,
+            "terminal_momentum_residual": 1.711846810137363e-15
+          }
+        },
+        {
+          "step_id": "step_004",
+          "role": "seed",
+          "accepted": true,
+          "state": "saved",
+          "actual_logged_updates": 1,
+          "current_residual": {
+            "rms": 1.8963914407994643e-07,
+            "maximum": 3.013385790052966e-06,
+            "relaxation": 1.0
+          },
+          "current_flags": {
+            "ready": true,
+            "viscous": true,
+            "wake": true,
+            "pointers": true,
+            "initialized": true,
+            "raw_converged": true,
+            "converged": true,
+            "flow_available": true
+          },
+          "high_precision_coefficients": {
+            "CL": 0.144148186630665,
+            "CD": 0.04152383442500744,
+            "CDp": 0.03862250606916301,
+            "CM": -0.09435424356639968,
+            "top_xtr": 0.8186317265677046,
+            "bot_xtr": 0.01804884193647507
+          },
+          "raw_files_sha256": {
+            "step_004.txt": "190c42e3dff13e1aa45fbba772bcf59015d6ff545cc898cc29a17b8a59368588",
+            "step_004.json": "e64c67e9a919389532900bf60fa5cdcabd8b462d2f9a93838dfbc37e03fe3c4e",
+            "step_004.log": "eaeb141201ef00e61f0f84c79611666224556ced7932d44fd6b146b6f8a2a8d7",
+            "step_004.polar.txt": "af63a8c5825325834b9503b9958a0b9e1655412336947f8e8a86f22cd20cfe93"
+          },
+          "polar_occurrence": {
+            "rows": 4,
+            "current_converged": true,
+            "append_only": true,
+            "well_formed": true,
+            "exact_occurrences": true
+          },
+          "local_arithmetic_residuals": {
+            "pressure": {
+              "CL": 2.7755575615628914e-17,
+              "CM": 5.551115123125783e-17
+            },
+            "CD_residual": 0.0,
+            "CDF_residual": 2.168404344971009e-18,
+            "terminal_momentum_residual": 9.150666335777657e-17
+          }
+        },
+        {
+          "step_id": "step_005",
+          "role": "seed",
+          "accepted": true,
+          "state": "saved",
+          "actual_logged_updates": 1,
+          "current_residual": {
+            "rms": 1.896391468823357e-07,
+            "maximum": 3.0133858076986524e-06,
+            "relaxation": 1.0
+          },
+          "current_flags": {
+            "ready": true,
+            "viscous": true,
+            "wake": true,
+            "pointers": true,
+            "initialized": true,
+            "raw_converged": true,
+            "converged": true,
+            "flow_available": true
+          },
+          "high_precision_coefficients": {
+            "CL": 0.14414818663066659,
+            "CD": 0.041523834425007365,
+            "CDp": 0.038622506069162926,
+            "CM": -0.09435424356639993,
+            "top_xtr": 0.8186317265677056,
+            "bot_xtr": 0.01804884193647507
+          },
+          "raw_files_sha256": {
+            "step_005.txt": "18cf8d26f6d860531a7d3c8ca349c736466239e2d161092363cfed28e9992fcd",
+            "step_005.json": "859ab7cfaff328ebca07dc78ef280b6e96155cbe3d07c5569401be762d467aba",
+            "step_005.log": "3b84d13e8988626046601e33624f425e60ec3b5b240e8a52b2381626d65a8d33",
+            "step_005.polar.txt": "7387f0481d971a703a9f13106828ea4c5464c22d472d718ac6d8611f0d946b1a"
+          },
+          "polar_occurrence": {
+            "rows": 5,
+            "current_converged": true,
+            "append_only": true,
+            "well_formed": true,
+            "exact_occurrences": true
+          },
+          "local_arithmetic_residuals": {
+            "pressure": {
+              "CL": 1.942890293094024e-16,
+              "CM": 1.1102230246251565e-16
+            },
+            "CD_residual": 0.0,
+            "CDF_residual": -3.903127820947816e-18,
+            "terminal_momentum_residual": -1.773321073317291e-15
+          }
+        },
+        {
+          "step_id": "step_006",
+          "role": "target",
+          "accepted": true,
+          "state": "saved",
+          "actual_logged_updates": 1,
+          "current_residual": {
+            "rms": 1.896391507997717e-07,
+            "maximum": 3.0133857759482546e-06,
+            "relaxation": 1.0
+          },
+          "current_flags": {
+            "ready": true,
+            "viscous": true,
+            "wake": true,
+            "pointers": true,
+            "initialized": true,
+            "raw_converged": true,
+            "converged": true,
+            "flow_available": true
+          },
+          "high_precision_coefficients": {
+            "CL": 0.14414818663066448,
+            "CD": 0.04152383442500749,
+            "CDp": 0.03862250606916306,
+            "CM": -0.09435424356639956,
+            "top_xtr": 0.818631726567709,
+            "bot_xtr": 0.01804884193647507
+          },
+          "raw_files_sha256": {
+            "step_006.txt": "59993ea8d2bfaa807dc658aca3be55ab42bb6fb7af0902b1c1554e11defb5f41",
+            "step_006.json": "d087c4cf051ff22b26d9dd619ba7df691f0660dfabf302e3c3203cd7a28aff78",
+            "step_006.log": "b2e995c12297ebd0989b268852db5ff8b13b6aad06709de5e97efb3bc99ca99e",
+            "step_006.polar.txt": "83794485e9a93ce47bf72983413243de717584abc67d1d7a3d0147a3fa0c9cdd"
+          },
+          "polar_occurrence": {
+            "rows": 6,
+            "current_converged": true,
+            "append_only": true,
+            "well_formed": true,
+            "exact_occurrences": true
+          },
+          "local_arithmetic_residuals": {
+            "pressure": {
+              "CL": 3.608224830031759e-16,
+              "CM": 1.249000902703301e-16
+            },
+            "CD_residual": 0.0,
+            "CDF_residual": -4.336808689942018e-19,
+            "terminal_momentum_residual": 1.6672861008482087e-15
+          }
+        }
+      ],
+      "first_to_sixth": {
+        "coefficient_changes": {
+          "CL": -1.2430889650971721e-11,
+          "CD": 6.699016341649155e-13,
+          "CDp": -1.3326418440984256e-10,
+          "CM": 1.5296097721773094e-12,
+          "top_xtr": 4.2597675387057166e-09,
+          "bot_xtr": 4.655861807201234e-09
+        },
+        "fields": {
+          "SFLOW": {
+            "state": "matched_current_stations",
+            "max_absolute_change": {
+              "gam": 5.487524323832815e-11,
+              "cp": 3.5542901954954687e-11,
+              "dstar": 1.8343174201795875e-12,
+              "theta": 1.0887835771855592e-12,
+              "tau": 5.627229738918663e-08
+            }
+          },
+          "WFLOW": {
+            "state": "matched_current_stations",
+            "max_absolute_change": {
+              "uedg": 3.354871935812298e-12,
+              "dstar": 1.2668963100814778e-12,
+              "theta": 6.115004336226804e-13
+            }
+          }
+        },
+        "scope": "Measured re-entry sensitivity only; no error bound or branch uniqueness inference."
+      },
+      "maximum_absolute_departure_from_first": {
+        "CL": 1.2430889650971721e-11,
+        "CD": 6.702069454966875e-13,
+        "CDp": 1.3326431624882673e-10,
+        "CM": 1.5297624278431954e-12,
+        "top_xtr": 4.2597675387057166e-09,
+        "bot_xtr": 4.656078245179884e-09
+      },
+      "consecutive_coefficient_changes": [
+        {
+          "from_step": "step_001",
+          "to_step": "step_002",
+          "coefficient_changes": {
+            "CL": -1.2430667606366796e-11,
+            "CD": 6.697489784990296e-13,
+            "CDp": -1.3323755293503936e-10,
+            "CM": 1.5293044608455375e-12,
+            "top_xtr": 4.2578988113106675e-09,
+            "bot_xtr": 4.656078245179884e-09
+          },
+          "scope": "Measured re-entry sensitivity only; no error bound or branch uniqueness inference."
+        },
+        {
+          "from_step": "step_002",
+          "to_step": "step_003",
+          "coefficient_changes": {
+            "CL": 2.7755575615628914e-16,
+            "CD": 4.579669976578771e-16,
+            "CDp": -2.6333102365327932e-14,
+            "CM": 4.579669976578771e-16,
+            "top_xtr": 1.8623991238087e-12,
+            "bot_xtr": -2.1643797865067427e-13
+          },
+          "scope": "Measured re-entry sensitivity only; no error bound or branch uniqueness inference."
+        },
+        {
+          "from_step": "step_003",
+          "to_step": "step_004",
+          "coefficient_changes": {
+            "CL": 2.7755575615628914e-17,
+            "CD": -3.5388358909926865e-16,
+            "CDp": -3.469446951953614e-16,
+            "CM": -2.7755575615628914e-16,
+            "top_xtr": 1.887379141862766e-15,
+            "bot_xtr": 0.0
+          },
+          "scope": "Measured re-entry sensitivity only; no error bound or branch uniqueness inference."
+        },
+        {
+          "from_step": "step_004",
+          "to_step": "step_005",
+          "coefficient_changes": {
+            "CL": 1.582067810090848e-15,
+            "CD": -7.632783294297951e-17,
+            "CDp": -8.326672684688674e-17,
+            "CM": -2.498001805406602e-16,
+            "top_xtr": 9.992007221626409e-16,
+            "bot_xtr": 0.0
+          },
+          "scope": "Measured re-entry sensitivity only; no error bound or branch uniqueness inference."
+        },
+        {
+          "from_step": "step_005",
+          "to_step": "step_006",
+          "coefficient_changes": {
+            "CL": -2.1094237467877974e-15,
+            "CD": 1.249000902703301e-16,
+            "CDp": 1.3183898417423734e-16,
+            "CM": 3.7470027081099033e-16,
+            "top_xtr": 3.4416913763379853e-15,
+            "bot_xtr": 0.0
+          },
+          "scope": "Measured re-entry sensitivity only; no error bound or branch uniqueness inference."
+        }
+      ]
+    }
+  ],
+  "complete_independent_audit": {
+    "path": "../data/raw/same-angle-reentry-001/independent-audit/audit-workspace/accuracy-goal-001/same-angle-independent-audit.json",
+    "sha256": "8bcfa9dc2bf330dd8e8f6e302ba5ec18a02fe86ac46b0fcc6ce39e1c09409e14"
+  },
+  "spacing_findings": {
+    "path": "../data/raw/same-angle-reentry-001/independent-audit/audit-workspace/accuracy-goal-001/spacing-profile-findings-001.md",
+    "sha256": "b087a52b3416a843226fe4b6af1b08905e111e2b240c484af73c4c33db6cec1f"
+  },
+  "calibration_controls_replaced": false,
+  "withheld_confirmation_launched": false,
+  "scope": "Original135 conditions plus declared coverage; seven goal steps retained, only step1 complete.",
+  "proposed_total_budgets": {
+    "absolute_CL": 0.005,
+    "absolute_CD": 0.0001,
+    "status": "unchanged proposals, not measured bounds"
+  },
+  "numerical_error_bound": null,
+  "numerical_accuracy_gate": "unresolved",
+  "training_gate": "blocked",
+  "interpretation": "Raw occurrence/log/field correspondence and measured same-angle sensitivity only. No tighter EPS, unique branch, iterative error bound or numerical-accuracy pass. Every failed whole procedure retains null coefficients."
+}
