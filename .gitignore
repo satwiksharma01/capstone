@@ -9,3 +9,8 @@ graphify-out/
 tools/xfoil/
 data/raw/
 data/processed/
+.work/
+.env
+.env.*
+*.pem
+*.key
